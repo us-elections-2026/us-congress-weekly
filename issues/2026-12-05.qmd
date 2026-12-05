@@ -1,0 +1,447 @@
+---
+title: "미국 의회 주간호 1호 (11/30(월)~12/5(토))"
+date: 2026-12-05
+description: "하원 롤콜 12건, 상원 롤콜 14건, 법률 성립 6건의 한 주였다. 한국에는 USTR이 12/3 관보에 낸 301조 과잉생산 결정 공고가 가장 큰 사안이다."
+categories: [주간호]
+review_status: approved
+week_since: 2026-11-30
+week_until: 2026-12-05
+data_snapshot: data/2026-12-05
+---
+
+[대상 기간 2026-11-30 ~ 2026-12-05 (미국 동부시간). 자료 수집 2026-12-05T13:17:40Z (UTC). 근거 자료 `data/2026-12-05/`]{.as-of}
+
+## ① 이번 주 요약
+
+::: {.summary}
+- **본회의는 레임덕 처리 국면이었다.** 하원은 11/30부터 12/3까지 롤콜 12건, 상원은 같은 기간 롤콜 14건을 했다(상원은 Voteview 기준이라 12/4 표결은 빠졌을 수 있다). 이번 주 법률 6건이 성립했고(Public Law 119-150부터 119-155까지) 8건이 대통령에게 송부됐다.
+- **상원은 의회검토법 불승인 결의 2건을 통과시켰다.** H.J.Res. 210은 51 대 46, H.J.Res. 213은 50 대 39였고 민주당 찬성은 두 건 모두 0명이었다. S.J.Res. 213과 S.J.Res. 204는 심의 개시 동의가 부결됐다(46 대 52, 36 대 51).
+- **하원에서는 민주당 이탈표가 눈에 띄었다.** H.R. 5267(American Franchise Act)은 231 대 187로 통과했고 민주당 20명이 찬성했다. H.R. 3495는 237 대 180으로 통과했고 민주당 27명이 찬성했다.
+- **한국 관련 사안은 의회가 아니라 행정부에서 나왔다.** USTR은 12/3 관보에서 한국의 제조업 구조적 과잉생산 관련 행위를 301조상 조치 대상으로 판단하고 한국산 제품 전반에 추가 관세를 제안했다. 같은 날 나온 14개 경제권 공고 가운데 하나다. 제목이나 최근 행동에 한국이 들어간 법안은 없었다.
+- **다음 주 하원은 12/8 규칙 정지 안건으로 시작한다.** 12/9 이후 규칙에 따른 심의 안건으로 S. 4668이, 심의 가능 안건으로 H.Res. 1684(대통령 탄핵 결의)가 올라 있다. 상원 본회의 일정은 senate.gov 접근 차단으로 싣지 못했다.
+:::
+## ② 본회의
+
+### 통과, 부결, 단계 변화
+이번 주 단계 변화의 다수는 상원의 만장일치 동의 처리와 대통령 송부였다. 롤콜로 처리된 최종 안건은 두 번째 표에 따로 모았다. 하원 통과 표시는 상원 접수 기록에서 읽은 것이다.
+
+| 최근 행동일 | 법안 | 제목(원문) | 단계 | 최근 행동(원문) |
+|---|---|---|---|---|
+| 11/30(월) | [S.Res. 972](https://www.congress.gov/bill/119th-congress/senate-resolution/972) | A resolution designating November 2026 as "American Diabetes Month". | 상원 통과 | Resolution agreed to in Senate without amendment and with a preamble by Unanimous Consent. (consideration: CR S5859) |
+| 11/30(월) | [S.Res. 974](https://www.congress.gov/bill/119th-congress/senate-resolution/974) | A resolution designating November 29, 2026, as "Drive Safer Sunday". | 상원 통과 | Resolution agreed to in Senate without amendment and with a preamble by Unanimous Consent. (consideration: CR S5859) |
+| 12/1(화) | [H.R. 1669](https://www.congress.gov/bill/119th-congress/house-bill/1669) | To amend the Public Health Service Act to reauthorize the Stop, Observe, Ask, a… | 하원 통과 | Received in the Senate and Read twice and referred to the Committee on Health, Education, Labor, and Pensions. |
+| 12/1(화) | [H.R. 2332](https://www.congress.gov/bill/119th-congress/house-bill/2332) | SHARE Act of 2026 | 하원 통과 | Received in the Senate and Read twice and referred to the Committee on the Judiciary. |
+| 12/1(화) | [H.R. 2478](https://www.congress.gov/bill/119th-congress/house-bill/2478) | Financial Exploitation Prevention Act of 2025 | 대통령 송부 | Presented to President. |
+| 12/1(화) | [H.R. 3100](https://www.congress.gov/bill/119th-congress/house-bill/3100) | CHILD Act of 2026 | 하원 통과 | Received in the Senate and Read twice and referred to the Committee on the Judiciary. |
+| 12/1(화) | [H.R. 973](https://www.congress.gov/bill/119th-congress/house-bill/973) | Setting Consumer Standards for Lithium-Ion Batteries Act | 대통령 송부 | Presented to President. |
+| 12/2(수) | [H.R. 1190](https://www.congress.gov/bill/119th-congress/house-bill/1190) | Expanding Access to Capital for Rural Job Creators Act | 대통령 송부 | Presented to President. |
+| 12/2(수) | [H.R. 2302](https://www.congress.gov/bill/119th-congress/house-bill/2302) | Shingle Springs Band of Miwok Indians Land Transfer Act of 2025 | 법률 성립 | Became Public Law No: 119-150. |
+| 12/2(수) | [H.R. 2400](https://www.congress.gov/bill/119th-congress/house-bill/2400) | Pit River Land Transfer Act of 2026 | 법률 성립 | Became Public Law No: 119-151. |
+| 12/2(수) | [H.R. 5235](https://www.congress.gov/bill/119th-congress/house-bill/5235) | Skills-Based Federal Contracting Act of 2025 | 대통령 송부 | Presented to President. |
+| 12/2(수) | [H.R. 5254](https://www.congress.gov/bill/119th-congress/house-bill/5254) | Gateway Partnership Act | 법률 성립 | Became Public Law No: 119-152. |
+| 12/2(수) | [H.R. 7834](https://www.congress.gov/bill/119th-congress/house-bill/7834) | Safe Cloud Storage Act | 법률 성립 | Became Public Law No: 119-153. |
+| 12/2(수) | [H.R. 8454](https://www.congress.gov/bill/119th-congress/house-bill/8454) | To provide for the transfer of administrative jurisdiction over certain Federal… | 법률 성립 | Became Public Law No: 119-154. |
+| 12/2(수) | [H.R. 9496](https://www.congress.gov/bill/119th-congress/house-bill/9496) | End Tax Penalties on American Hostages Act | 대통령 송부 | Presented to President. |
+| 12/2(수) | [H.R. 9503](https://www.congress.gov/bill/119th-congress/house-bill/9503) | Officer Leslie Coffelt U.S. Secret Service Police Act | 하원 통과 | Received in the Senate and Read twice and referred to the Committee on the Judiciary. |
+| 12/2(수) | [S.J.Res. 213](https://www.congress.gov/bill/119th-congress/senate-joint-resolution/213) | A joint resolution providing for congressional disapproval under chapter 8 of t… | 부결 | Motion to proceed to consideration of measure rejected in Senate by Yea-Nay Vote. 46 - 52. Record Vote Number: 285. |
+| 12/2(수) | [S.Res. 973](https://www.congress.gov/bill/119th-congress/senate-resolution/973) | A resolution designating November 2026 as "National Hospice and Palliative Care… | 상원 통과 | Resolution agreed to in Senate without amendment and with a preamble by Unanimous Consent. (consideration: CR S5929-593… |
+| 12/2(수) | [S.Res. 980](https://www.congress.gov/bill/119th-congress/senate-resolution/980) | A resolution recognizing the 60th anniversary of the University of Missouri Res… | 상원 통과 | Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent. (conside… |
+| 12/2(수) | [S.Res. 981](https://www.congress.gov/bill/119th-congress/senate-resolution/981) | A resolution expressing support for the designation of September 2026 as "Natio… | 상원 통과 | Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent. (conside… |
+| 12/3(목) | [H.J.Res. 210](https://www.congress.gov/bill/119th-congress/house-joint-resolution/210) | Providing for congressional disapproval under chapter 8 of title 5, United Stat… | 상원 통과 | Passed Senate without amendment by Yea-Nay Vote. 51 - 46. Record Vote Number: 288. (consideration: CR S5939) |
+| 12/3(목) | [H.J.Res. 213](https://www.congress.gov/bill/119th-congress/house-joint-resolution/213) | Providing for congressional disapproval under chapter 8 of title 5, United Stat… | 상원 통과 | Passed Senate without amendment by Yea-Nay Vote. 50 - 39. Record Vote Number: 291. (consideration: CR S5949) |
+| 12/3(목) | [H.R. 1493](https://www.congress.gov/bill/119th-congress/house-bill/1493) | Dennis John Benigno Traumatic Brain Injury Program Reauthorization Act of 2026 | 상원 통과 | Passed Senate with an amendment by Unanimous Consent. |
+| 12/3(목) | [H.R. 1628](https://www.congress.gov/bill/119th-congress/house-bill/1628) | 761st Tank Battalion Congressional Gold Medal Act | 하원 통과 | Received in the Senate and Read twice and referred to the Committee on Banking, Housing, and Urban Affairs. |
+| 12/3(목) | [H.R. 2001](https://www.congress.gov/bill/119th-congress/house-bill/2001) | Action for Dental Health Act | 상원 통과 | Passed Senate with an amendment by Unanimous Consent. |
+| 12/3(목) | [H.R. 2317](https://www.congress.gov/bill/119th-congress/house-bill/2317) | Northern Nevada Economic Development and Conservation Act of 2026 | 상원 통과 | Passed Senate with an amendment by Unanimous Consent. |
+| 12/3(목) | [H.R. 2347](https://www.congress.gov/bill/119th-congress/house-bill/2347) | Bipartisan American Affordability and Jobs Act of 2026 | 법률 성립 | Became Public Law No: 119-155. |
+| 12/3(목) | [H.R. 2846](https://www.congress.gov/bill/119th-congress/house-bill/2846) | To amend title II of the Public Health Service Act to include as an additional… | 상원 통과 | Passed Senate without amendment by Unanimous Consent. (consideration: CR S6002-6003) |
+| 12/3(목) | [H.R. 3491](https://www.congress.gov/bill/119th-congress/house-bill/3491) | DeOndra Dixon INCLUDE Project Act of 2025 | 상원 통과 | Passed Senate without amendment by Unanimous Consent. (consideration: CR S6004) |
+| 12/3(목) | [H.R. 3495](https://www.congress.gov/bill/119th-congress/house-bill/3495) | Direct Seller and Real Estate Agent Harmonization Act | 하원 통과 | Received in the Senate and Read twice and referred to the Committee on Health, Education, Labor, and Pensions. |
+| 12/3(목) | [H.R. 3514](https://www.congress.gov/bill/119th-congress/house-bill/3514) | Improving Seniors’ Timely Access to Care Act of 2026 | 하원 통과 | Received in the Senate and Read twice and referred to the Committee on Finance. |
+| 12/3(목) | [H.R. 4382](https://www.congress.gov/bill/119th-congress/house-bill/4382) | America’s Olympic and Paralympic Games Commemorative Coins Act | 하원 통과 | Received in the Senate and Read twice and referred to the Committee on Banking, Housing, and Urban Affairs. |
+| 12/3(목) | [H.R. 4449](https://www.congress.gov/bill/119th-congress/house-bill/4449) | Advocating for Small Business Act | 하원 통과 | Received in the Senate and Read twice and referred to the Committee on Banking, Housing, and Urban Affairs. |
+| 12/3(목) | [H.R. 4624](https://www.congress.gov/bill/119th-congress/house-bill/4624) | Muhammad Ali American Boxing Revival Act of 2026 | 대통령 송부 | Presented to President. |
+| 12/3(목) | [H.R. 5267](https://www.congress.gov/bill/119th-congress/house-bill/5267) | American Franchise Act | 하원 통과 | Received in the Senate and Read twice and referred to the Committee on Health, Education, Labor, and Pensions. |
+| 12/3(목) | [H.R. 6392](https://www.congress.gov/bill/119th-congress/house-bill/6392) | Home School Graduation Recognition Act | 상원 통과 | Passed Senate without amendment by Unanimous Consent. (consideration: CR S5944) |
+| 12/3(목) | [H.R. 8463](https://www.congress.gov/bill/119th-congress/house-bill/8463) | Pre-Payment Fraud Prevention and Treasury Data Access Act | 상원 통과 | Passed Senate with an amendment by Unanimous Consent. |
+| 12/3(목) | [S. 388](https://www.congress.gov/bill/119th-congress/senate-bill/388) | Promoting Resilient Buildings Act | 상원 통과 | Passed Senate with an amendment by Unanimous Consent. (consideration: CR S6002; text of amendment in the nature of a su… |
+| 12/3(목) | [S. 5848](https://www.congress.gov/bill/119th-congress/senate-bill/5848) | A bill to make technical changes to the Bipartisan American Affordability and J… | 상원 통과 | Introduced in the Senate, read twice, considered, read the third time, and passed without amendment by Unanimous Consen… |
+| 12/3(목) | [S. 900](https://www.congress.gov/bill/119th-congress/senate-bill/900) | Make American Flags in America Act of 2025 | 상원 통과 | Passed Senate without amendment by Unanimous Consent. (consideration: CR S6004-6005; text: CR S6004-6005) |
+| 12/3(목) | [S.J.Res. 204](https://www.congress.gov/bill/119th-congress/senate-joint-resolution/204) | A joint resolution providing for congressional disapproval under chapter 8 of t… | 부결 | Motion to proceed to consideration of measure rejected in Senate by Yea-Nay Vote. 36 - 51. Record Vote Number: 292. |
+| 12/3(목) | [S.Res. 982](https://www.congress.gov/bill/119th-congress/senate-resolution/982) | A resolution to constitute the majority party's membership on certain committee… | 상원 통과 | Submitted in the Senate, considered, and agreed to without amendment by Unanimous Consent. (consideration: CR S5932; te… |
+| 12/3(목) | [S.Res. 984](https://www.congress.gov/bill/119th-congress/senate-resolution/984) | A resolution commemorating 1 year since the tragic act of violence on September… | 상원 통과 | Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent. (conside… |
+| 12/4(금) | [H.R. 1155](https://www.congress.gov/bill/119th-congress/house-bill/1155) | Recovery of Stolen Checks Act | 대통령 송부 | Presented to President. |
+| 12/4(금) | [H.R. 185](https://www.congress.gov/bill/119th-congress/house-bill/185) | Epstein Files Transparency Act II | 대통령 송부 | Presented to President. |
+
+: {.striped}
+
+단계는 Congress.gov 최근 행동 문구에서 규칙으로 분류한 것이며 원문 문구가 정본이다. 한 주 안에 여러 단계를 거친 법안은 마지막 단계만 보인다.
+
+### 표결로 확인된 최종 처리
+
+| 날짜 | 원 | 롤콜 | 안건 | 내용(원문) | 표결 질문 | 결과 | 찬–반 |
+|---|---|---|---|---|---|---|---|
+| 11/30(월) | 하원 | [328](https://clerk.house.gov/Votes/2026328) | [S. 4394](https://www.congress.gov/bill/119th-congress/senate-bill/4394) | Promoting Police Leadership Act | On Motion to Suspend the Rules and Pass | Passed | 352–44 |
+| 11/30(월) | 하원 | [329](https://clerk.house.gov/Votes/2026329) | [H.R. 3100](https://www.congress.gov/bill/119th-congress/house-bill/3100) | CHILD Act | On Motion to Suspend the Rules and Pass, as Amend… | Passed | 390–1 |
+| 11/30(월) | 상원 | [280](https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00280.htm) | PN 127213 | Kyle Frederick Reardon, of Alaska, to be United States District Judge for the D… | On the Nomination | Nomination Confirmed | 59–36 |
+| 12/1(화) | 하원 | [332](https://clerk.house.gov/Votes/2026332) | [H.R. 2347](https://www.congress.gov/bill/119th-congress/house-bill/2347) | Survivor Justice Tax Prevention Act | On Motion to Concur in the Senate Amendment | Passed | 249–176 |
+| 12/1(화) | 하원 | [333](https://clerk.house.gov/Votes/2026333) | [H.R. 185](https://www.congress.gov/bill/119th-congress/house-bill/185) | Epstein Files Transparency Act II | On Motion to Suspend the Rules and Pass, as Amend… | Passed | 419–4 |
+| 12/1(화) | 상원 | [281](https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00281.htm) | PN 12723 | Daniel Lewis Ballou, of Kentucky, to be United States District Judge for the Ea… | On the Nomination | Nomination Confirmed | 53–46 |
+| 12/1(화) | 상원 | [282](https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00282.htm) | PN 12727 | Robert E. Long, Jr., of Florida, to be United States District Judge for the Mid… | On the Nomination | Nomination Confirmed | 52–46 |
+| 12/2(수) | 하원 | [334](https://clerk.house.gov/Votes/2026334) | [S. 162](https://www.congress.gov/bill/119th-congress/senate-bill/162) | Recruiting Families Using Data Act | On Motion to Suspend the Rules and Pass | Passed | 382–42 |
+| 12/2(수) | 하원 | [337](https://clerk.house.gov/Votes/2026337) | [H.R. 5267](https://www.congress.gov/bill/119th-congress/house-bill/5267) | American Franchise Act | On Passage | Passed | 231–187 |
+| 12/2(수) | 하원 | [338](https://clerk.house.gov/Votes/2026338) | [H.R. 4382](https://www.congress.gov/bill/119th-congress/house-bill/4382) | America’s Olympic and Paralympic Games Commemorative Coins Act | On Motion to Suspend the Rules and Pass | Passed | 410–0 |
+| 12/2(수) | 상원 | [283](https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00283.htm) | PN 12728 | Peter M. Mansfield, of Louisiana, to be United States District Judge for the Ea… | On the Nomination | Nomination Confirmed | 56–43 |
+| 12/2(수) | 상원 | [284](https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00284.htm) | PN 127210 | Jesus A. Osete, of Missouri, to be United States District Judge for the Western… | On the Nomination | Nomination Confirmed | 52–45 |
+| 12/3(목) | 하원 | [339](https://clerk.house.gov/Votes/2026339) | [H.R. 3495](https://www.congress.gov/bill/119th-congress/house-bill/3495) | Direct Seller and Real Estate Agent Harmonization Act | On Passage | Passed | 237–180 |
+| 12/3(목) | 상원 | [288](https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00288.htm) | [H.J.Res. 210](https://www.congress.gov/bill/119th-congress/house-joint-resolution/210) | A joint resolution providing for congressional disapproval under chapter 8 of t… | On the Joint Resolution | Joint Resolution Passed | 51–46 |
+| 12/3(목) | 상원 | [291](https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00291.htm) | [H.J.Res. 213](https://www.congress.gov/bill/119th-congress/house-joint-resolution/213) | A joint resolution providing for congressional disapproval under chapter 8 of t… | On the Joint Resolution | Joint Resolution Passed | 50–39 |
+
+: {.striped}
+
+발성 표결(voice vote)과 만장일치 동의로 처리된 안건은 롤콜이 없어 위 단계 표에만 나온다. 인준 표결(Nomination)도 여기에 넣었다.
+
+### 하원 표결
+
+| 날짜 | 롤콜 | 안건 | 표결 질문 | 내용 | 결과 | 전체 찬–반 | 공화 찬–반 | 민주 찬–반 | 이탈표 |
+|---|---|---|---|---|---|---|---|---|---|
+| 11/30(월) | [328](https://clerk.house.gov/Votes/2026328) | S 4394 | On Motion to Suspend the Rules and Pass | Promoting Police Leadership Act | Passed | 352–44 | 154–44 | 197–0 | 44 (R 44) |
+| 11/30(월) | [329](https://clerk.house.gov/Votes/2026329) | H R 3100 | On Motion to Suspend the Rules and Pass, as Amend… | CHILD Act | Passed | 390–1 | 196–0 | 193–1 | 1 (Gonzalez, V.(D-TX)) |
+| 12/1(화) | [330](https://clerk.house.gov/Votes/2026330) | H RES 1678 | On Ordering the Previous Question | Providing for consideration of the Senate amendment to the bill (H.R.… | Passed | 214–211 | 213–0 | 0–211 | 0 |
+| 12/1(화) | [331](https://clerk.house.gov/Votes/2026331) | H RES 1678 | On Agreeing to the Resolution | Providing for consideration of the Senate amendment to the bill (H.R.… | Passed | 213–210 | 211–1 | 1–209 | 0 |
+| 12/1(화) | [332](https://clerk.house.gov/Votes/2026332) | H R 2347 | On Motion to Concur in the Senate Amendment | Survivor Justice Tax Prevention Act | Passed | 249–176 | 202–11 | 46–165 | 57 (D 46, R 11) |
+| 12/1(화) | [333](https://clerk.house.gov/Votes/2026333) | H R 185 | On Motion to Suspend the Rules and Pass, as Amend… | Epstein Files Transparency Act II | Passed | 419–4 | 208–4 | 210–0 | 4 (Higgins (LA)(R-LA), McClintock(R-CA), Rutherford(R-FL), Sessions(R-TX)) |
+| 12/2(수) | [334](https://clerk.house.gov/Votes/2026334) | S 162 | On Motion to Suspend the Rules and Pass | Recruiting Families Using Data Act | Passed | 382–42 | 172–42 | 209–0 | 42 (R 42) |
+| 12/2(수) | [335](https://clerk.house.gov/Votes/2026335) | H RES 1679 | On Ordering the Previous Question | Providing for consideration of the bill (H.R. 11142) Stop Insider Tra… | Passed | 210–207 | 209–0 | 0–207 | 0 |
+| 12/2(수) | [336](https://clerk.house.gov/Votes/2026336) | H RES 1679 | On Agreeing to the Resolution | Providing for consideration of the bill (H.R. 11142) Stop Insider Tra… | Passed | 212–206 | 211–0 | 0–206 | 0 |
+| 12/2(수) | [337](https://clerk.house.gov/Votes/2026337) | H R 5267 | On Passage | American Franchise Act | Passed | 231–187 | 210–0 | 20–187 | 20 (D 20) |
+| 12/2(수) | [338](https://clerk.house.gov/Votes/2026338) | H R 4382 | On Motion to Suspend the Rules and Pass | America’s Olympic and Paralympic Games Commemorative Coins Act | Passed | 410–0 | 202–0 | 207–0 | 0 |
+| 12/3(목) | [339](https://clerk.house.gov/Votes/2026339) | H R 3495 | On Passage | Direct Seller and Real Estate Agent Harmonization Act | Passed | 237–180 | 209–0 | 27–180 | 27 (D 27) |
+
+: {.striped}
+
+### 상원 표결
+
+| 날짜 | 롤콜 | 안건 | 표결 질문 | 내용 | 결과 | 전체 찬–반 | 공화 찬–반 | 민주 찬–반 | 이탈표 |
+|---|---|---|---|---|---|---|---|---|---|
+| 11/30(월) | [280](https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00280.htm) | PN127213 | On the Nomination | Kyle Frederick Reardon, of Alaska, to be United States District Judge… | Nomination Confirmed | 59–36 | 49–0 | 9–35 | 9 (D 9) |
+| 12/1(화) | [281](https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00281.htm) | PN12723 | On the Nomination | Daniel Lewis Ballou, of Kentucky, to be United States District Judge… | Nomination Confirmed | 53–46 | 53–0 | 0–44 | 0 |
+| 12/1(화) | [282](https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00282.htm) | PN12727 | On the Nomination | Robert E. Long, Jr., of Florida, to be United States District Judge f… | Nomination Confirmed | 52–46 | 52–0 | 0–44 | 0 |
+| 12/2(수) | [283](https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00283.htm) | PN12728 | On the Nomination | Peter M. Mansfield, of Louisiana, to be United States District Judge… | Nomination Confirmed | 56–43 | 53–0 | 3–41 | 3 (DURBIN, Richard Joseph(D-IL), HIRONO, Mazie(D-HI), SHAHEEN, Jeanne(D-NH)) |
+| 12/2(수) | [284](https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00284.htm) | PN127210 | On the Nomination | Jesus A. Osete, of Missouri, to be United States District Judge for t… | Nomination Confirmed | 52–45 | 52–0 | 0–43 | 0 |
+| 12/2(수) | [285](https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00285.htm) | SJRES213 | On the Motion to Proceed | A joint resolution providing for congressional disapproval under chap… | Motion to Proceed Rejected | 46–52 | 1–52 | 43–0 | 1 (COLLINS, Susan Margaret(R-ME)) |
+| 12/2(수) | [286](https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00286.htm) | SJRES209 | On the Motion to Table | A joint resolution providing for congressional disapproval under chap… | Motion to Table Agreed to | 52–47 | 52–1 | 0–44 | 1 (CURTIS, John R.(R-UT)) |
+| 12/2(수) | [287](https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00287.htm) | SJRES209 | On the Motion to Proceed | A joint resolution providing for congressional disapproval under chap… | Motion to Proceed Agreed to | 51–48 | 51–2 | 0–44 | 2 (CASSIDY, Bill(R-LA), CURTIS, John R.(R-UT)) |
+| 12/3(목) | [288](https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00288.htm) | HJRES210 | On the Joint Resolution | A joint resolution providing for congressional disapproval under chap… | Joint Resolution Passed | 51–46 | 51–2 | 0–42 | 2 (CASSIDY, Bill(R-LA), CURTIS, John R.(R-UT)) |
+| 12/3(목) | [289](https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00289.htm) | SJRES210 | On the Motion to Table | A joint resolution providing for congressional disapproval under chap… | Motion to Table Agreed to | 52–45 | 52–1 | 0–42 | 1 (CURTIS, John R.(R-UT)) |
+| 12/3(목) | [290](https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00290.htm) | SJRES210 | On the Motion to Proceed | A joint resolution providing for congressional disapproval under chap… | Motion to Proceed Agreed to | 51–46 | 51–2 | 0–42 | 2 (CASSIDY, Bill(R-LA), CURTIS, John R.(R-UT)) |
+| 12/3(목) | [291](https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00291.htm) | HJRES213 | On the Joint Resolution | A joint resolution providing for congressional disapproval under chap… | Joint Resolution Passed | 50–39 | 50–2 | 0–35 | 2 (CASSIDY, Bill(R-LA), CURTIS, John R.(R-UT)) |
+| 12/3(목) | [292](https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00292.htm) | SJRES204 | On the Motion to Proceed | A joint resolution providing for congressional disapproval under chap… | Motion to Proceed Rejected | 36–51 | 0–51 | 34–0 | 0 |
+| 12/3(목) | [293](https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00293.htm) | SRES979 | On the Cloture Motion | An executive resolution authorizing the en bloc consideration in Exec… | Cloture Motion Agreed to | 51–36 | 51–0 | 0–34 | 0 |
+
+: {.striped}
+
+상원 표결은 senate.gov가 수집 서버에 403을 돌려주어 Voteview(voteview.com) 자료로 대신했다. Voteview는 하루 이틀 늦게 갱신되므로 마지막 날 표결이 빠질 수 있다(창 안 최신 표결일 2026-12-03). 이탈표는 같은 정당 다수와 반대로 투표한 의원 수이며 무소속은 계산하지 않는다.
+
+## ③ 위원회
+
+하원 위원회 회의는 12/1과 12/2에 몰렸다. 이번 주 갱신된 위원회 보고서 가운데 발간일이 이번 주인 것은 H. Rept. 119-900과 119-901 두 건이며 둘 다 본회의 심의 규칙 보고서다. 나머지는 이전에 발간돼 이번 주 게재된 것이다.
+
+### 청문회와 마크업
+
+| 날짜 | 원 | 위원회 | 제목(원문) | 유형 | 상태 |
+|---|---|---|---|---|---|
+| 11/30(월) | 하원 | Committee on Rules | [Senate amendment to H.R. 2347 – Bipartisan American Affordability and Jobs Act of 2026; H.R. 11142 – Stop Ins…](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=118863) |  | Scheduled |
+| 11/30(월) | 상원 | Senate Agriculture, Nutrition, and Forestry | [Business meeting to consider the nominations of Nathan Anonick, of Virginia, and Matthew Rowland, of the Dist…](https://www.congress.gov/event/119th-congress/senate-event/338912) | Open Business Meeting | Scheduled |
+| 12/1(화) | 하원 | Committee on Financial Services | [The Semi-Annual Report of the Bureau of Consumer Financial Protection](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119453) |  | Scheduled |
+| 12/1(화) | 하원 | Subcommittee on Courts, Intellectual Property, Artificial I… | [“A Climate of Bias: How Environmental Activists Influence the Judiciary”](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119601) |  | Rescheduled |
+| 12/1(화) | 하원 | Subcommittee on Aviation (Committee on Transportation and I… | ["Examining the Delivery of the Brand-New Air Traffic Control System (BNATCS) Initiative"](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119602) |  | Scheduled |
+| 12/1(화) | 하원 | Committee on Financial Services | [Oversight of Prudential Regulators](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119615) |  | Scheduled |
+| 12/1(화) | 하원 | Subcommittee on Economic Growth, Tax, and Capital Access (C… | ["Beyond the Content: Small Businesses in America's Creator Economy."](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119617) |  | Scheduled |
+| 12/1(화) | 하원 | Subcommittee on Research and Technology (Committee on Scien… | [Innovation at Work: How Artificial Intelligence Is Improving American Lives and Advancing Discovery](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119623) |  | Scheduled |
+| 12/1(화) | 상원 | Senate Commerce, Science, and Transportation | [Hearings to examine the nominations of Peter A. Feldman, of the District of Columbia, to be a Commissioner of…](https://www.congress.gov/event/119th-congress/senate-event/338860) | Open Hearing | Scheduled |
+| 12/1(화) | 상원 | Senate Intelligence (Select) | [Closed business meeting to consider the nominations of Gary Lawkowski, of Virginia, to be General Counsel, an…](https://www.congress.gov/event/119th-congress/senate-event/338881) | Closed Business Meeting | Scheduled |
+| 12/1(화) | 상원 | Senate Intelligence (Select) | [To receive a closed briefing on certain intelligence matters.](https://www.congress.gov/event/119th-congress/senate-event/338882) | Closed Hearing | Scheduled |
+| 12/1(화) | 상원 | Senate Rules and Administration | [Business meeting to consider the nominations of Ashley Stow, of Texas, and Andrew Woodson, of Virginia, both…](https://www.congress.gov/event/119th-congress/senate-event/338901) | Open Business Meeting | Scheduled |
+| 12/1(화) | 상원 | Senate Homeland Security and Governmental Affairs | [Business meeting to consider S.5239, to ensure that nitrile glove procurements comply with the requirements o…](https://www.congress.gov/event/119th-congress/senate-event/338902) | Open Business Meeting | Scheduled |
+| 12/1(화) | 상원 | Senate Foreign Relations | [Business meeting to consider the nominations of Sarah B. Rogers, of New York, to be Chief Executive Officer o…](https://www.congress.gov/event/119th-congress/senate-event/338904) | Open Business Meeting | Scheduled |
+| 12/1(화) | 상원 | Senate Judiciary | [Business meeting to consider S.5289, to protect the right to the free exercise of religion, and the nominatio…](https://www.congress.gov/event/119th-congress/senate-event/338905) | Open Business Meeting | Scheduled |
+| 12/1(화) | 상원 | Senate Foreign Relations | [To receive a closed briefing on an update on Ukraine.](https://www.congress.gov/event/119th-congress/senate-event/338907) | Closed Hearing | Scheduled |
+| 12/1(화) | 상원 | Senate Energy and Natural Resources | [Business meeting to consider S.462, to provide for economic development and conservation in Washoe County, Ne…](https://www.congress.gov/event/119th-congress/senate-event/338909) | Open Business Meeting | Scheduled |
+| 12/1(화) | 상원 | Senate Banking, Housing, and Urban Affairs | [Business meeting to consider the nominations of Mark Aesch, of Florida, to be Federal Transit Administrator,…](https://www.congress.gov/event/119th-congress/senate-event/338910) | Open Business Meeting | Scheduled |
+| 12/2(수) | 하원 | Subcommittee on Coast Guard and Maritime Transportation (Co… | ["Adoption of New Technologies for Maritime Domain Awareness"](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119603) |  | Scheduled |
+| 12/2(수) | 하원 | Subcommittee on Counterterrorism and Intelligence (Committe… | [“Behind the Walls: Understanding the Homeland Security Value of Correctional Intelligence”](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119614) |  | Scheduled |
+| 12/2(수) | 하원 | Committee on Financial Services | [The Future of Financial Services: Opportunities, Challenges, and the Path Forward](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119616) |  | Scheduled |
+| 12/2(수) | 하원 | Europe Subcommittee (Committee on Foreign Affairs) | [The War in Ukraine: Lessons Learned and Future Threats](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119618) |  | Scheduled |
+| 12/2(수) | 하원 | Subcommittee on Economic Growth, Energy Policy, and Regulat… | [“Defend, Detect, Disclose: Responding to AI-Enabled Cyber Incidents”](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119619) |  | Scheduled |
+| 12/2(수) | 하원 | Subcommittee on Cybersecurity, Information Technology, and… | [“Defend, Detect, Disclose: Responding to AI-Enabled Cyber Incidents”](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119620) |  | Scheduled |
+| 12/2(수) | 하원 | Subcommittee on the Constitution and Limited Government (Co… | [“Surveillance Without Safeguards: Government Monitoring and the Constitution”](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119621) |  | Scheduled |
+| 12/2(수) | 상원 | Senate Aging (Special) | [Hearings to examine caregivers and AI, focusing on opportunities, challenges, and threats.](https://www.congress.gov/event/119th-congress/senate-event/338880) | Open Hearing | Scheduled |
+| 12/2(수) | 상원 | Senate Intelligence (Select) | [To receive a closed briefing on certain intelligence matters.](https://www.congress.gov/event/119th-congress/senate-event/338883) | Closed Hearing | Scheduled |
+| 12/2(수) | 상원 | Senate Commerce, Science, and Transportation Subcommittee o… | [Hearings to examine preventing the next ground stop, focusing on modernizing America's air traffic control sy…](https://www.congress.gov/event/119th-congress/senate-event/338903) | Open Hearing | Scheduled |
+| 12/2(수) | 상원 | Senate Health, Education, Labor, and Pensions | [Hearings to examine the nomination of Matthew Zandi, of California, to be a Member of the Equal Employment Op…](https://www.congress.gov/event/119th-congress/senate-event/338908) | Open Hearing | Scheduled |
+| 12/3(목) | 하원 | Subcommittee on Health, Employment, Labor, and Pensions (Co… | [“The PRO Act: Less Freedom, Fewer Choices”](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119622) |  | Scheduled |
+| 12/3(목) | 상원 | Senate Banking, Housing, and Urban Affairs | [Oversight hearings to examine United States export controls.](https://www.congress.gov/event/119th-congress/senate-event/338900) | Open Hearing | Scheduled |
+
+: {.striped}
+
+하원은 docs.house.gov 일별 일정, 상원은 Congress.gov 위원회 회의 자료다. 하원 회의 유형은 제목에 hearing 또는 markup이 있을 때만 적었다.
+
+### 위원회 보고서
+
+| 발간일 | 보고서 | 제목(원문) | 위원회 | 관련 법안 | 기간 내 발간 |
+|---|---|---|---|---|---|
+|  | [H. Rept. 119-894](https://www.congress.gov/congressional-report/119th-congress/house-report/894/1) | H. Rept. 119-894 |  |  | 아니오(이번 주 게재) |
+| 10/3(금) | [H. Rept. 119-330](https://www.congress.gov/congressional-report/119th-congress/house-report/330/1) | CLAIMING AGE CLARITY ACT | Ways and Means Committee | H.R. 5284 | 아니오(이번 주 게재) |
+| 11/16(월) | [S. Rept. 119-161](https://www.congress.gov/congressional-report/119th-congress/senate-report/161/1) | ALEX GATE SAFETY ACT OF 2026 | Commerce, Science, and Transportation Committee | S. 1682 | 아니오(이번 주 게재) |
+| 11/18(수) | [H. Rept. 119-885](https://www.congress.gov/congressional-report/119th-congress/house-report/885/1) | CIVICS AND HISTORY ADVANCEMENT TO RESTORE LEARNING, INTEGRITY, AND EDUCATION ACT | Education and Workforce Committee | H.R. 8705 | 아니오(이번 주 게재) |
+| 11/18(수) | [H. Rept. 119-887](https://www.congress.gov/congressional-report/119th-congress/house-report/887/1) | AI WORKFORCE ASSESSMENT AND RESEARCH ENHANCEMENT ACT | Education and Workforce Committee | H.R. 9381 | 아니오(이번 주 게재) |
+| 11/18(수) | [S. Rept. 119-165](https://www.congress.gov/congressional-report/119th-congress/senate-report/165/1) | AGE OF FRAUD: THE GLOBAL RISE IN SCAMS TARGETING AMERICA'S SENIORS | Aging (Special) Committee |  | 아니오(이번 주 게재) |
+| 11/19(목) | [S. Rept. 119-166](https://www.congress.gov/congressional-report/119th-congress/senate-report/166/1) | AVIATION INNOVATION AND GLOBAL COMPETITIVENESS ACT | Commerce, Science, and Transportation Committee | S. 3885 | 아니오(이번 주 게재) |
+| 11/24(화) | [H. Rept. 119-891](https://www.congress.gov/congressional-report/119th-congress/house-report/891/1) | EVICTION HELPLINE ACT | Financial Services Committee | H.R. 5889 | 아니오(이번 주 게재) |
+| 11/24(화) | [H. Rept. 119-895](https://www.congress.gov/congressional-report/119th-congress/house-report/895/1) | CONSUMER-LED ENHANCEMENT OF ANNUITY AND INSURANCE REGISTRATION FORMS ACT | Financial Services Committee | H.R. 10234 | 아니오(이번 주 게재) |
+| 12/1(화) | [H. Rept. 119-900](https://www.congress.gov/congressional-report/119th-congress/house-report/900/1) | PROVIDING FOR CONSIDERATION OF THE SENATE AMENDMENT TO THE BILL (H.R. 2347) TO… | Rules Committee | H.Res. 1678 | 예 |
+| 12/1(화) | [H. Rept. 119-901](https://www.congress.gov/congressional-report/119th-congress/house-report/901/1) | PROVIDING FOR CONSIDERATION OF THE BILL (H.R. 11142) TO AMEND CHAPTER 131 OF TI… | Rules Committee | H.Res. 1679 | 예 |
+
+: {.striped}
+
+이번 주 최근 행동이 위원회 보고 또는 심사 단계인 법안은 36건이다(Congress.gov 최근 행동 기준).
+
+## ④ 한국 관련
+
+이번 주 한국이 명시된 의회 문서는 의사록 전문 검색에 걸린 항목뿐이다. 항목 제목으로 보면 대부분 추모와 기념 발언 속 언급으로 보인다(추정, 본문 미확인). 한국에 직접 걸린 사안은 행정부 문서에서 나왔다. USTR의 301조 결정 공고([2026-24555](https://www.federalregister.gov/documents/2026/12/03/2026-24555/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301))와 상무부의 한국산 열연강판, 두꺼운 사각 용접 탄소강관 반덤핑 행정 검토 예비 결과 2건이다.
+
+### 한국 키워드가 제목이나 최근 행동에 있는 법안
+
+[이번 주 행동이 있거나 새로 발의된 법안 가운데 제목이나 최근 행동 문구에 한국 키워드가 있는 법안은 없음]{.empty-note}
+
+### 법안 문안 전문 검색 (GovInfo)
+
+[이번 주 GovInfo에 게재된 법안 문안 가운데 Korea 또는 Korean이 들어간 것 없음 (검색 상태 정상)]{.empty-note}
+
+### 의회 의사록에서 Korea가 나온 대목 (GovInfo 전문 검색)
+
+| 의사록 날짜 | 부분 | 항목 제목(원문) |
+|---|---|---|
+| 11/30(월) | 기타(확장 발언 등) | [HONORING ALFREDO LEGASPI](https://www.govinfo.gov/app/details/CREC-2026-11-30/CREC-2026-11-30-pt1-PgE1284) |
+| 11/30(월) | 기타(확장 발언 등) | [HONORING THE LEGACY OF WARREN ARMSTRONG](https://www.govinfo.gov/app/details/CREC-2026-11-30/CREC-2026-11-30-pt1-PgE1286-3) |
+| 11/30(월) | 상원 | [POLITICAL PRISONERS](https://www.govinfo.gov/app/details/CREC-2026-11-30/CREC-2026-11-30-pt1-PgS5855-2) |
+| 12/1(화) | 기타(확장 발언 등) | [IN MEMORY OF HUMBERTO "BETO" ORIEL CARDENAS](https://www.govinfo.gov/app/details/CREC-2026-12-01/CREC-2026-12-01-pt1-PgE1303-3) |
+| 12/1(화) | 하원 | [JUSTIN AHN APPRECIATION](https://www.govinfo.gov/app/details/CREC-2026-12-01/CREC-2026-12-01-pt1-PgH6377-10) |
+| 12/2(수) | 기타(확장 발언 등) | [HONORING THE LIFE AND LEGACY OF JAMES LEON "JIMMIE" POWELL](https://www.govinfo.gov/app/details/CREC-2026-12-02/CREC-2026-12-02-pt1-PgE1316) |
+| 12/2(수) | 하원 | [761ST TANK BATTALION CONGRESSIONAL GOLD MEDAL ACT](https://www.govinfo.gov/app/details/CREC-2026-12-02/CREC-2026-12-02-pt1-PgH6500) |
+| 12/2(수) | 상원 | [HONORING PRIVATE FIRST CLASS HERBERT A. LITTLETON](https://www.govinfo.gov/app/details/CREC-2026-12-02/CREC-2026-12-02-pt1-PgS5922) |
+| 12/2(수) | 상원 | [EXECUTIVE AND OTHER COMMUNICATIONS](https://www.govinfo.gov/app/details/CREC-2026-12-02/CREC-2026-12-02-pt1-PgS5924-4) |
+| 12/3(목) | 기타(확장 발언 등) | [HONORING THE LEGACY OF LEGENDARY ROCK ARTIST FRED LINCOLN "LINK" WRAY, JR.](https://www.govinfo.gov/app/details/CREC-2026-12-03/CREC-2026-12-03-pt1-PgE1328) |
+| 12/3(목) | 상원 | [CHINA](https://www.govinfo.gov/app/details/CREC-2026-12-03/CREC-2026-12-03-pt1-PgS5934) |
+| 12/3(목) | 상원 | [LEGISLATIVE SESSION](https://www.govinfo.gov/app/details/CREC-2026-12-03/CREC-2026-12-03-pt1-PgS5936-2) |
+
+: {.striped}
+
+검색 엔진 결과이므로 Korea가 지나가며 언급된 대목도 섞인다. 발언 내용은 각 항목 원문을 열어 확인한다.
+
+### 행정부 문서 가운데 제목이나 요약에 한국이 있는 것
+
+| 게재일 | 기관 | 유형 | 제목(원문) |
+|---|---|---|---|
+| 12/3(목) | Trade Representative, Office of United States | Notice | [Notice of Determination and Request for Comments Concerning Proposed Action in the Section 301 Investigation of Acts, P…](https://www.federalregister.gov/documents/2026/12/03/2026-24555/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301) |
+| 12/4(금) | Commerce Department; International Trade Administ… | Notice | [Certain Hot-Rolled Steel Flat Products From the Republic of Korea: Preliminary Results and Rescission, in Part, of Anti…](https://www.federalregister.gov/documents/2026/12/04/2026-24664/certain-hot-rolled-steel-flat-products-from-the-republic-of-korea-preliminary-results-and-rescission) |
+| 12/4(금) | Commerce Department; International Trade Administ… | Notice | [Heavy Walled Rectangular Welded Carbon Steel Pipes and Tubes From the Republic of Korea: Preliminary Results and Intent…](https://www.federalregister.gov/documents/2026/12/04/2026-24666/heavy-walled-rectangular-welded-carbon-steel-pipes-and-tubes-from-the-republic-of-korea-preliminary) |
+
+: {.striped}
+
+이 밖에 본문에만 Korea가 나오는 관보 문서가 18건 있다(연방관보 전문 검색 기준, 아래 ⑤ 표에 포함).
+
+
+## ⑤ 행정부 연결
+
+USTR은 12/3 하루에 14개 경제권에 대한 301조 과잉생산 결정 공고를 냈고, 11/30에는 브라질 301조 조치 수정안에 대한 의견을 구했다. 이 공고들과 직접 이어진 법안이나 청문회는 이번 주 수집 자료에서 확인되지 않았다.
+
+### USTR, 상무부 산업안보국(BIS), 재무부 규칙과 조사 문서
+
+| 게재일 | 기관 | 유형 | 제목(원문) | 걸린 질의 |
+|---|---|---|---|---|
+| 11/30(월) | Trade Representative, Office of United States | Notice | [Request for Comments Concerning Proposed Modification of Section 301 Action on Brazil's Acts, Policies, and Practices Related to…](https://www.federalregister.gov/documents/2026/11/30/2026-24231/request-for-comments-concerning-proposed-modification-of-section-301-action-on-brazils-acts-policies) | USTR |
+| 12/3(목) | Trade Representative, Office of United States | Notice | [Notice of Determination and Request for Comments Concerning Proposed Action in the Section 301 Investigation of Acts, Policies, a…](https://www.federalregister.gov/documents/2026/12/03/2026-24542/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301) | 한국 검색, USTR |
+| 12/3(목) | Trade Representative, Office of United States | Notice | [Notice of Determination and Request for Comments Concerning Proposed Action in the Section 301 Investigation of Acts, Policies, a…](https://www.federalregister.gov/documents/2026/12/03/2026-24543/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301) | 한국 검색, USTR |
+| 12/3(목) | Trade Representative, Office of United States | Notice | [Notice of Determination and Request for Comments Concerning Proposed Action in the Section 301 Investigation of Acts, Policies, a…](https://www.federalregister.gov/documents/2026/12/03/2026-24544/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301) | 한국 검색, USTR |
+| 12/3(목) | Trade Representative, Office of United States | Notice | [Notice of Determination and Request for Comments Concerning Proposed Action in the Section 301 Investigation of Acts, Policies, a…](https://www.federalregister.gov/documents/2026/12/03/2026-24545/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301) | 한국 검색, USTR |
+| 12/3(목) | Trade Representative, Office of United States | Notice | [Notice of Determination and Request for Comments Concerning Proposed Action in the Section 301 Investigation of Acts, Policies, a…](https://www.federalregister.gov/documents/2026/12/03/2026-24546/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301) | 한국 검색, USTR |
+| 12/3(목) | Trade Representative, Office of United States | Notice | [Notice of Determination and Request for Comments Concerning Proposed Action in the Section 301 Investigation of Acts, Policies, a…](https://www.federalregister.gov/documents/2026/12/03/2026-24547/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301) | 한국 검색, USTR |
+| 12/3(목) | Trade Representative, Office of United States | Notice | [Notice of Determination and Request for Comments Concerning Proposed Action in the Section 301 Investigation of Acts, Policies, a…](https://www.federalregister.gov/documents/2026/12/03/2026-24548/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301) | 한국 검색, USTR |
+| 12/3(목) | Trade Representative, Office of United States | Notice | [Notice of Determination and Request for Comments Concerning Proposed Action in the Section 301 Investigation of Acts, Policies, a…](https://www.federalregister.gov/documents/2026/12/03/2026-24549/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301) | USTR |
+| 12/3(목) | Trade Representative, Office of United States | Notice | [Notice of Determination and Request for Comments Concerning Proposed Action in the Section 301 Investigation of Acts, Policies, a…](https://www.federalregister.gov/documents/2026/12/03/2026-24550/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301) | 한국 검색, USTR |
+| 12/3(목) | Trade Representative, Office of United States | Notice | [Notice of Determination and Request for Comments Concerning Proposed Action in the Section 301 Investigation of Acts, Policies, a…](https://www.federalregister.gov/documents/2026/12/03/2026-24551/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301) | 한국 검색, USTR |
+| 12/3(목) | Trade Representative, Office of United States | Notice | [Notice of Determination and Request for Comments Concerning Proposed Action in the Section 301 Investigation of Acts, Policies, a…](https://www.federalregister.gov/documents/2026/12/03/2026-24554/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301) | 한국 검색, USTR |
+| 12/3(목) | Trade Representative, Office of United States | Notice | [Notice of Determination and Request for Comments Concerning Proposed Action in the Section 301 Investigation of Acts, Policies, a…](https://www.federalregister.gov/documents/2026/12/03/2026-24555/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301) | 한국 검색, USTR |
+| 12/3(목) | Trade Representative, Office of United States | Notice | [Notice of Determination and Request for Comments Concerning Proposed Action in the Section 301 Investigation of Acts, Policies, a…](https://www.federalregister.gov/documents/2026/12/03/2026-24558/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301) | 한국 검색, USTR |
+| 12/3(목) | Trade Representative, Office of United States | Notice | [Notice of Determination and Request for Comments Concerning Proposed Action in the Section 301 Investigation of Acts, Policies, a…](https://www.federalregister.gov/documents/2026/12/03/2026-24559/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301) | 한국 검색, USTR |
+| 12/4(금) | Trade Representative, Office of United States | Notice | [Technical Corrections to the Harmonized Tariff Schedule of the United States](https://www.federalregister.gov/documents/2026/12/04/2026-24600/technical-corrections-to-the-harmonized-tariff-schedule-of-the-united-states) | USTR |
+| 12/4(금) | Treasury Department; Foreign Assets Control… | Rule | [Publication of a Cuba-Related Determination](https://www.federalregister.gov/documents/2026/12/04/2026-24611/publication-of-a-cuba-related-determination) | OFAC 규칙 |
+| 12/4(금) | Commerce Department; International Trade Adm… | Notice | [Certain Hot-Rolled Steel Flat Products From the Republic of Korea: Preliminary Results and Rescission, in Part, of Antidumping Du…](https://www.federalregister.gov/documents/2026/12/04/2026-24664/certain-hot-rolled-steel-flat-products-from-the-republic-of-korea-preliminary-results-and-rescission) | ITA 한국 검색, 한국 검색 |
+| 12/4(금) | Commerce Department; International Trade Adm… | Notice | [Heavy Walled Rectangular Welded Carbon Steel Pipes and Tubes From the Republic of Korea: Preliminary Results and Intent To Rescin…](https://www.federalregister.gov/documents/2026/12/04/2026-24666/heavy-walled-rectangular-welded-carbon-steel-pipes-and-tubes-from-the-republic-of-korea-preliminary) | ITA 한국 검색, 한국 검색 |
+
+: {.striped}
+
+<details><summary>그 밖에 검색어에 걸린 관보 문서 8건 (반덤핑 행정 검토 등)</summary>
+
+| 게재일 | 기관 | 유형 | 제목(원문) | 걸린 질의 |
+|---|---|---|---|---|
+| 11/30(월) | Commerce Department; International Trade Adm… | Notice | [Brass Rod From India: Notice of Court Decision Not in Harmony With the Final Determination of Antidumping Duty Investigation; Not…](https://www.federalregister.gov/documents/2026/11/30/2026-24174/brass-rod-from-india-notice-of-court-decision-not-in-harmony-with-the-final-determination-of) | ITA 한국 검색, 한국 검색 |
+| 11/30(월) | Commerce Department; International Trade Adm… | Notice | [Certain Carbon and Alloy Steel Cut-to-Length Plate From the Federal Republic of Germany: Final Results of Antidumping Duty Admini…](https://www.federalregister.gov/documents/2026/11/30/2026-24179/certain-carbon-and-alloy-steel-cut-to-length-plate-from-the-federal-republic-of-germany-final) | ITA 한국 검색, 한국 검색 |
+| 11/30(월) | Commerce Department; International Trade Adm… | Notice | [Antidumping or Countervailing Duty Order, Finding, or Suspended Investigation; Opportunity To Request Administrative Review and J…](https://www.federalregister.gov/documents/2026/11/30/2026-24233/antidumping-or-countervailing-duty-order-finding-or-suspended-investigation-opportunity-to-request) | ITA 한국 검색, 한국 검색 |
+| 12/2(수) | Commerce Department; International Trade Adm… | Notice | [Certain Stainless Steel Plate in Coils From Taiwan: Final Results of Antidumping Duty Administrative Review; 2024-2025](https://www.federalregister.gov/documents/2026/12/02/2026-24376/certain-stainless-steel-plate-in-coils-from-taiwan-final-results-of-antidumping-duty-administrative) | ITA 한국 검색, 한국 검색 |
+| 12/3(목) | Commerce Department; International Trade Adm… | Notice | [Initiation of Antidumping and Countervailing Duty Administrative Reviews](https://www.federalregister.gov/documents/2026/12/03/2026-24453/initiation-of-antidumping-and-countervailing-duty-administrative-reviews) | ITA 한국 검색, 한국 검색 |
+| 12/3(목) | Commerce Department; International Trade Adm… | Notice | [Antidumping or Countervailing Duty Order, Finding, or Suspended Investigation; Advance Notification of Sunset Review](https://www.federalregister.gov/documents/2026/12/03/2026-24459/antidumping-or-countervailing-duty-order-finding-or-suspended-investigation-advance-notification-of) | ITA 한국 검색, 한국 검색 |
+| 12/4(금) | Commerce Department; Foreign-Trade Zones Boa… | Notice | [Foreign-Trade Zone (FTZ) 152, Notification of Proposed Production Activity; The Braun Corporation; (Wheelchair-Accessible Vehicle…](https://www.federalregister.gov/documents/2026/12/04/2026-24669/foreign-trade-zone-ftz-152-notification-of-proposed-production-activity-the-braun-corporation) | 232조 검색 |
+| 12/4(금) | Commerce Department; Foreign-Trade Zones Boa… | Notice | [Foreign-Trade Zone (FTZ) 64, Notification of Proposed Production Activity; Sandvik Mining and Construction USA, LLC; (Rotary Dril…](https://www.federalregister.gov/documents/2026/12/04/2026-24671/foreign-trade-zone-ftz-64-notification-of-proposed-production-activity-sandvik-mining-and) | 232조 검색 |
+
+: {.striped}
+
+</details>
+
+관보 문서와 의회 사안(법안, 청문회)의 연결은 자동으로 판정하지 않았다. 위 해설에서 연결을 말할 때는 양쪽 원문 링크를 함께 단다.
+
+## ⑥ 다음 주 일정 (12/6(일)~12/14(월))
+
+하원 본회의는 다수당 원내대표 주간 일정 기준이다. 위원회 일정에서는 하원 외교위원회 동아시아태평양소위의 해양 안보 청문회(12/9)를 눈여겨볼 만하다. 일정 변경 표시는 원천 표기를 그대로 옮겼다.
+
+### 하원 본회의 (다수당 원내대표 주간 일정)
+
+원천 표기 WEEK OF DECEMBER 7. 원천 페이지 [majorityleader.gov](https://www.majorityleader.gov/schedule/weekly-schedule.htm).
+
+**12/8(화)**
+
+- On Tuesday, the House will meet at noon for morning hour and 2:00 p.m. for legislative business. Votes will be postponed until 6:30 p.m.
+- [규칙 정지 심의] [H.R. 10443](https://www.congress.gov/bill/119th-congress/house-bill/10443) American Procurement Improvement Act of 2026
+- [규칙 정지 심의] [H.R. 1964](https://www.congress.gov/bill/119th-congress/house-bill/1964) Las Cruces Bataan Memorial Clinic Act
+- [규칙 정지 심의] [H.R. 2488](https://www.congress.gov/bill/119th-congress/house-bill/2488) To designate the facility of the United States Postal Service located at 3817 Marysville Boulevard in Sacrame…
+- [규칙 정지 심의] [H.R. 4283](https://www.congress.gov/bill/119th-congress/house-bill/4283) To designate the facility of the United States Postal Service located at 1157 West Mission Avenue in Escondid…
+- [규칙 정지 심의] [H.R. 6099](https://www.congress.gov/bill/119th-congress/house-bill/6099) To designate the facility of the United States Postal Service located at 2200 South Salina Street in Syracuse…
+- [규칙 정지 심의] [H.R. 6685](https://www.congress.gov/bill/119th-congress/house-bill/6685) To amend the Internal Revenue Code of 1986 to establish an exception for multiemployer plan participants to t…
+- [규칙 정지 심의] [H.R. 6869](https://www.congress.gov/bill/119th-congress/house-bill/6869) To amend the Aamodt Litigation Settlement Act to modify a provision relating to the extension of certain date…
+- [규칙 정지 심의] [H.R. 8225](https://www.congress.gov/bill/119th-congress/house-bill/8225) To designate the facility of the United States Postal Service located at 111 South Tremont Street in Tremonto…
+- [규칙 정지 심의] [H.R. 8326](https://www.congress.gov/bill/119th-congress/house-bill/8326) To designate the facility of the United States Postal Service located at 16 Rev Dr Martin Luther King Jr Driv…
+- [규칙 정지 심의] [H.R. 8359](https://www.congress.gov/bill/119th-congress/house-bill/8359) To change the address of the postal facility designated in honor of Specialist Jeffrey L. White, Jr.
+- [규칙 정지 심의] [H.R. 8419](https://www.congress.gov/bill/119th-congress/house-bill/8419) To designate the facility of the United States Postal Service located at 3255 Northwest 94th Avenue in Coral…
+- [규칙 정지 심의] [Senate Amendment to H.R. 8463](https://www.congress.gov/bill/119th-congress/house-bill/8463) Pre-Payment Fraud Prevention and Treasury Data Access Act
+- [규칙 정지 심의] [H.R. 8945](https://www.congress.gov/bill/119th-congress/house-bill/8945) To designate the facility of the United States Postal Service located at 86-014 Farrington Highway in Wai'ana…
+- [규칙 정지 심의] [H.R. 8999](https://www.congress.gov/bill/119th-congress/house-bill/8999) To designate the facility of the United States Postal Service located at 324 Washington Avenue, Suite 1 in Gr…
+- [규칙 정지 심의] [H.R. 9026](https://www.congress.gov/bill/119th-congress/house-bill/9026) To designate the facility of the United States Postal Service located at 80 Atlantic Avenue in Oceanside, New…
+- [규칙 정지 심의] [H.R. 9489](https://www.congress.gov/bill/119th-congress/house-bill/9489) GRACE for Military Survivors Act, as amended
+- [규칙 정지 심의] [S. 1051](https://www.congress.gov/bill/119th-congress/senate-bill/1051) Historic Greenwood District—Black Wall Street National Monument Establishment Act, as amended
+- [규칙 정지 심의] [S. 2682](https://www.congress.gov/bill/119th-congress/senate-bill/2682) Captain Paul W. 'Bud' Bucha VA Medical Center Act of 2025
+- [규칙 정지 심의] [S. 2887](https://www.congress.gov/bill/119th-congress/senate-bill/2887) Route 66 National Historic Trail Designation Act
+- [규칙 정지 심의] [S. 2934](https://www.congress.gov/bill/119th-congress/senate-bill/2934) Protecting Americans from Russian Litigation Act of 2025
+- [규칙 정지 심의] [S. 4395](https://www.congress.gov/bill/119th-congress/senate-bill/4395) Terrorism Risk Insurance Program Reauthorization Act of 2026
+- [규칙 정지 심의] [S. 4460](https://www.congress.gov/bill/119th-congress/senate-bill/4460) Rural Community Hospital Demonstration Program Reauthorization
+- [규칙 정지 심의] [S. 546](https://www.congress.gov/bill/119th-congress/senate-bill/546) Technical Correction to the Shoshone-Paiute Tribes of the Duck Valley Reservation Water Rights Settlement Act…
+- [규칙 정지 심의] [S. 675](https://www.congress.gov/bill/119th-congress/senate-bill/675) Theodore Roosevelt Presidential Library Act
+
+**12/9(수)**
+
+- On Wednesday, the House will meet at 10:00 a.m. for morning hour and noon for legislative business. On Thursday, the House will meet at 9:00 a.m. for morning hour and 11:00 a.m. For legislative business. On Friday, the House will meet at 9:00 a.m. for legislative business. Last votes expected no later than 3:00 p.m.
+- [규칙에 따른 심의] [S. 4668](https://www.congress.gov/bill/119th-congress/senate-bill/4668) Protect College Sports Act of 2026
+- [규칙 정지 심의] [H.R. 11236](https://www.congress.gov/bill/119th-congress/house-bill/11236) Banning Congressional, Presidential and Judicial Stock Trading Act
+- [규칙 정지 심의] [Senate Amendment to H.R. 1493](https://www.congress.gov/bill/119th-congress/house-bill/1493) To reauthorize and make improvements to Federal programs relating to the prevention, detection, and treatment…
+- [규칙 정지 심의] [Senate Amendment to H.R. 2001](https://www.congress.gov/bill/119th-congress/house-bill/2001) Action for Dental Health Act
+- [규칙 정지 심의] [H.R. 2785](https://www.congress.gov/bill/119th-congress/house-bill/2785) New Mexico Land Grant-Mercedes Historical or Traditional Use Cooperation and Coordination Act, as amended
+- [규칙 정지 심의] [H.R. 3286](https://www.congress.gov/bill/119th-congress/house-bill/3286) Mammoth Cave National Park Boundary Adjustment Act of 2025, as amended
+- [규칙 정지 심의] [H.R. 5645](https://www.congress.gov/bill/119th-congress/house-bill/5645) Pray Safe Act of 2025, as amended
+- [규칙 정지 심의] [H.R. 7031](https://www.congress.gov/bill/119th-congress/house-bill/7031) Making National Parks Safer Act, as amended
+- [규칙 정지 심의] [H.R. 7254](https://www.congress.gov/bill/119th-congress/house-bill/7254) To amend the National Trails System Act to direct the Secretary of the Interior to conduct a study on the fea…
+- [규칙 정지 심의] [H.R. 7495](https://www.congress.gov/bill/119th-congress/house-bill/7495) To authorize the establishment of memorials to the Wisconsin infantry officers and enlisted men who fought in…
+- [규칙 정지 심의] [H.R. 7882](https://www.congress.gov/bill/119th-congress/house-bill/7882) To provide for the leasing of certain deposits of minerals located within the City of Carlsbad, New Mexico, a…
+- [규칙 정지 심의] [H.R. 8276](https://www.congress.gov/bill/119th-congress/house-bill/8276) Quindaro Townsite National Historic Landmark Act, as amended
+- [규칙 정지 심의] [H.R. 8409](https://www.congress.gov/bill/119th-congress/house-bill/8409) Post-Disaster Protection Act
+- [규칙 정지 심의] [H.R. 8546](https://www.congress.gov/bill/119th-congress/house-bill/8546) Pechanga Band of Indians Water Rights Settlement Technical Amendments Act
+- [규칙 정지 심의] [H.R. 8597](https://www.congress.gov/bill/119th-congress/house-bill/8597) Air Traffic Situational Awareness Enhancement Act, as amended
+- [규칙 정지 심의] [H.R. 8674](https://www.congress.gov/bill/119th-congress/house-bill/8674) Geese House Site Conveyance Act
+- [규칙 정지 심의] [H.R. 8730](https://www.congress.gov/bill/119th-congress/house-bill/8730) Connected Vehicle Security Act of 2026, as amended
+- [규칙 정지 심의] [H.R. 8735](https://www.congress.gov/bill/119th-congress/house-bill/8735) American Sovereignty and Monterey Historic Military Site Study Act, as amended
+- [규칙 정지 심의] [H.R. 9148](https://www.congress.gov/bill/119th-congress/house-bill/9148) Scipio Jones House Assessment Act, as amended
+- [규칙 정지 심의] [H.R. 9416](https://www.congress.gov/bill/119th-congress/house-bill/9416) Ocmulgee Mounds National Park Redesignation Act, as amended
+- [규칙 정지 심의] [S. 1112](https://www.congress.gov/bill/119th-congress/senate-bill/1112) Big Bend National Park Boundary Adjustment Act
+- [규칙 정지 심의] [S. 1377](https://www.congress.gov/bill/119th-congress/senate-bill/1377) Theodore Roosevelt National Park Wild Horses Protection Act
+- [규칙 정지 심의] [S. 2245](https://www.congress.gov/bill/119th-congress/senate-bill/2245) A bill to amend the Digital Coast Act to improve the acquisition, integration, and accessibility of data of t…
+- [규칙 정지 심의] [S. 2339](https://www.congress.gov/bill/119th-congress/senate-bill/2339) EARLY Act Reauthorization of 2025
+- [규칙 정지 심의] [S. 2563](https://www.congress.gov/bill/119th-congress/senate-bill/2563) Global Investment in American Jobs Act of 2025
+- [규칙 정지 심의] [S. 257](https://www.congress.gov/bill/119th-congress/senate-bill/257) Promoting Resilient Supply Chains Act of 2025
+- [규칙 정지 심의] [S. 2754](https://www.congress.gov/bill/119th-congress/senate-bill/2754) Crystal Reservoir Conveyance Act
+- [규칙 정지 심의] [S. 289](https://www.congress.gov/bill/119th-congress/senate-bill/289) Youth Poisoning Protection Act
+- [규칙 정지 심의] [S. 3257](https://www.congress.gov/bill/119th-congress/senate-bill/3257) John A. Hauser Mental Health in Aviation Act
+- [규칙 정지 심의] [S. 3258](https://www.congress.gov/bill/119th-congress/senate-bill/3258) Aviation Medication Transparency Act of 2026
+- [규칙 정지 심의] [S. 388](https://www.congress.gov/bill/119th-congress/senate-bill/388) Promoting Resilient Buildings Act
+- [규칙 정지 심의] [S. 432](https://www.congress.gov/bill/119th-congress/senate-bill/432) Fort Ontario Holocaust Refugee Shelter National Historical Park Establishment Act, as amended
+- [규칙 정지 심의] [S. 861](https://www.congress.gov/bill/119th-congress/senate-bill/861) Disaster Assistance Simplification Act
+- [심의 가능] [H. Res. 1684](https://www.congress.gov/bill/119th-congress/house-resolution/1684) Impeaching President Donald J. Trump for high crimes and misdemeanors.
+
+
+### 상원 본회의
+
+[senate.gov 일정 페이지 접근 차단 (HTTP 403). 상원 본회의 일정은 이번 호에 싣지 않는다]{.empty-note}
+
+### 위원회 일정
+
+| 날짜 | 원 | 시각 | 위원회 | 제목(원문) | 상태 |
+|---|---|---|---|---|---|
+| 12/8(화) | 상원 | 14:00 | Senate Judiciary | [Business meeting to consider the nominations of Gregory Todd Butler, of Mississippi, to be United States Circ…](https://www.congress.gov/event/119th-congress/senate-event/338913) | Scheduled |
+| 12/8(화) | 상원 | 15:00 | Senate Commerce, Science, and Transportation | [Business meeting to consider the nominations of Peter A. Feldman, of the District of Columbia, to be a Commis…](https://www.congress.gov/event/119th-congress/senate-event/338914) | Scheduled |
+| 12/9(수) | 하원 | 2:00 PM | Subcommittee on Federal Lands (Committee on Natural Resourc… | [Legislative Hearing on:  H.R. 1472 (Rep. Hageman), “Wyoming Public Lands Initiative Act of 2025” ; H.R. 4328…](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119591) | Scheduled |
+| 12/9(수) | 하원 | 10:00 AM | East Asia and Pacific Subcommittee (Committee on Foreign Af… | [Turning the Tide: An America First Agenda for Oceans Security and Prosperity](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119625) | Scheduled |
+| 12/9(수) | 하원 | 2:00 PM | Europe Subcommittee (Committee on Foreign Affairs) | [Escalation and Looming Threats: Immediate Security Challenges in the Baltic States](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119626) | Scheduled |
+| 12/9(수) | 하원 | 2:00 PM | South and Central Asia Subcommittee (Committee on Foreign A… | [The Rise of Robotics: The Next Front in the AI Arms Race](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119627) | Scheduled |
+| 12/9(수) | 하원 | 10:00 AM | Committee on Small Business | [“Protecting What You Make: Safeguarding America’s Intellectual Property.”](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119628) | Scheduled |
+| 12/9(수) | 하원 | 10:15 AM | Subcommittee on Health, Employment, Labor, and Pensions (Co… | ["The Perfect Child: Big Bills, Bigger Questions"](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119629) | Scheduled |
+| 12/9(수) | 하원 | 10:00 AM | Committee on Agriculture | ["For the Purpose of Receiving Testimony from Dr. Scott Hutchins, Under Secretary of Research, Education, and…](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119630) | Scheduled |
+| 12/9(수) | 상원 | 21:00 | Senate Aging (Special) | [Hearings to examine from blueprint to execution, focusing on examining the management and implementation of V…](https://www.congress.gov/event/119th-congress/senate-event/338915) | Scheduled |
+| 12/9(수) | 상원 | 20:30 | Senate Aging (Special) | [Hearings to examine fraud and American seniors, focusing on information you need to know.](https://www.congress.gov/event/119th-congress/senate-event/338916) | Scheduled |
+| 12/9(수) | 상원 | 20:00 | Senate Intelligence (Select) | [Hearings to examine how China-linked transnational criminal organizations affect the American people.](https://www.congress.gov/event/119th-congress/senate-event/338918) | Scheduled |
+| 12/9(수) | 상원 | 14:30 | Senate Energy and Natural Resources | [Hearings to examine S.157, to authorize certain States to take certain actions on certain Federal land to sec…](https://www.congress.gov/event/119th-congress/senate-event/338919) | Scheduled |
+| 12/10(목) | 하원 | 10:00 AM | East Asia and Pacific Subcommittee (Committee on Foreign Af… | [The Hidden Chokepoint: China’s Dominance in Pharmaceuticals](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119606) | Rescheduled |
+| 12/10(목) | 하원 | 10:00 AM | Subcommittee on Cybersecurity and Infrastructure Protection… | [“Not If, But When: Frontier AI, Encryption Risks, and America’s Readiness for a Major Incident”](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119613) | Scheduled |
+| 12/10(목) | 하원 | 2:00 PM | Committee on Veterans' Affairs | [“Beyond Go-Live: VA Electronic Health Record Modernization Status Update”](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119631) | Scheduled |
+| 12/10(목) | 하원 | 2:00 PM | Permanent Select Committee on Intelligence | [Foreign CI Threats to Advanced U.S. Technology Companies (CLOSED)](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119632) | Rescheduled |
+| 12/10(목) | 하원 | 10:00 AM | Committee on Education and Workforce | ["From Red Tape to Results: Reforming College Accreditation"](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119634) | Scheduled |
+| 12/10(목) | 하원 | 10:00 AM | Subcommittee on Courts, Intellectual Property, Artificial I… | [“Agents of Change: The Current State of Artificial Intelligence Policy”](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119635) | Scheduled |
+| 12/10(목) | 하원 | 2:00 PM | Subcommittee on Transportation and Maritime Security (Commi… | [“Emerging Drone Threats and the Security of America’s Critical Infrastructure: Lessons from Ukraine, Iran, an…](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119636) | Scheduled |
+| 12/10(목) | 하원 | 10:00 AM | Committee on Ways and Means | [Tax Policy and the American Film and Television Industries](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119637) | Scheduled |
+| 12/10(목) | 상원 | 14:30 | Senate Armed Services | [Hearings to examine the nominations of Lieutenant General Patrick D. Frank, USA, to be general and Commander,…](https://www.congress.gov/event/119th-congress/senate-event/338911) | Scheduled |
+| 12/10(목) | 상원 | 14:45 | Senate Homeland Security and Governmental Affairs | [Hearings to examine the nomination of Kirsten Davies, of Tennessee, to be National Cyber Director.](https://www.congress.gov/event/119th-congress/senate-event/338920) | Scheduled |
+| 12/10(목) | 상원 | 15:00 | Senate Health, Education, Labor, and Pensions | [Business meeting to consider the nominations of Matthew Zandi, of California, to be a Member of the Equal Emp…](https://www.congress.gov/event/119th-congress/senate-event/338921) | Scheduled |
+| 12/10(목) | 상원 | 17:00 | Senate Intelligence (Select) | [Closed business meeting to consider certain intelligence matters.](https://www.congress.gov/event/119th-congress/senate-event/338940) | Scheduled |
+| 12/11(금) | 상원 | 14:30 | Senate Homeland Security and Governmental Affairs | [Business meeting to consider the nominations of Michael Chamberlain, of Virginia, to be Director of the Offic…](https://www.congress.gov/event/119th-congress/senate-event/338941) | Scheduled |
+
+: {.striped}
+
+하원 시각은 docs.house.gov 표기(동부시간), 상원 시각은 Congress.gov 표기(UTC)를 그대로 옮겼다.
+
+## ⑦ 기준일과 출처
+
+대상 기간은 2026-11-30부터 2026-12-05까지(미국 동부시간)다. 자료는 2026-12-05T13:12:00Z부터 2026-12-05T13:17:40Z(UTC)까지 수집했다. 이 호의 근거 자료 전체는 저장소 `data/2026-12-05/`에 있고 형식은 congress_feed `SCHEMA.md`(버전 0.1)를 따른다.
+
+| 출처 | 상태 | 건수 | 비고 |
+|---|---|---|---|
+| congress_gov_api:bills | 정상 | 845 |  |
+| congress_gov_api:senate_committee_meetings | 정상 | 27 |  |
+| congress_gov_api:daily_congressional_record | 정상 | 5 |  |
+| govinfo_api:crec_korea_search | 정상 | 12 |  |
+| govinfo_api:bills_korea_search | 정상 | 0 |  |
+| congress_gov_api:committee_reports | 정상 | 11 |  |
+| clerk_house:rollcall_xml | 정상 | 12 |  |
+| senate_gov:rollcall_xml | 차단 | 0 | HTTP 403 (Voteview로 대체) |
+| voteview:senate | 정상 | 14 | 창 안 최신 표결일 2026-12-03 |
+| majorityleader:weekly_schedule | 정상 | 60 | WEEK OF DECEMBER 7 |
+| senate_gov:floor_schedule | 차단 | 0 | HTTP 403 |
+| docs_house:committee_calendar | 정상 | 31 |  |
+| federal_register:ustr_all | 정상 | 16 |  |
+| federal_register:commerce_232 | 정상 | 2 |  |
+| federal_register:bis_rules | 정상 | 0 |  |
+| federal_register:ita_korea | 정상 | 8 |  |
+| federal_register:treasury_cfius | 정상 | 0 |  |
+| federal_register:treasury_ofac_rules | 정상 | 1 |  |
+| federal_register:korea_any | 정상 | 21 |  |
+
+: {.striped}
+
+상태가 차단이나 실패인 출처는 "사안 없음"이 아니라 "자료 없음"이다.

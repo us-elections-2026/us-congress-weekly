@@ -1,0 +1,19 @@
+---
+title: "지난 호"
+listing:
+  id: all-issues
+  contents: "issues/*.qmd"
+  type: table
+  sort: "date desc"
+  fields: [date, title, description]
+  date-format: "YYYY.MM.DD"
+  field-display-names:
+    date: "발행일"
+    title: "호"
+    description: "핵심 내용"
+---
+
+각 호의 발행일은 한국 시간 토요일이고, 다루는 기간은 그 직전 월요일부터 금요일까지(미국 동부시간)입니다. 각 호는 발행 시점의 스냅샷이며 근거 자료는 저장소 `data/<발행일>/`에 함께 보관합니다.
+
+::: {#all-issues}
+:::

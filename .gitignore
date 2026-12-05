@@ -1,0 +1,10 @@
+/_site/
+/.quarto/
+*_files/
+.DS_Store
+**/*.quarto_ipynb
+.env
+handoff.md
+*conflicted copy*
+*충돌*사본*
+/site_libs/

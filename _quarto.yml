@@ -1,0 +1,42 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - "*.qmd"
+    - "issues/*.qmd"
+    - "!README.md"
+    - "!PROCEDURE.md"
+    - "!handoff.md"
+    - "!*conflicted copy*"
+    - "!*충돌*사본*"
+
+lang: ko
+
+website:
+  title: "미국 의회 주간호"
+  description: "미국 의회의 한 주를 원자료로 정리하는 한국어 주간호 (US Congress Weekly)"
+  site-url: "https://us-elections-2026.github.io/us-congress-weekly"
+  repo-url: "https://github.com/us-elections-2026/us-congress-weekly"
+  navbar:
+    left:
+      - href: index.qmd
+        text: 홈
+      - href: archive.qmd
+        text: 지난 호
+      - href: about.qmd
+        text: 출처와 방법
+  page-footer:
+    center: "모든 수치와 링크는 원천 자료에서 가져온 것입니다. 각 호 끝의 기준일과 출처를 확인하세요."
+
+format:
+  html:
+    theme:
+      - litera
+      - theme/custom.scss
+    toc: true
+    toc-title: 목차
+    smooth-scroll: true
+
+execute:
+  echo: false
+  freeze: false

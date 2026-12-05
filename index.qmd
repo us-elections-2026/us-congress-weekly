@@ -1,0 +1,21 @@
+---
+title: "미국 의회 주간호"
+subtitle: "US Congress Weekly"
+listing:
+  id: latest
+  contents: "issues/*.qmd"
+  type: default
+  sort: "date desc"
+  max-items: 4
+  fields: [date, title, description]
+  date-format: "YYYY.MM.DD"
+---
+
+미국 의회의 한 주를 원자료로 정리합니다. 본회의 표결과 정당별 이탈표, 위원회 청문회와 마크업, 한국이 명시된 법안과 조항, 의회 사안과 이어진 행정부 조치, 다음 주 일정을 매주 토요일 오전(한국 시간)에 싣습니다.
+
+모든 수치와 링크는 Congress.gov, 하원 서기, 연방관보 같은 원천에서 가져옵니다. 원천에 없으면 비워 두고 추정하지 않습니다. 자세한 출처와 방법은 [출처와 방법](about.qmd)에 있습니다.
+
+## 최근 호
+
+::: {#latest}
+:::

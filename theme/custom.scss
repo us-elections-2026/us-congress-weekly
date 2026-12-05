@@ -1,0 +1,18 @@
+/*-- scss:defaults --*/
+$font-family-sans-serif: -apple-system, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", sans-serif;
+$primary: #1f3a5f;
+$link-color: #1f3a5f;
+$body-color: #1a1a1a;
+$font-size-root: 17px;
+$line-height-base: 1.7;
+
+/*-- scss:rules --*/
+:root { --paper: #fcfcf9; --muted: #6b7280; --line: #e6e8eb; --dem: #1971c2; --rep: #c92a2a; }
+body { background: var(--paper); }
+.as-of { color: var(--muted); font-size: .85rem; font-family: "SF Mono", ui-monospace, monospace; }
+.summary { border-left: 4px solid $primary; background: #fff; padding: .8rem 1.1rem; margin: 1rem 0 1.6rem; }
+.draft-banner { background: #fff3bf; color: #92400e; border: 1px solid #f1d27a; border-radius: 6px; padding: .6rem 1rem; margin-bottom: 1.2rem; }
+.empty-note { color: var(--muted); font-style: italic; }
+table.table { background: #fff; font-size: .92rem; }
+@media (max-width: 640px) { main table { display: block; overflow-x: auto; } }
+main table td:first-child, main table td:nth-child(2) a { white-space: nowrap; }
