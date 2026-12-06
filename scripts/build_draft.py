@@ -48,11 +48,22 @@ def cut(s, n=110) -> str:
     return s if len(s) <= n else s[: n - 1].rstrip() + "…"
 
 
+ISSUE_YEAR = None  # build() 가 채운다. 발행 연도와 다른 날짜에는 연도를 붙인다
+
+
 def md(d: str | None) -> str:
     if not d:
         return ""
     x = date.fromisoformat(d[:10])
-    return f"{x.month}/{x.day}({WD[x.weekday()]})"
+    y = f"{x.year}/" if ISSUE_YEAR and x.year != ISSUE_YEAR else ""
+    return f"{y}{x.month}/{x.day}({WD[x.weekday()]})"
+
+
+def stage_ko(b: dict) -> str:
+    # 상원 심의 개시 동의 부결은 법안 자체의 부결이 아니므로 구분한다
+    if b["data"]["stage"] == "failed" and "motion to proceed" in (b["data"].get("latest_action_text") or "").lower():
+        return "심의 개시 동의 부결"
+    return STAGE_KO[b["data"]["stage"]]
 
 
 def link(text, url) -> str:
@@ -121,6 +132,8 @@ def votes_section(votes: list[dict], chamber: str, blocked_note: str) -> str:
 
 
 def build(a) -> str:
+    global ISSUE_YEAR
+    ISSUE_YEAR = date.fromisoformat(a.issue_date).year
     src = FEED / "data" / a.feed_run
     if not (src / "manifest.json").exists():
         raise SystemExit(f"수집 폴더 없음: {src}")
@@ -178,7 +191,7 @@ data_snapshot: data/{a.issue_date}
     o.append("## ② 본회의\n\n### 통과, 부결, 단계 변화\n")
     o.append(f"{EDIT}\n\n")
     rows = [[md(b["data"]["latest_action_date"]), link(bill_label(b["id"]), b["source_url"]), cut(b["title"], 80),
-             STAGE_KO[b["data"]["stage"]], cut(b["data"]["latest_action_text"], 120)]
+             stage_ko(b), cut(b["data"]["latest_action_text"], 120)]
             for b in sorted(passed, key=lambda b: (b["data"]["latest_action_date"] or "", b["id"]))]
     o.append(table(["최근 행동일", "법안", "제목(원문)", "단계", "최근 행동(원문)"], rows) or empty("해당 기간 본회의 단계 변화 자료 없음"))
     o.append("\n단계는 Congress.gov 최근 행동 문구에서 규칙으로 분류한 것이며 원문 문구가 정본이다. 한 주 안에 여러 단계를 거친 법안은 마지막 단계만 보인다.\n\n")
@@ -197,7 +210,7 @@ data_snapshot: data/{a.issue_date}
     o.append("\n### 상원 표결\n\n")
     o.append(votes_section(votes, "Senate", "senate.gov 접근 차단, Voteview 대체 자료도 없음"))
     vv = st.get("voteview:senate", {}).get("note", "")
-    o.append(f"\n상원 표결은 senate.gov가 수집 서버에 403을 돌려주어 Voteview(voteview.com) 자료로 대신했다. Voteview는 하루 이틀 늦게 갱신되므로 마지막 날 표결이 빠질 수 있다({esc(vv)}). 이탈표는 같은 정당 다수와 반대로 투표한 의원 수이며 무소속은 계산하지 않는다.\n\n" if senate_blocked
+    o.append(f"\n상원 표결은 senate.gov가 수집 서버에 403을 돌려주어 Voteview(voteview.com) 자료로 대신했다. 수집 시점 Voteview 자료 기준이다({esc(vv)}). 그 뒤 상원 표결이 있었는지는 이번 호에서 확인하지 못했다. 이탈표는 같은 정당 다수와 반대로 투표한 의원 수이며 무소속은 계산하지 않는다.\n\n" if senate_blocked
              else "\n이탈표는 같은 정당 다수와 반대로 투표한 의원 수이며 무소속은 계산하지 않는다.\n\n")
 
     # ③ 위원회
@@ -213,7 +226,7 @@ data_snapshot: data/{a.issue_date}
     o.append("### 위원회 보고서\n\n")
     rows = [[md(r["event_date"]), link(r["data"]["citation"], r["source_url"]), cut(r["title"], 80),
              cut("; ".join(r["data"]["committees"]), 50), ", ".join(bill_label(b) for b in r["data"]["associated_bills"]),
-             "예" if r["data"]["issued_in_window"] else "아니오(이번 주 게재)"]
+             "예" if r["data"]["issued_in_window"] else ("미상" if not r["data"].get("issue_date") else "아니오")]
             for r in sorted(reps, key=lambda r: (r["event_date"] or "", r["id"]))]
     o.append(table(["발간일", "보고서", "제목(원문)", "위원회", "관련 법안", "기간 내 발간"], rows) or empty("해당 기간 갱신된 위원회 보고서 자료 없음"))
     rep_bills = [b for b in acts if b["data"]["stage"] in ("reported", "committee_action")]
@@ -230,7 +243,7 @@ data_snapshot: data/{a.issue_date}
             continue
         seen.add(b["id"])
         rows.append([link(bill_label(b["id"]), b["source_url"]), cut(b["title"], 90), ", ".join(b["korea_terms"]),
-                     md(b["data"]["latest_action_date"]), STAGE_KO[b["data"]["stage"]], cut(b["data"]["latest_action_text"], 100)])
+                     md(b["data"]["latest_action_date"]), stage_ko(b), cut(b["data"]["latest_action_text"], 100)])
     o.append("### 한국 키워드가 제목이나 최근 행동에 있는 법안\n\n")
     o.append(table(["법안", "제목(원문)", "걸린 키워드", "최근 행동일", "단계", "최근 행동(원문)"], rows) or empty("이번 주 행동이 있거나 새로 발의된 법안 가운데 제목이나 최근 행동 문구에 한국 키워드가 있는 법안은 없음"))
     o.append("\n### 법안 문안 전문 검색 (GovInfo)\n\n")
@@ -286,7 +299,8 @@ data_snapshot: data/{a.issue_date}
         for s_ in fl:
             byday[s_["event_date"]].append(s_)
         for d_ in sorted(byday):
-            o.append(f"**{md(d_)}**\n\n")
+            bal = any("BALANCE OF THE WEEK" in (x["data"].get("day_label") or "").upper() for x in byday[d_])
+            o.append(f"**{md(d_)}{' 및 주 후반' if bal else ''}**\n\n")
             for s_ in sorted(byday[d_], key=lambda s_: (s_["data"].get("kind") != "floor_note", s_["data"].get("section") or "", s_["id"])):
                 if s_["data"]["kind"] == "floor_note":
                     o.append(f"- {esc(s_['data']['text'])}\n")

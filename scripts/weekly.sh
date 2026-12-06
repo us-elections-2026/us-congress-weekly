@@ -2,9 +2,11 @@
 # 주간 실행 묶음. 절차 정본은 PROCEDURE.md. 단계별로 따로 돌릴 수도 있다.
 #
 #   scripts/weekly.sh draft   [발행일]   # 1~2단계: 수집 -> 초안 생성 (기본 발행일: 오늘 한국 날짜)
-#   scripts/weekly.sh check   [발행일]   # 3단계 뒤: 검증 게이트(초안 모드)
-#   scripts/weekly.sh render  [발행일]   # 4단계: 게시 게이트 통과 후 렌더
-#   scripts/weekly.sh publish [발행일]   # 5단계: 커밋과 push (원격 저장소가 있을 때만)
+#   scripts/weekly.sh check   [발행일]   # 해설 뒤: 검증 게이트(초안 모드) + 링크 점검
+#   scripts/weekly.sh review  [발행일]   # Codex 교차 검토(읽기 전용) -> issues/발행일.review.md
+#   scripts/weekly.sh preview [발행일]   # 검토용 렌더(게시 게이트 없음)
+#   scripts/weekly.sh render  [발행일]   # 게시 게이트 + 링크 점검 + 검토 반영 기록 확인 후 렌더
+#   scripts/weekly.sh publish [발행일]   # 같은 게이트 재확인 후 커밋과 push
 #
 # 발행일은 한국 시간 토요일. 대상 기간은 그 직전 미국 동부 월요일~금요일.
 set -euo pipefail
@@ -26,13 +28,22 @@ case "$CMD" in
     N=$(( $(ls issues/*.qmd 2>/dev/null | wc -l) + 1 ))
     [ -f "$QMD" ] && { echo "이미 초안 있음: $QMD (덮어쓰려면 build_draft.py --force)"; exit 1; }
     $PY scripts/build_draft.py --issue-date "$ISSUE" --since "$SINCE" --until "$UNTIL" --number "$N"
+    # 봇 차단 도메인 링크 옆에 GovInfo 원문과 Voteview 보조 링크 (원천 자료와 API로 확인된 것만)
+    $PY scripts/aux_links.py "data/$ISSUE" "$QMD"
+    $PY scripts/aux_links.py "data/$ISSUE" "$QMD" --apply
     echo "다음: $QMD 의 <!-- EDIT --> 자리를 PROCEDURE.md 3단계 규칙대로 채운 뒤 'weekly.sh check $ISSUE'"
     ;;
   check)
     $PY scripts/check_issue.py "$QMD"
+    $PY scripts/check_links.py "$QMD"
+    ;;
+  review)
+    scripts/codex_review.sh run "$ISSUE"
     ;;
   render)
     $PY scripts/check_issue.py "$QMD" --publish
+    $PY scripts/check_links.py "$QMD"
+    scripts/codex_review.sh gate "$ISSUE"
     quarto render
     echo "미리보기: _site/issues/$ISSUE.html"
     ;;
@@ -44,11 +55,13 @@ case "$CMD" in
     ;;
   publish)
     $PY scripts/check_issue.py "$QMD" --publish
+    $PY scripts/check_links.py "$QMD"
+    scripts/codex_review.sh gate "$ISSUE"
     git remote get-url origin >/dev/null 2>&1 || { echo "원격 저장소(origin) 없음. 게시 중단 (PROCEDURE.md 0단계)"; exit 1; }
-    git add "$QMD" "data/$ISSUE" index.qmd archive.qmd about.qmd _quarto.yml theme scripts PROCEDURE.md README.md .github .gitignore
+    git add "$QMD" "issues/$ISSUE.links.md" "issues/$ISSUE.review.md" "data/$ISSUE" index.qmd archive.qmd about.qmd _quarto.yml theme scripts PROCEDURE.md README.md .github .gitignore
     git commit -m "주간호 $ISSUE"
     git push origin main
     ;;
   *)
-    sed -n 2,9p "$0"; exit 1;;
+    sed -n 2,11p "$0"; exit 1;;
 esac
