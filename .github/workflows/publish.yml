@@ -28,8 +28,24 @@ jobs:
       - name: Check issues
         run: |
           for f in issues/*.qmd; do python scripts/check_issue.py "$f" --publish; done
+      # 기록 게이트: 호마다 링크 점검 결과(깨진 링크 0, 봇 차단 403은 API 대조 통과분만)와
+      # Codex 검토 기록(반영 완료, 기록된 판 sha256 = 현재 qmd)이 있어야 한다
+      - name: Check links and review records
+        run: |
+          for f in issues/*.qmd; do python scripts/check_records.py "$f"; done
+      # 이 맥의 사용자 경로가 저장소 파일에 들어 있으면 배포하지 않는다
+      - name: Check for local user paths
+        run: |
+          if git ls-files -z | xargs -0 grep -IlE '/Users/[A-Za-z0-9._-]+/'; then
+            echo "위 파일에 사용자 경로가 있다"; exit 1
+          fi
       - uses: quarto-dev/quarto-actions/setup@v2
       - run: quarto render
+      - name: Check rendered site for local user paths
+        run: |
+          if grep -rIlE '/Users/[A-Za-z0-9._-]+/' _site; then
+            echo "렌더 결과에 사용자 경로가 있다"; exit 1
+          fi
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site

@@ -1,7 +1,7 @@
 # 주간 실행 절차 (정본)
 
 > 자동화 에이전트와 사람이 같은 순서로 돈다. 이 문서와 `scripts/weekly.sh`가 어긋나면 이 문서를 고치고 스크립트를 맞춘다.
-> 작성 2026-12-05, 갱신 2026-12-06(링크 점검, 보조 링크, Codex 교차 검토 추가). 0단계 완료(1호 게시).
+> 작성 2026-12-05, 갱신 2026-12-06(링크 점검, 보조 링크, Codex 교차 검토 추가), 2026-12-11(검토 판 해시, CI 기록 게이트, 게시 범위, 정정 기록). 0단계 완료(1호 게시).
 
 ## 일정
 
@@ -41,7 +41,7 @@ scripts/weekly.sh draft 2026-12-12     # 발행일 생략 시 오늘(KST)
 
 ## 3단계: 해설 쓰기 (`<!-- EDIT -->` 자리)
 
-초안의 `<!-- EDIT -->` 표시가 있는 곳만 채우고 표시는 지운다. 표는 고치지 않는다.
+초안의 `<!-- EDIT -->` 표시가 있는 곳만 채우고 표시는 지운다. 표는 고치지 않는다. 원자료 오류 때문에 표를 어쩔 수 없이 고쳤으면 `issues/ISSUE.corrections.md`에 위치, 스냅숏 값, 게재 값, 원자료 링크, 원인, 고친 날짜를 남기고 원인이 수집기면 수집기를 고친다(예 `issues/2026-12-05.corrections.md`). 스냅숏(`data/ISSUE/`)은 고치지 않는다.
 
 1. **머리말 `description`**: 그 주를 한 문장으로.
 2. **① 이번 주 요약**: 3~5줄 불릿. 각 줄은 한 사실과 그 의미 한 마디.
@@ -80,7 +80,8 @@ scripts/weekly.sh review ISSUE
   - Codex가 "판정: 지적 없음"이면 반영 기록이 자동으로 "지적 없음"이 된다.
   - 지적이 있으면 `<!-- REVIEW-RESPONSE ... -->` 표시가 남는다. 지적마다 "반영(무엇을 고쳤나)" 또는 "미반영(이유)"를 적고 표시를 지운다. 본문을 고쳤으면 4단계를 다시 돌린다.
   - Codex가 실패하거나 응답이 없으면 그 사실과 실행 로그가 적히고 표시가 남는다. 사람이 직접 확인한 뒤 "사람 확인 완료, 확인자, 날짜, 확인 범위"를 적고 표시를 지운다.
-- `scripts/codex_review.sh gate`가 이 파일이 있고 표시가 지워졌는지 본다. render와 publish가 이 게이트를 거친다.
+- `run`은 Codex가 읽은 qmd의 sha256을 "검토 판 sha256" 줄로 적는다. 반영하느라 본문을 고쳤으면 반영 기록을 다 적은 뒤 `scripts/codex_review.sh seal ISSUE`로 "반영 판 sha256"을 덧붙인다. 반영 판은 Codex가 다시 읽은 판이 아니므로 검토 판과의 차이는 git diff로 본다. 고친 양이 많으면 seal 대신 `run`을 다시 돌린다.
+- `scripts/codex_review.sh gate`가 이 파일이 있고 표시가 지워졌는지 본 뒤 `scripts/check_records.py`로 링크 점검 결과(실패 0, 403은 대조 통과분만, 결과에 적힌 "점검 판 sha256"이 현재 qmd와 같음)와 반영 기록(지적 번호마다 반영 또는 미반영, Codex 실패 때는 사람 확인 완료)과 판 해시를 확인한다. 마지막으로 적힌 판 해시(반영 판이 있으면 그것)가 현재 qmd와 다르면 통과하지 않는다. render와 publish가 이 게이트를 거친다.
 
 ## 6단계: 미리보기 (preview)
 
@@ -97,9 +98,10 @@ scripts/weekly.sh render ISSUE    # 게시 모드 검증, 링크 점검, 검토 
 ## 8단계: 승인, 커밋, push (publish)
 
 - **1~4호**: 교수님이 미리보기(`_site/issues/ISSUE.html`)와 `ISSUE.links.md`, `ISSUE.review.md`를 검토하고 승인하면 머리말을 `review_status: approved`로 바꾸고 초안 배너(`::: {.draft-banner}` 블록)를 지운다. 승인 전에는 게시하지 않는다.
-- **5호부터**: 7단계가 통과하면 자동화가 `review_status: approved`로 바꾸고 배너를 지운 뒤 게시한다. 검증, 링크 점검, 검토 게이트 가운데 하나라도 실패하면 게시하지 않고 교수님께 실패 내용을 알린다.
-- 게시는 `scripts/weekly.sh publish ISSUE`로 한다(검증, 링크 점검, 검토 게이트 재확인, 원격 저장소 확인, 커밋, push). 링크 점검 결과와 검토 파일도 함께 커밋한다.
-- 빌드 방식은 GitHub Actions(`.github/workflows/publish.yml`)다. push하면 모든 호를 게시 모드로 다시 검증한 뒤 `quarto render`하고 Pages에 배포한다(링크 점검과 Codex 검토는 API 키와 Codex가 필요하므로 로컬에서만 돈다). 배포 후 라이브 주소 `https://us-elections-2026.github.io/us-congress-weekly/issues/ISSUE.html`이 200인지 확인한다.
+- 승인 표시와 배너 삭제도 본문 변경이므로, 바꾼 뒤 `scripts/codex_review.sh seal ISSUE`를 돌리고 7단계를 다시 통과시킨다. seal 뒤에는 본문을 고치지 않는다.
+- **5호부터**: 7단계가 통과하면 자동화가 `review_status: approved`로 바꾸고 배너를 지운 뒤 seal 하고 게시한다. 검증, 링크 점검, 검토 게이트 가운데 하나라도 실패하면 게시하지 않고 교수님께 실패 내용을 알린다.
+- 게시는 `scripts/weekly.sh publish ISSUE`로 한다(검증, 링크 점검, 검토 게이트 재확인, 원격 저장소 확인, 커밋, push). 커밋에는 그 호의 파일만 넣는다(qmd, links.md, review.md, 있으면 corrections.md, `data/ISSUE/`). 이 파일들에 이 맥의 사용자 경로(`/Users/이름/`, 홈 폴더)가 있으면 게시를 멈춘다. 스크립트나 틀을 고쳤으면 게시 전에 따로 검토하고 따로 커밋한다. push는 아직 올리지 않은 커밋을 모두 올리므로 출력된 커밋 목록을 확인한다.
+- 빌드 방식은 GitHub Actions(`.github/workflows/publish.yml`)다. push하면 모든 호를 게시 모드로 다시 검증하고, 호마다 `check_records.py`로 커밋된 링크 점검 결과(실패 0)와 검토 기록(반영 완료, 판 해시 일치)을 확인하고, 저장소 파일과 렌더 결과에 사용자 경로가 없는지 본 뒤 `quarto render`하고 Pages에 배포한다. 하나라도 어기면 배포하지 않는다(링크 점검 실행과 Codex 검토 실행은 API 키와 Codex가 필요하므로 로컬에서만 돈다. CI는 그 결과 파일만 본다). 배포 후 라이브 주소 `https://us-elections-2026.github.io/us-congress-weekly/issues/ISSUE.html`이 200인지 확인한다.
 
 ## 실패 시
 

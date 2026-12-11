@@ -34,7 +34,7 @@ PROCEDURE.md         주간 실행 절차 정본 (자동화가 읽는 문서)
 ```
 
 ## 수집 파이프라인
-사이트 저장소 밖 `/Users/kang/Library/CloudStorage/Dropbox/projects/US_Congress/congress_feed/`.
+사이트 저장소 밖 `~/Library/CloudStorage/Dropbox/projects/US_Congress/congress_feed/`.
 형식은 그 폴더의 `SCHEMA.md`. 같은 자료를 한국 관련 사안 조기경보(`US_Congress/early_warning/`)도 읽는다.
 API 키는 `US_Congress/ndaa_korea/.env`에서 읽기만 하며 이 저장소에는 키가 없다.
 

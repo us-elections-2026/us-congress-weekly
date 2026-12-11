@@ -24,7 +24,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 FEED = Path(os.environ.get("CONGRESS_FEED",
-                           "/Users/kang/Library/CloudStorage/Dropbox/projects/US_Congress/congress_feed"))
+                           str(Path.home() / "Library/CloudStorage/Dropbox/projects/US_Congress/congress_feed")))
 EDIT = "<!-- EDIT -->"
 WD = ["월", "화", "수", "목", "금", "토", "일"]
 STAGE_KO = {"became_law": "법률 성립", "vetoed": "거부권", "to_president": "대통령 송부",

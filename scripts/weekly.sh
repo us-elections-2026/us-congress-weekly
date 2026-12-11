@@ -6,12 +6,12 @@
 #   scripts/weekly.sh review  [발행일]   # Codex 교차 검토(읽기 전용) -> issues/발행일.review.md
 #   scripts/weekly.sh preview [발행일]   # 검토용 렌더(게시 게이트 없음)
 #   scripts/weekly.sh render  [발행일]   # 게시 게이트 + 링크 점검 + 검토 반영 기록 확인 후 렌더
-#   scripts/weekly.sh publish [발행일]   # 같은 게이트 재확인 후 커밋과 push
+#   scripts/weekly.sh publish [발행일]   # 같은 게이트 재확인, 그 호 파일만 커밋, 사용자 경로 검사 후 push
 #
 # 발행일은 한국 시간 토요일. 대상 기간은 그 직전 미국 동부 월요일~금요일.
 set -euo pipefail
 cd "$(dirname "$0")/.."
-FEED="${CONGRESS_FEED:-/Users/kang/Library/CloudStorage/Dropbox/projects/US_Congress/congress_feed}"
+FEED="${CONGRESS_FEED:-$HOME/Library/CloudStorage/Dropbox/projects/US_Congress/congress_feed}"
 PY=python3.11
 CMD="${1:-}"
 ISSUE="${2:-$(TZ=Asia/Seoul date +%F)}"
@@ -58,8 +58,17 @@ case "$CMD" in
     $PY scripts/check_links.py "$QMD"
     scripts/codex_review.sh gate "$ISSUE"
     git remote get-url origin >/dev/null 2>&1 || { echo "원격 저장소(origin) 없음. 게시 중단 (PROCEDURE.md 0단계)"; exit 1; }
-    git add "$QMD" "issues/$ISSUE.links.md" "issues/$ISSUE.review.md" "data/$ISSUE" index.qmd archive.qmd about.qmd _quarto.yml theme scripts PROCEDURE.md README.md .github .gitignore
-    git commit -m "주간호 $ISSUE"
+    # 그 호의 파일만 커밋한다. 틀, 스크립트, 워크플로 변경은 따로 검토하고 따로 커밋한다.
+    # 목록 페이지(index.qmd, archive.qmd)는 issues/ 를 자동으로 읽으므로 호마다 고칠 필요가 없다.
+    FILES=("$QMD" "issues/$ISSUE.links.md" "issues/$ISSUE.review.md" "data/$ISSUE")
+    [ -f "issues/$ISSUE.corrections.md" ] && FILES+=("issues/$ISSUE.corrections.md")
+    # 이 맥의 사용자 경로(/Users/이름, 홈 폴더)가 공개 저장소에 들어가지 않게 한다
+    if grep -rIlE "/Users/[A-Za-z0-9._-]+/|$HOME" "${FILES[@]}"; then
+      echo "위 파일에 사용자 경로가 있다. 게시 중단"; exit 1
+    fi
+    git add -- "${FILES[@]}"
+    git commit -m "주간호 $ISSUE" -- "${FILES[@]}"
+    echo "push 할 커밋:"; git log --oneline origin/main..HEAD
     git push origin main
     ;;
   *)

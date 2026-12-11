@@ -18,6 +18,7 @@ API 키는 congress_feed 와 같은 방법으로 읽는다(환경변수 DATA_GOV
 from __future__ import annotations
 
 import csv
+import hashlib
 import io
 import os
 import re
@@ -30,7 +31,7 @@ import requests
 
 ROOT = Path(__file__).resolve().parent.parent
 ENV_FILE = Path(os.environ.get("DATA_GOV_ENV",
-                               "/Users/kang/Library/CloudStorage/Dropbox/projects/US_Congress/ndaa_korea/.env"))
+                               str(Path.home() / "Library/CloudStorage/Dropbox/projects/US_Congress/ndaa_korea/.env")))
 BLOCKED = ("www.congress.gov", "congress.gov", "www.senate.gov", "senate.gov")
 UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/131.0 Safari/537.36")
@@ -170,6 +171,7 @@ def verify_blocked(url: str, text: str) -> tuple[bool, str]:
 
 def main() -> int:
     qmd = Path(sys.argv[1])
+    qmd_sha = hashlib.sha256(qmd.read_bytes()).hexdigest()
     body = qmd.read_text(encoding="utf-8")
     links = re.findall(r"\[([^\]]*)\]\((https?://[^)\s]+)\)", body)
     seen: dict[str, str] = {}
@@ -208,6 +210,7 @@ def main() -> int:
     lines = [f"# 링크 점검 {qmd.name}", "",
              f"실행 {datetime.now(timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')}. 고유 링크 {len(seen)}개 "
              f"(통과 {counts['통과']}, 차단, 대조 통과 {counts['차단, 대조 통과']}, 실패 {counts['실패']}).", "",
+             f"점검 판 sha256: {qmd_sha}", "",
              "차단, 대조 통과는 사이트가 자동 요청을 막아 직접 열어 보지 못했지만 Congress.gov API, Voteview, Federal Register API로 대상이 실재함을 확인한 링크다.", "",
              "| 판정 | 링크 글자 | 주소 | 근거 |", "|---|---|---|---|"]
     lines += [f"| {v} | {esc(t)} | {u} | {esc(n)} |" for v, t, u, n in rows]
