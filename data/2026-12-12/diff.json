@@ -1,0 +1,336 @@
+{
+  "schema_version": "0.1",
+  "run_date": "2026-12-12",
+  "prev_run_date": "2026-12-11",
+  "files": {
+    "bills_actions.jsonl": {
+      "added": [],
+      "changed": [
+        {
+          "id": "bill:119-hr-4624",
+          "fields": [
+            "latest_action_text",
+            "stage"
+          ],
+          "before": {
+            "latest_action_text": "Signed by President.",
+            "stage": "other"
+          },
+          "after": {
+            "latest_action_text": "Became Public Law No: 119-162.",
+            "stage": "became_law"
+          }
+        }
+      ],
+      "removed": [
+        "bill:119-hjres-223",
+        "bill:119-hjres-224",
+        "bill:119-hjres-225",
+        "bill:119-hjres-226",
+        "bill:119-hjres-227",
+        "bill:119-hjres-228",
+        "bill:119-hr-11199",
+        "bill:119-hr-11200",
+        "bill:119-hr-11201",
+        "bill:119-hr-11202",
+        "bill:119-hr-11203",
+        "bill:119-hr-11204",
+        "bill:119-hr-11205",
+        "bill:119-hr-11206",
+        "bill:119-hr-11207",
+        "bill:119-hr-11208",
+        "bill:119-hr-11209",
+        "bill:119-hr-11210",
+        "bill:119-hr-11211",
+        "bill:119-hr-11212",
+        "bill:119-hr-11213",
+        "bill:119-hr-11214",
+        "bill:119-hr-11215",
+        "bill:119-hr-11216",
+        "bill:119-hr-11217",
+        "bill:119-hr-11218",
+        "bill:119-hr-11219",
+        "bill:119-hr-11220",
+        "bill:119-hr-11221",
+        "bill:119-hr-11222",
+        "bill:119-hr-11223",
+        "bill:119-hr-11224",
+        "bill:119-hr-11225",
+        "bill:119-hr-11226",
+        "bill:119-hr-11227",
+        "bill:119-hr-11228",
+        "bill:119-hr-11229",
+        "bill:119-hr-11230",
+        "bill:119-hr-11231",
+        "bill:119-hr-11232",
+        "bill:119-hr-11233",
+        "bill:119-hr-11234",
+        "bill:119-hr-11237",
+        "bill:119-hr-11238",
+        "bill:119-hr-11239",
+        "bill:119-hr-11240",
+        "bill:119-hr-11241",
+        "bill:119-hr-1628",
+        "bill:119-hr-1682",
+        "bill:119-hr-185",
+        "bill:119-hr-2347",
+        "bill:119-hr-2709",
+        "bill:119-hr-3495",
+        "bill:119-hr-3514",
+        "bill:119-hr-4382",
+        "bill:119-hr-4449",
+        "bill:119-hr-5267",
+        "bill:119-hr-6652",
+        "bill:119-hr-7257",
+        "bill:119-hr-900",
+        "bill:119-hres-1684",
+        "bill:119-hres-1685",
+        "bill:119-hres-1686",
+        "bill:119-s-1433",
+        "bill:119-s-1552",
+        "bill:119-s-1748",
+        "bill:119-s-2357",
+        "bill:119-s-2644",
+        "bill:119-s-3501",
+        "bill:119-s-3542",
+        "bill:119-s-3929",
+        "bill:119-s-4103",
+        "bill:119-s-4199",
+        "bill:119-s-4407",
+        "bill:119-s-4489",
+        "bill:119-s-4595",
+        "bill:119-s-4767",
+        "bill:119-s-5463",
+        "bill:119-s-5849",
+        "bill:119-s-5850",
+        "bill:119-s-5851",
+        "bill:119-s-5852",
+        "bill:119-s-5853",
+        "bill:119-s-5854",
+        "bill:119-s-5855",
+        "bill:119-s-5856",
+        "bill:119-s-5857",
+        "bill:119-s-5858",
+        "bill:119-s-5859",
+        "bill:119-s-5860",
+        "bill:119-s-5861",
+        "bill:119-s-5862",
+        "bill:119-s-5863",
+        "bill:119-s-5864",
+        "bill:119-s-5866",
+        "bill:119-s-791",
+        "bill:119-sjres-204",
+        "bill:119-sjres-209",
+        "bill:119-sjres-210",
+        "bill:119-sres-982",
+        "bill:119-sres-983",
+        "bill:119-sres-984"
+      ]
+    },
+    "bills_new.jsonl": {
+      "added": [],
+      "changed": [],
+      "removed": [
+        "bill:119-hjres-223",
+        "bill:119-hjres-224",
+        "bill:119-hjres-225",
+        "bill:119-hjres-226",
+        "bill:119-hjres-227",
+        "bill:119-hjres-228",
+        "bill:119-hr-11199",
+        "bill:119-hr-11200",
+        "bill:119-hr-11201",
+        "bill:119-hr-11202",
+        "bill:119-hr-11203",
+        "bill:119-hr-11204",
+        "bill:119-hr-11205",
+        "bill:119-hr-11206",
+        "bill:119-hr-11207",
+        "bill:119-hr-11208",
+        "bill:119-hr-11209",
+        "bill:119-hr-11210",
+        "bill:119-hr-11211",
+        "bill:119-hr-11212",
+        "bill:119-hr-11213",
+        "bill:119-hr-11214",
+        "bill:119-hr-11215",
+        "bill:119-hr-11216",
+        "bill:119-hr-11217",
+        "bill:119-hr-11218",
+        "bill:119-hr-11219",
+        "bill:119-hr-11220",
+        "bill:119-hr-11221",
+        "bill:119-hr-11222",
+        "bill:119-hr-11223",
+        "bill:119-hr-11224",
+        "bill:119-hr-11225",
+        "bill:119-hr-11226",
+        "bill:119-hr-11227",
+        "bill:119-hr-11228",
+        "bill:119-hr-11229",
+        "bill:119-hr-11230",
+        "bill:119-hr-11231",
+        "bill:119-hr-11232",
+        "bill:119-hr-11233",
+        "bill:119-hr-11234",
+        "bill:119-hr-11235",
+        "bill:119-hr-11236",
+        "bill:119-hr-11237",
+        "bill:119-hr-11238",
+        "bill:119-hr-11239",
+        "bill:119-hr-11240",
+        "bill:119-hr-11241",
+        "bill:119-hres-1684",
+        "bill:119-hres-1685",
+        "bill:119-hres-1686",
+        "bill:119-s-5848",
+        "bill:119-s-5849",
+        "bill:119-s-5850",
+        "bill:119-s-5851",
+        "bill:119-s-5852",
+        "bill:119-s-5853",
+        "bill:119-s-5854",
+        "bill:119-s-5855",
+        "bill:119-s-5856",
+        "bill:119-s-5857",
+        "bill:119-s-5858",
+        "bill:119-s-5859",
+        "bill:119-s-5860",
+        "bill:119-s-5861",
+        "bill:119-s-5862",
+        "bill:119-s-5863",
+        "bill:119-s-5864",
+        "bill:119-s-5865",
+        "bill:119-s-5866",
+        "bill:119-sres-982",
+        "bill:119-sres-983",
+        "bill:119-sres-984"
+      ]
+    },
+    "committee_meetings.jsonl": {
+      "added": [],
+      "changed": [],
+      "removed": [
+        "meeting:119-house-119622",
+        "meeting:119-senate-338900"
+      ]
+    },
+    "committee_reports.jsonl": {
+      "added": [],
+      "changed": [
+        {
+          "id": "report:119-srpt-176-1",
+          "fields": [
+            "issued_in_window"
+          ],
+          "before": {
+            "issued_in_window": true
+          },
+          "after": {
+            "issued_in_window": false
+          }
+        },
+        {
+          "id": "report:119-srpt-178-1",
+          "fields": [
+            "issued_in_window"
+          ],
+          "before": {
+            "issued_in_window": true
+          },
+          "after": {
+            "issued_in_window": false
+          }
+        },
+        {
+          "id": "report:119-srpt-180-1",
+          "fields": [
+            "issued_in_window"
+          ],
+          "before": {
+            "issued_in_window": true
+          },
+          "after": {
+            "issued_in_window": false
+          }
+        }
+      ],
+      "removed": [
+        "report:119-hrpt-330-1",
+        "report:119-hrpt-885-1",
+        "report:119-hrpt-891-1",
+        "report:119-hrpt-894-1",
+        "report:119-hrpt-895-1",
+        "report:119-hrpt-897-1",
+        "report:119-srpt-166-1",
+        "report:119-srpt-177-1"
+      ]
+    },
+    "congressional_record.jsonl": {
+      "added": [],
+      "changed": [],
+      "removed": [
+        "crec:CREC-2026-12-03-pt1-PgE1328",
+        "crec:CREC-2026-12-03-pt1-PgS5934",
+        "crec:CREC-2026-12-03-pt1-PgS5936-2",
+        "crec:issue-172-183",
+        "crec:issue-172-184"
+      ]
+    },
+    "federal_register.jsonl": {
+      "added": [],
+      "changed": [],
+      "removed": [
+        "fr:2026-24453",
+        "fr:2026-24459",
+        "fr:2026-24542",
+        "fr:2026-24543",
+        "fr:2026-24544",
+        "fr:2026-24545",
+        "fr:2026-24546",
+        "fr:2026-24547",
+        "fr:2026-24548",
+        "fr:2026-24549",
+        "fr:2026-24550",
+        "fr:2026-24551",
+        "fr:2026-24554",
+        "fr:2026-24555",
+        "fr:2026-24558",
+        "fr:2026-24559",
+        "fr:2026-24600",
+        "fr:2026-24611",
+        "fr:2026-24664",
+        "fr:2026-24666",
+        "fr:2026-24669",
+        "fr:2026-24671"
+      ]
+    },
+    "korea_text_hits.jsonl": {
+      "added": [],
+      "changed": [],
+      "removed": []
+    },
+    "schedule.jsonl": {
+      "added": [],
+      "changed": [],
+      "removed": []
+    },
+    "votes.jsonl": {
+      "added": [],
+      "changed": [],
+      "removed": [
+        "vote:house-2026-339",
+        "vote:senate-119-2-288",
+        "vote:senate-119-2-289",
+        "vote:senate-119-2-290",
+        "vote:senate-119-2-291",
+        "vote:senate-119-2-292",
+        "vote:senate-119-2-293"
+      ]
+    }
+  },
+  "korea": {
+    "added": [],
+    "changed": []
+  }
+}

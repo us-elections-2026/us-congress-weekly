@@ -1,0 +1,165 @@
+{
+  "schema_version": "0.1",
+  "run_date": "2026-12-12",
+  "run_started_at": "2026-12-12T00:02:39Z",
+  "run_finished_at": "2026-12-12T00:10:05Z",
+  "window": {
+    "since": "2026-12-07",
+    "until": "2026-12-12",
+    "schedule_until": "2026-12-26"
+  },
+  "sources": [
+    {
+      "name": "congress_gov_api:bills",
+      "status": "ok",
+      "records": 1211,
+      "note": ""
+    },
+    {
+      "name": "congress_gov_api:senate_committee_meetings",
+      "status": "ok",
+      "records": 23,
+      "note": ""
+    },
+    {
+      "name": "congress_gov_api:daily_congressional_record",
+      "status": "ok",
+      "records": 4,
+      "note": ""
+    },
+    {
+      "name": "govinfo_api:crec_korea_search",
+      "status": "ok",
+      "records": 16,
+      "note": ""
+    },
+    {
+      "name": "govinfo_api:bills_korea_search",
+      "status": "ok",
+      "records": 4,
+      "note": ""
+    },
+    {
+      "name": "congress_gov_api:committee_reports",
+      "status": "ok",
+      "records": 19,
+      "note": ""
+    },
+    {
+      "name": "clerk_house:rollcall_xml",
+      "status": "ok",
+      "records": 16,
+      "note": ""
+    },
+    {
+      "name": "senate_gov:rollcall_xml",
+      "status": "blocked",
+      "records": 0,
+      "note": "HTTP 403 (Voteview로 대체)"
+    },
+    {
+      "name": "voteview:senate",
+      "status": "ok",
+      "records": 9,
+      "note": "창 안 최신 표결일 2026-12-10"
+    },
+    {
+      "name": "majorityleader:weekly_schedule",
+      "status": "ok",
+      "records": 62,
+      "note": "WEEK OF DECEMBER 7"
+    },
+    {
+      "name": "senate_gov:floor_schedule",
+      "status": "blocked",
+      "records": 0,
+      "note": "HTTP 403"
+    },
+    {
+      "name": "docs_house:committee_calendar",
+      "status": "ok",
+      "records": 25,
+      "note": ""
+    },
+    {
+      "name": "federal_register:ustr_all",
+      "status": "ok",
+      "records": 1,
+      "note": ""
+    },
+    {
+      "name": "federal_register:commerce_232",
+      "status": "ok",
+      "records": 6,
+      "note": ""
+    },
+    {
+      "name": "federal_register:bis_rules",
+      "status": "ok",
+      "records": 1,
+      "note": ""
+    },
+    {
+      "name": "federal_register:ita_korea",
+      "status": "ok",
+      "records": 9,
+      "note": ""
+    },
+    {
+      "name": "federal_register:treasury_cfius",
+      "status": "ok",
+      "records": 0,
+      "note": ""
+    },
+    {
+      "name": "federal_register:treasury_ofac_rules",
+      "status": "ok",
+      "records": 0,
+      "note": ""
+    },
+    {
+      "name": "federal_register:korea_any",
+      "status": "ok",
+      "records": 12,
+      "note": ""
+    }
+  ],
+  "files": {
+    "bills_actions.jsonl": {
+      "records": 422,
+      "sha1": "c00be8b4c110b2f84e58fbcf7da07f58a0eae3cf"
+    },
+    "bills_new.jsonl": {
+      "records": 228,
+      "sha1": "aa6be6d98ebd65bf8a34b7087fb73b15deb53e01"
+    },
+    "committee_meetings.jsonl": {
+      "records": 47,
+      "sha1": "71323b02dc4ed56b6d5917493fa4d6ac7623a956"
+    },
+    "congressional_record.jsonl": {
+      "records": 20,
+      "sha1": "dbdf6aa06c919024e92054470858bebf8a42b37d"
+    },
+    "korea_text_hits.jsonl": {
+      "records": 4,
+      "sha1": "1daf4112b24b7443d28552385414e5105a86a3fe"
+    },
+    "committee_reports.jsonl": {
+      "records": 19,
+      "sha1": "cc1df5c59250d93d6aefa6092a14ba621974468e"
+    },
+    "votes.jsonl": {
+      "records": 25,
+      "sha1": "5fcd55c5b3ca43185a3c82ccbffb96ee480ed400"
+    },
+    "schedule.jsonl": {
+      "records": 62,
+      "sha1": "69b79d3c9e9fe9de962be452b2079e2d959fd037"
+    },
+    "federal_register.jsonl": {
+      "records": 18,
+      "sha1": "6915492333d3085f55fe26f725ecec9d09efb002"
+    }
+  }
+}

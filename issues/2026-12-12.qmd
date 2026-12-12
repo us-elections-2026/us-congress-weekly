@@ -1,0 +1,435 @@
+---
+title: "미국 의회 주간호 2호 (12/7(월)~12/12(토))"
+date: 2026-12-12
+description: "하원 롤콜 16건, 상원 롤콜 9건, 법률 성립 7건의 한 주였다. NDAA(H.R. 11244) 심의 규칙안이 하원에서 부결됐고, 한국 관련으로는 상무부의 한국산 철강 반덤핑 공고 5건이 나왔다."
+categories: [주간호]
+review_status: approved
+week_since: 2026-12-07
+week_until: 2026-12-12
+data_snapshot: data/2026-12-12
+---
+
+[대상 기간 2026-12-07 ~ 2026-12-12 (미국 동부시간). 자료 수집 2026-12-12T00:10:05Z (UTC). 근거 자료 `data/2026-12-12/`]{.as-of}
+
+## ① 이번 주 요약
+
+::: {.summary}
+- **NDAA가 하원 본회의 문턱에서 멈췄다.** 12/10 H.R. 11244(Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027)를 심의에 올리는 규칙안 H.Res. 1691이 197 대 224로 부결됐다(롤콜 351). 공화당 14명이 반대했다. 같은 날 S. 4668(Protect College Sports Act of 2026) 규칙안 H.Res. 1692도 205 대 220으로 부결됐다.
+- **농업법안은 하원을 통과했다.** H.R. 11270(Farm, Food, and National Security Act)이 12/11 376 대 43으로 통과했다. 반대는 모두 공화당이었다.
+- **이번 주 법률 7건이 성립했다**(Public Law 119-156부터 119-162까지). 하원은 의원 주식거래 금지 법안 H.R. 11236을 242 대 177로 표결했으나 3분의 2에 못 미쳐 부결됐고, H.R. 11235(Stop Insider Trading Act)는 296 대 126으로 통과했다.
+- **상원은 인준과 절차 표결이 중심이었다.** 연방지방법원 판사 2명을 인준했고, 우크라이나 지원 법안 H.R. 2913의 심의 개시 토론종결은 45 대 50으로 부결됐다. 사우디아라비아 민간 원자력 협정 불승인 결의 S.J.Res. 221의 심의 개시 동의도 49 대 50으로 부결됐다.
+- **한국 관련 사안은 이번 주에도 행정부에서 나왔다.** 상무부 국제무역청이 한국산 유정용 강관, 후판, 냉연강판, 못 등에 대한 반덤핑 공고 5건을 냈다. 제목이나 최근 행동에 한국이 들어간 법안은 없었다. 다음 주 12/14 하원 규칙위원회가 H.R. 11244를 다시 다룰 예정이다.
+:::
+## ② 본회의
+
+### 통과, 부결, 단계 변화
+이번 주 단계 변화의 다수는 우체국 명명 법안 같은 상원 만장일치 처리와 상원 접수 기록이다. 먼저 볼 것은 법률 성립 7건과 부결 표시 행이다. H.R. 11245와 S. 4668의 부결 표시는 법안 자체가 아니라 심의 규칙안(H.Res. 1691, H.Res. 1692)이 부결된 기록이다. H.R. 2913의 "심의 개시 동의 부결" 표시도 정확히는 심의 개시 동의에 대한 토론종결이 45 대 50으로 부결된 것이고(상원 롤콜 300), 최근 행동은 그 표결의 재심 동의 제출이다.
+
+| 최근 행동일 | 법안 | 제목(원문) | 단계 | 최근 행동(원문) |
+|---|---|---|---|---|
+| 12/7(월) | [S. 4631](https://www.congress.gov/bill/119th-congress/senate-bill/4631) ([원문](https://www.govinfo.gov/app/details/BILLS-119s4631eah)) | Expanding Whistleblower Protections for Contractors Act of 2026 | 양원 조정 | Message on House action received in Senate and at desk: House amendment to Senate bill. |
+| 12/7(월) | [S. 921](https://www.congress.gov/bill/119th-congress/senate-bill/921) ([원문](https://www.govinfo.gov/app/details/BILLS-119s921eah)) | Tyler’s Law | 양원 조정 | Message on House action received in Senate and at desk: House amendment to Senate bill. |
+| 12/7(월) | [S.Res. 979](https://www.congress.gov/bill/119th-congress/senate-resolution/979) ([원문](https://www.govinfo.gov/app/details/BILLS-119sres979ats)) | An executive resolution authorizing the en bloc consideration in Executive Sess… | 상원 통과 | Resolution agreed to in Senate without amendment by Yea-Nay Vote. 51 - 43. Record Vote Number: 294. |
+| 12/7(월) | [S.Res. 986](https://www.congress.gov/bill/119th-congress/senate-resolution/986) ([원문](https://www.govinfo.gov/app/details/BILLS-119sres986ats)) | A resolution designating December 2026 as "National Homeless Children and Youth… | 상원 통과 | Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent. (conside… |
+| 12/7(월) | [S.Res. 987](https://www.congress.gov/bill/119th-congress/senate-resolution/987) ([원문](https://www.govinfo.gov/app/details/BILLS-119sres987ats)) | A resolution designating the week beginning on October 10, 2026, as "National W… | 상원 통과 | Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent. (conside… |
+| 12/7(월) | [S.Res. 988](https://www.congress.gov/bill/119th-congress/senate-resolution/988) ([원문](https://www.govinfo.gov/app/details/BILLS-119sres988ats)) | A resolution celebrating the 200th anniversary of Jefferson Barracks in Missour… | 상원 통과 | Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent. (conside… |
+| 12/8(화) | [H.J.Res. 210](https://www.congress.gov/bill/119th-congress/house-joint-resolution/210) ([원문](https://www.govinfo.gov/app/details/BILLS-119hjres210rds)) | Providing for congressional disapproval under chapter 8 of title 5, United Stat… | 양원 조정 | Message on Senate action sent to the House. |
+| 12/8(화) | [H.J.Res. 213](https://www.congress.gov/bill/119th-congress/house-joint-resolution/213) ([원문](https://www.govinfo.gov/app/details/BILLS-119hjres213rds)) | Providing for congressional disapproval under chapter 8 of title 5, United Stat… | 양원 조정 | Message on Senate action sent to the House. |
+| 12/8(화) | [H.R. 2846](https://www.congress.gov/bill/119th-congress/house-bill/2846) ([원문](https://www.govinfo.gov/app/details/BILLS-119hr2846pcs)) | To amend title II of the Public Health Service Act to include as an additional… | 양원 조정 | Message on Senate action sent to the House. |
+| 12/8(화) | [H.R. 3491](https://www.congress.gov/bill/119th-congress/house-bill/3491) ([원문](https://www.govinfo.gov/app/details/BILLS-119hr3491rfs)) | DeOndra Dixon INCLUDE Project Act of 2025 | 양원 조정 | Message on Senate action sent to the House. |
+| 12/8(화) | [H.R. 6392](https://www.congress.gov/bill/119th-congress/house-bill/6392) ([원문](https://www.govinfo.gov/app/details/BILLS-119hr6392pcs)) | Home School Graduation Recognition Act | 양원 조정 | Message on Senate action sent to the House. |
+| 12/8(화) | [S.J.Res. 221](https://www.congress.gov/bill/119th-congress/senate-joint-resolution/221) ([원문](https://www.govinfo.gov/app/details/BILLS-119sjres221pcs)) | A joint resolution providing for congressional disapproval of the agreement for… | 심의 개시 동의 부결 | Motion to proceed to consideration of measure rejected in Senate by Yea-Nay Vote. 49 - 50. Record Vote Number: 298. (CR… |
+| 12/9(수) | [H.R. 1008](https://www.congress.gov/bill/119th-congress/house-bill/1008) ([원문](https://www.govinfo.gov/app/details/BILLS-119hr1008rs)) | To designate the facility of the United States Postal Service located at 298 Ro… | 양원 조정 | Message on Senate action sent to the House. |
+| 12/9(수) | [H.R. 1009](https://www.congress.gov/bill/119th-congress/house-bill/1009) ([원문](https://www.govinfo.gov/app/details/BILLS-119hr1009rs)) | To designate the facility of the United States Postal Service located at 86 Mai… | 양원 조정 | Message on Senate action sent to the House. |
+| 12/9(수) | [H.R. 10443](https://www.congress.gov/bill/119th-congress/house-bill/10443) ([원문](https://www.govinfo.gov/app/details/BILLS-119hr10443eh)) | American Procurement Improvement Act of 2026 | 하원 통과 | Received in the Senate and Read twice and referred to the Committee on Homeland Security and Governmental Affairs. |
+| 12/9(수) | [H.R. 11236](https://www.congress.gov/bill/119th-congress/house-bill/11236) ([원문](https://www.govinfo.gov/app/details/BILLS-119hr11236ih)) | Banning Congressional, Presidential and Judicial Stock Trading Act | 부결 | On motion to suspend the rules and pass the bill Failed by the Yeas and Nays: (2/3 required): 242 - 177, 1 Present (Rol… |
+| 12/9(수) | [H.R. 1155](https://www.congress.gov/bill/119th-congress/house-bill/1155) ([원문](https://www.govinfo.gov/app/details/BILLS-119hr1155rfs)) | Recovery of Stolen Checks Act | 법률 성립 | Became Public Law No: 119-157. |
+| 12/9(수) | [H.R. 1190](https://www.congress.gov/bill/119th-congress/house-bill/1190) ([원문](https://www.govinfo.gov/app/details/BILLS-119hr1190rfs)) | Expanding Access to Capital for Rural Job Creators Act | 법률 성립 | Became Public Law No: 119-158. |
+| 12/9(수) | [H.R. 1372](https://www.congress.gov/bill/119th-congress/house-bill/1372) ([원문](https://www.govinfo.gov/app/details/BILLS-119hr1372rs)) | To designate the facility of the United States Postal Service located at 300 Ma… | 양원 조정 | Message on Senate action sent to the House. |
+| 12/9(수) | [H.R. 1431](https://www.congress.gov/bill/119th-congress/house-bill/1431) ([원문](https://www.govinfo.gov/app/details/BILLS-119hr1431rs)) | To designate the facility of the United States Postal Service located at 2407 S… | 양원 조정 | Message on Senate action sent to the House. |
+| 12/9(수) | [H.R. 1706](https://www.congress.gov/bill/119th-congress/house-bill/1706) ([원문](https://www.govinfo.gov/app/details/BILLS-119hr1706rs)) | To designate the facility of the United States Postal Service located at 1200 W… | 양원 조정 | Message on Senate action sent to the House. |
+| 12/9(수) | [H.R. 1830](https://www.congress.gov/bill/119th-congress/house-bill/1830) ([원문](https://www.govinfo.gov/app/details/BILLS-119hr1830rs)) | To designate the facility of the United States Postal Service located at 840 Fr… | 양원 조정 | Message on Senate action sent to the House. |
+| 12/9(수) | [H.R. 1964](https://www.congress.gov/bill/119th-congress/house-bill/1964) ([원문](https://www.govinfo.gov/app/details/BILLS-119hr1964eh)) | Las Cruces Bataan Memorial Clinic Act | 하원 통과 | Received in the Senate. |
+| 12/9(수) | [H.R. 1993](https://www.congress.gov/bill/119th-congress/house-bill/1993) ([원문](https://www.govinfo.gov/app/details/BILLS-119hr1993rds)) | 25th Anniversary of 9/11 Commemorative Coin Act | 양원 조정 | Message on Senate action sent to the House. |
+| 12/9(수) | [H.R. 2175](https://www.congress.gov/bill/119th-congress/house-bill/2175) ([원문](https://www.govinfo.gov/app/details/BILLS-119hr2175rs)) | To designate the facility of the United States Postal Service located at 130 So… | 양원 조정 | Message on Senate action sent to the House. |
+| 12/9(수) | [H.R. 2317](https://www.congress.gov/bill/119th-congress/house-bill/2317) ([원문](https://www.govinfo.gov/app/details/BILLS-119hr2317eas)) | Northern Nevada Economic Development and Conservation Act of 2026 | 양원 조정 | Message on Senate action sent to the House. |
+| 12/9(수) | [H.R. 2466](https://www.congress.gov/bill/119th-congress/house-bill/2466) ([원문](https://www.govinfo.gov/app/details/BILLS-119hr2466rs)) | To designate the facility of the United States Postal Service located at 5225 H… | 양원 조정 | Message on Senate action sent to the House. |
+| 12/9(수) | [H.R. 2478](https://www.congress.gov/bill/119th-congress/house-bill/2478) ([원문](https://www.govinfo.gov/app/details/BILLS-119hr2478rfs)) | Financial Exploitation Prevention Act of 2025 | 법률 성립 | Became Public Law No: 119-159. |
+| 12/9(수) | [H.R. 2488](https://www.congress.gov/bill/119th-congress/house-bill/2488) ([원문](https://www.govinfo.gov/app/details/BILLS-119hr2488eh)) | To designate the facility of the United States Postal Service located at 3817 M… | 하원 통과 | Received in the Senate. |
+| 12/9(수) | [H.R. 2913](https://www.congress.gov/bill/119th-congress/house-bill/2913) ([원문](https://www.govinfo.gov/app/details/BILLS-119hr2913pcs)) | Ukraine Support Act | 심의 개시 동의 부결 | Motion by Senator Thune to reconsider the vote by which cloture on the motion to proceed to the measure was not invoked… |
+| 12/9(수) | [H.R. 323](https://www.congress.gov/bill/119th-congress/house-bill/323) ([원문](https://www.govinfo.gov/app/details/BILLS-119hr323rs)) | To designate the facility of the United States Postal Service located at 80 Pro… | 양원 조정 | Message on Senate action sent to the House. |
+| 12/9(수) | [H.R. 3350](https://www.congress.gov/bill/119th-congress/house-bill/3350) ([원문](https://www.govinfo.gov/app/details/BILLS-119hr3350rs)) | To designate the facility of the United States Postal Service located at 340 Ea… | 양원 조정 | Message on Senate action sent to the House. |
+| 12/9(수) | [H.R. 3393](https://www.congress.gov/bill/119th-congress/house-bill/3393) ([원문](https://www.govinfo.gov/app/details/BILLS-119hr3393rs)) | To designate the facility of the United States Postal Service located at 12208… | 양원 조정 | Message on Senate action sent to the House. |
+| 12/9(수) | [H.R. 4283](https://www.congress.gov/bill/119th-congress/house-bill/4283) ([원문](https://www.govinfo.gov/app/details/BILLS-119hr4283eh)) | To designate the facility of the United States Postal Service located at 1157 W… | 하원 통과 | Received in the Senate. |
+| 12/9(수) | [H.R. 4635](https://www.congress.gov/bill/119th-congress/house-bill/4635) ([원문](https://www.govinfo.gov/app/details/BILLS-119hr4635rs)) | To designate the facility of the United States Postal Service located at 890 Ea… | 양원 조정 | Message on Senate action sent to the House. |
+| 12/9(수) | [H.R. 4662](https://www.congress.gov/bill/119th-congress/house-bill/4662) ([원문](https://www.govinfo.gov/app/details/BILLS-119hr4662rs)) | To designate the facility of the United States Postal Service located at 6444 S… | 양원 조정 | Message on Senate action sent to the House. |
+| 12/9(수) | [H.R. 4707](https://www.congress.gov/bill/119th-congress/house-bill/4707) ([원문](https://www.govinfo.gov/app/details/BILLS-119hr4707rs)) | To designate the facility of the United States Postal Service located at 1019 A… | 양원 조정 | Message on Senate action sent to the House. |
+| 12/9(수) | [H.R. 4931](https://www.congress.gov/bill/119th-congress/house-bill/4931) ([원문](https://www.govinfo.gov/app/details/BILLS-119hr4931eas)) | National Park System Long-Term Lease Investment Act | 양원 조정 | Message on Senate action sent to the House. |
+| 12/9(수) | [H.R. 5058](https://www.congress.gov/bill/119th-congress/house-bill/5058) ([원문](https://www.govinfo.gov/app/details/BILLS-119hr5058rs)) | To designate the facility of the United States Postal Service located at 46164… | 양원 조정 | Message on Senate action sent to the House. |
+| 12/9(수) | [H.R. 5235](https://www.congress.gov/bill/119th-congress/house-bill/5235) ([원문](https://www.govinfo.gov/app/details/BILLS-119hr5235rs)) | Skills-Based Federal Contracting Act of 2025 | 법률 성립 | Became Public Law No: 119-160. |
+| 12/9(수) | [H.R. 5349](https://www.congress.gov/bill/119th-congress/house-bill/5349) ([원문](https://www.govinfo.gov/app/details/BILLS-119hr5349eas)) | TAS Act | 양원 조정 | Message on Senate action sent to the House. |
+| 12/9(수) | [H.R. 5517](https://www.congress.gov/bill/119th-congress/house-bill/5517) ([원문](https://www.govinfo.gov/app/details/BILLS-119hr5517eh)) | Northern Border Security Enhancement and Review Act | 양원 조정 | Message on Senate action sent to the House. |
+| 12/9(수) | [H.R. 5773](https://www.congress.gov/bill/119th-congress/house-bill/5773) ([원문](https://www.govinfo.gov/app/details/BILLS-119hr5773rs)) | To designate the facility of the United States Postal Service at 1300 East Nort… | 양원 조정 | Message on Senate action sent to the House. |
+| 12/9(수) | [H.R. 5831](https://www.congress.gov/bill/119th-congress/house-bill/5831) ([원문](https://www.govinfo.gov/app/details/BILLS-119hr5831rs)) | To designate the facility of the United States Postal Service located at 306 So… | 양원 조정 | Message on Senate action sent to the House. |
+| 12/9(수) | [H.R. 6020](https://www.congress.gov/bill/119th-congress/house-bill/6020) ([원문](https://www.govinfo.gov/app/details/BILLS-119hr6020rs)) | To designate the facility of the United States Postal Service located at 14855… | 양원 조정 | Message on Senate action sent to the House. |
+| 12/9(수) | [H.R. 6099](https://www.congress.gov/bill/119th-congress/house-bill/6099) ([원문](https://www.govinfo.gov/app/details/BILLS-119hr6099eh)) | To designate the facility of the United States Postal Service located at 2200 S… | 하원 통과 | Received in the Senate. |
+| 12/9(수) | [H.R. 6247](https://www.congress.gov/bill/119th-congress/house-bill/6247) ([원문](https://www.govinfo.gov/app/details/BILLS-119hr6247rs)) | To designate the facility of the United States Postal Service located at 13355… | 양원 조정 | Message on Senate action sent to the House. |
+| 12/9(수) | [H.R. 6310](https://www.congress.gov/bill/119th-congress/house-bill/6310) ([원문](https://www.govinfo.gov/app/details/BILLS-119hr6310rs)) | To designate the facility of the United States Postal Service located at 3570 O… | 양원 조정 | Message on Senate action sent to the House. |
+| 12/9(수) | [H.R. 6317](https://www.congress.gov/bill/119th-congress/house-bill/6317) ([원문](https://www.govinfo.gov/app/details/BILLS-119hr6317rs)) | To designate the facility of the United States Postal Service located at 12109… | 양원 조정 | Message on Senate action sent to the House. |
+| 12/9(수) | [H.R. 6332](https://www.congress.gov/bill/119th-congress/house-bill/6332) ([원문](https://www.govinfo.gov/app/details/BILLS-119hr6332rs)) | To designate the facility of the United States Postal Service located at 10660… | 양원 조정 | Message on Senate action sent to the House. |
+| 12/9(수) | [H.R. 6685](https://www.congress.gov/bill/119th-congress/house-bill/6685) ([원문](https://www.govinfo.gov/app/details/BILLS-119hr6685eh)) | To amend the Internal Revenue Code of 1986 to establish an exception for multie… | 하원 통과 | Received in the Senate and Read twice and referred to the Committee on Finance. |
+| 12/9(수) | [H.R. 6808](https://www.congress.gov/bill/119th-congress/house-bill/6808) ([원문](https://www.govinfo.gov/app/details/BILLS-119hr6808rs)) | To designate the facility of the United States Postal Service located at 417 We… | 양원 조정 | Message on Senate action sent to the House. |
+| 12/9(수) | [H.R. 6869](https://www.congress.gov/bill/119th-congress/house-bill/6869) ([원문](https://www.govinfo.gov/app/details/BILLS-119hr6869rh)) | To amend the Aamodt Litigation Settlement Act to modify a provision relating to… | 하원 통과 | Received in the Senate. |
+| 12/9(수) | [H.R. 6995](https://www.congress.gov/bill/119th-congress/house-bill/6995) ([원문](https://www.govinfo.gov/app/details/BILLS-119hr6995rs)) | To designate the facility of the United States Postal Service located at 825 Hi… | 양원 조정 | Message on Senate action sent to the House. |
+| 12/9(수) | [H.R. 7809](https://www.congress.gov/bill/119th-congress/house-bill/7809) ([원문](https://www.govinfo.gov/app/details/BILLS-119hr7809rs)) | To designate the facility of the United States Postal Service located at 201 Ea… | 양원 조정 | Message on Senate action sent to the House. |
+| 12/9(수) | [H.R. 8225](https://www.congress.gov/bill/119th-congress/house-bill/8225) ([원문](https://www.govinfo.gov/app/details/BILLS-119hr8225eh)) | To designate the facility of the United States Postal Service located at 111 So… | 하원 통과 | Received in the Senate. |
+| 12/9(수) | [H.R. 8326](https://www.congress.gov/bill/119th-congress/house-bill/8326) ([원문](https://www.govinfo.gov/app/details/BILLS-119hr8326eh)) | To designate the facility of the United States Postal Service located at 16 Rev… | 하원 통과 | Received in the Senate. |
+| 12/9(수) | [H.R. 8359](https://www.congress.gov/bill/119th-congress/house-bill/8359) ([원문](https://www.govinfo.gov/app/details/BILLS-119hr8359eh)) | To change the address of the postal facility designated in honor of Specialist… | 하원 통과 | Received in the Senate. |
+| 12/9(수) | [H.R. 8419](https://www.congress.gov/bill/119th-congress/house-bill/8419) ([원문](https://www.govinfo.gov/app/details/BILLS-119hr8419eh)) | To designate the facility of the United States Postal Service located at 3255 N… | 하원 통과 | Received in the Senate. |
+| 12/9(수) | [H.R. 8945](https://www.congress.gov/bill/119th-congress/house-bill/8945) ([원문](https://www.govinfo.gov/app/details/BILLS-119hr8945eh)) | To designate the facility of the United States Postal Service located at 86–014… | 하원 통과 | Received in the Senate. |
+| 12/9(수) | [H.R. 8999](https://www.congress.gov/bill/119th-congress/house-bill/8999) ([원문](https://www.govinfo.gov/app/details/BILLS-119hr8999eh)) | To designate the facility of the United States Postal Service located at 324 Wa… | 하원 통과 | Received in the Senate. |
+| 12/9(수) | [H.R. 9026](https://www.congress.gov/bill/119th-congress/house-bill/9026) ([원문](https://www.govinfo.gov/app/details/BILLS-119hr9026eh)) | To designate the facility of the United States Postal Service located at 80 Atl… | 하원 통과 | Received in the Senate. |
+| 12/9(수) | [H.R. 9489](https://www.congress.gov/bill/119th-congress/house-bill/9489) ([원문](https://www.govinfo.gov/app/details/BILLS-119hr9489eh)) | GRACE for Military Survivors Act | 하원 통과 | Received in the Senate. |
+| 12/9(수) | [H.R. 9496](https://www.congress.gov/bill/119th-congress/house-bill/9496) ([원문](https://www.govinfo.gov/app/details/BILLS-119hr9496rfs)) | End Tax Penalties on American Hostages Act | 법률 성립 | Became Public Law No: 119-161. |
+| 12/9(수) | [H.R. 973](https://www.congress.gov/bill/119th-congress/house-bill/973) ([원문](https://www.govinfo.gov/app/details/BILLS-119hr973rds)) | Setting Consumer Standards for Lithium-Ion Batteries Act | 법률 성립 | Became Public Law No: 119-156. |
+| 12/9(수) | [S. 546](https://www.congress.gov/bill/119th-congress/senate-bill/546) ([원문](https://www.govinfo.gov/app/details/BILLS-119s546eah)) | Technical Correction to the Shoshone-Paiute Tribes of the Duck Valley Reservati… | 양원 조정 | Message on House action received in Senate and at desk: House amendment to Senate bill. |
+| 12/9(수) | [S.Con.Res. 40](https://www.congress.gov/bill/119th-congress/senate-concurrent-resolution/40) ([원문](https://www.govinfo.gov/app/details/BILLS-119sconres40pcs)) | A concurrent resolution setting forth the congressional budget for the United S… | 심의 개시 동의 부결 | Motion to proceed to consideration of measure rejected in Senate by Yea-Nay Vote. 40 - 58. Record Vote Number: 299. (CR… |
+| 12/9(수) | [S.Res. 990](https://www.congress.gov/bill/119th-congress/senate-resolution/990) | A resolution designating December 6, 2026, as "National Miners Day". | 상원 통과 | Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent. (conside… |
+| 12/9(수) | [S.Res. 991](https://www.congress.gov/bill/119th-congress/senate-resolution/991) | A resolution recognizing 30 years of partnership between the State of Iowa and… | 상원 통과 | Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent. (conside… |
+| 12/10(목) | [H.Con.Res. 128](https://www.congress.gov/bill/119th-congress/house-concurrent-resolution/128) | Providing for corrections in the enrollment of H.R. 1520. | 하원 통과 | Received in the Senate. |
+| 12/10(목) | [H.R. 11235](https://www.congress.gov/bill/119th-congress/house-bill/11235) ([원문](https://www.govinfo.gov/app/details/BILLS-119hr11235ih)) | Stop Insider Trading Act | 하원 통과 | Received in the Senate. |
+| 12/10(목) | [H.R. 11245](https://www.congress.gov/bill/119th-congress/house-bill/11245) ([원문](https://www.govinfo.gov/app/details/BILLS-119hr11245ih)) | Foreign Intelligence Accountability Act | 부결 | Rule H. Res. 1691 failed passage of House. |
+| 12/10(목) | [H.R. 11270](https://www.congress.gov/bill/119th-congress/house-bill/11270) ([원문](https://www.govinfo.gov/app/details/BILLS-119hr11270ih)) | Farm, Food, and National Security Act of 2026 | 하원 통과 | Rule H. Res. 1693 passed House. |
+| 12/10(목) | [H.R. 2290](https://www.congress.gov/bill/119th-congress/house-bill/2290) ([원문](https://www.govinfo.gov/app/details/BILLS-119hr2290eas)) | World War II Women's Memorial Location Act | 양원 조정 | Message on Senate action sent to the House. |
+| 12/10(목) | [H.R. 2306](https://www.congress.gov/bill/119th-congress/house-bill/2306) ([원문](https://www.govinfo.gov/app/details/BILLS-119hr2306eas)) | Adams Memorial-Great American Heroes Act | 양원 조정 | Message on Senate action sent to the House. |
+| 12/10(목) | [H.R. 2785](https://www.congress.gov/bill/119th-congress/house-bill/2785) ([원문](https://www.govinfo.gov/app/details/BILLS-119hr2785eh)) | New Mexico Land Grant-Mercedes Historical or Traditional Use Cooperation and Co… | 하원 통과 | Received in the Senate. |
+| 12/10(목) | [H.R. 3286](https://www.congress.gov/bill/119th-congress/house-bill/3286) ([원문](https://www.govinfo.gov/app/details/BILLS-119hr3286eh)) | Mammoth Cave National Park Boundary Adjustment Act of 2026 | 하원 통과 | Received in the Senate. |
+| 12/10(목) | [H.R. 4624](https://www.congress.gov/bill/119th-congress/house-bill/4624) ([원문](https://www.govinfo.gov/app/details/BILLS-119hr4624eas)) | Muhammad Ali American Boxing Revival Act of 2026 | 법률 성립 | Became Public Law No: 119-162. |
+| 12/10(목) | [H.R. 5362](https://www.congress.gov/bill/119th-congress/house-bill/5362) ([원문](https://www.govinfo.gov/app/details/BILLS-119hr5362rfs)) | To name the Department of Veterans Affairs multispecialty clinic in Marietta, G… | 상원 통과 | Passed Senate without amendment by Unanimous Consent. (consideration: CR S6149) |
+| 12/10(목) | [H.R. 5645](https://www.congress.gov/bill/119th-congress/house-bill/5645) ([원문](https://www.govinfo.gov/app/details/BILLS-119hr5645eh)) | Pray Safe Act of 2025 | 하원 통과 | Received in the Senate and Read twice and referred to the Committee on Homeland Security and Governmental Affairs. |
+| 12/10(목) | [H.R. 6007](https://www.congress.gov/bill/119th-congress/house-bill/6007) ([원문](https://www.govinfo.gov/app/details/BILLS-119hr6007rfs)) | To name the Department of Veterans Affairs community-based outpatient clinic in… | 상원 통과 | Passed Senate without amendment by Unanimous Consent. (consideration: CR S6150) |
+| 12/10(목) | [H.R. 7031](https://www.congress.gov/bill/119th-congress/house-bill/7031) ([원문](https://www.govinfo.gov/app/details/BILLS-119hr7031eh)) | Making National Parks Safer Act | 하원 통과 | Received in the Senate. |
+| 12/10(목) | [H.R. 7254](https://www.congress.gov/bill/119th-congress/house-bill/7254) ([원문](https://www.govinfo.gov/app/details/BILLS-119hr7254eh)) | To amend the National Trails System Act to direct the Secretary of the Interior… | 하원 통과 | Received in the Senate. |
+| 12/10(목) | [H.R. 7495](https://www.congress.gov/bill/119th-congress/house-bill/7495) ([원문](https://www.govinfo.gov/app/details/BILLS-119hr7495eh)) | To authorize the establishment of memorials to the Wisconsin infantry officers… | 하원 통과 | Received in the Senate. |
+| 12/10(목) | [H.R. 7613](https://www.congress.gov/bill/119th-congress/house-bill/7613) ([원문](https://www.govinfo.gov/app/details/BILLS-119hr7613eas)) | ROTOR Act | 양원 조정 | Message on Senate action sent to the House. |
+| 12/10(목) | [H.R. 7882](https://www.congress.gov/bill/119th-congress/house-bill/7882) ([원문](https://www.govinfo.gov/app/details/BILLS-119hr7882eh)) | To provide for the leasing of certain deposits of minerals located within the C… | 하원 통과 | Received in the Senate. |
+| 12/10(목) | [H.R. 8276](https://www.congress.gov/bill/119th-congress/house-bill/8276) ([원문](https://www.govinfo.gov/app/details/BILLS-119hr8276eh)) | Quindaro Townsite National Historic Landmark Act | 하원 통과 | Received in the Senate. |
+| 12/10(목) | [H.R. 8409](https://www.congress.gov/bill/119th-congress/house-bill/8409) ([원문](https://www.govinfo.gov/app/details/BILLS-119hr8409eh)) | Post-Disaster Protection Act | 하원 통과 | Received in the Senate and Read twice and referred to the Committee on Homeland Security and Governmental Affairs. |
+| 12/10(목) | [H.R. 8546](https://www.congress.gov/bill/119th-congress/house-bill/8546) ([원문](https://www.govinfo.gov/app/details/BILLS-119hr8546eh)) | Pechanga Band of Indians Water Rights Settlement Technical Amendments Act | 하원 통과 | Received in the Senate and Read twice and referred to the Committee on Indian Affairs. |
+| 12/10(목) | [H.R. 8597](https://www.congress.gov/bill/119th-congress/house-bill/8597) ([원문](https://www.govinfo.gov/app/details/BILLS-119hr8597eh)) | Air Traffic Situational Awareness Enhancement Act | 하원 통과 | Received in the Senate. Read twice. Placed on Senate Legislative Calendar under General Orders. Calendar No. 772. |
+| 12/10(목) | [H.R. 8674](https://www.congress.gov/bill/119th-congress/house-bill/8674) ([원문](https://www.govinfo.gov/app/details/BILLS-119hr8674eh)) | Geese House Site Conveyance Act | 하원 통과 | Received in the Senate. |
+| 12/10(목) | [H.R. 8735](https://www.congress.gov/bill/119th-congress/house-bill/8735) ([원문](https://www.govinfo.gov/app/details/BILLS-119hr8735eh)) | American Sovereignty and Monterey Historic Military Site Study Act | 하원 통과 | Received in the Senate. |
+| 12/10(목) | [H.R. 9148](https://www.congress.gov/bill/119th-congress/house-bill/9148) ([원문](https://www.govinfo.gov/app/details/BILLS-119hr9148eh)) | Scipio Jones House Assessment Act | 하원 통과 | Received in the Senate. |
+| 12/10(목) | [H.R. 9416](https://www.congress.gov/bill/119th-congress/house-bill/9416) ([원문](https://www.govinfo.gov/app/details/BILLS-119hr9416eh)) | Ocmulgee Mounds National Park Redesignation Act | 하원 통과 | Received in the Senate. |
+| 12/10(목) | [S. 1051](https://www.congress.gov/bill/119th-congress/senate-bill/1051) ([원문](https://www.govinfo.gov/app/details/BILLS-119s1051rh)) | Historic Greenwood District—Black Wall Street National Monument Establishment A… | 양원 조정 | Message on Senate action sent to the House. |
+| 12/10(목) | [S. 1759](https://www.congress.gov/bill/119th-congress/senate-bill/1759) ([원문](https://www.govinfo.gov/app/details/BILLS-119s1759es)) | Supersonic Aviation Modernization Act | 상원 통과 | Passed Senate with an amendment by Unanimous Consent. (consideration: CR S6150-6151; text of amendment in the nature of… |
+| 12/10(목) | [S. 4167](https://www.congress.gov/bill/119th-congress/senate-bill/4167) ([원문](https://www.govinfo.gov/app/details/BILLS-119s4167es)) | HBCU Research Capacity Act | 상원 통과 | Passed Senate without amendment by Voice Vote. (consideration: CR S6152; text: CR S6152) |
+| 12/10(목) | [S. 432](https://www.congress.gov/bill/119th-congress/senate-bill/432) ([원문](https://www.govinfo.gov/app/details/BILLS-119s432eah)) | Fort Ontario Holocaust Refugee Shelter National Historical Park Establishment A… | 양원 조정 | Message on House action received in Senate and at desk: House amendment to Senate bill. |
+| 12/10(목) | [S. 4573](https://www.congress.gov/bill/119th-congress/senate-bill/4573) ([원문](https://www.govinfo.gov/app/details/BILLS-119s4573es)) | Regional Great Lakes Partnership Act of 2026 | 상원 통과 | Passed Senate with an amendment by Unanimous Consent. (consideration: CR S6151; text of amendment in the nature of a su… |
+| 12/10(목) | [S. 4668](https://www.congress.gov/bill/119th-congress/senate-bill/4668) ([원문](https://www.govinfo.gov/app/details/BILLS-119s4668es)) | Protect College Sports Act of 2026 | 부결 | Rule H. Res. 1692 failed passage of House. |
+| 12/10(목) | [S. 4691](https://www.congress.gov/bill/119th-congress/senate-bill/4691) ([원문](https://www.govinfo.gov/app/details/BILLS-119s4691es)) | Disaster Communications Coordination and Preparedness Act | 상원 통과 | Passed Senate without amendment by Unanimous Consent. (consideration: CR S6150; text: CR S6150) |
+| 12/10(목) | [S. 5171](https://www.congress.gov/bill/119th-congress/senate-bill/5171) ([원문](https://www.govinfo.gov/app/details/BILLS-119s5171es)) | Children's Artificial Intelligence Toy Safety Act of 2026 | 상원 통과 | Passed Senate with an amendment by Unanimous Consent. (consideration: CR S6151-6152; text: CR S6151-6152) |
+| 12/10(목) | [S.Res. 932](https://www.congress.gov/bill/119th-congress/senate-resolution/932) ([원문](https://www.govinfo.gov/app/details/BILLS-119sres932is)) | A resolution requesting information on Venezuela's human rights practices pursu… | 부결 | Motion to discharge Senate Committee on Foreign Relations rejected by Yea-Nay Vote. 46 - 50. Record Vote Number: 302. (… |
+| 12/10(목) | [S.Res. 998](https://www.congress.gov/bill/119th-congress/senate-resolution/998) | A resolution commending the Natchitoches Christmas Festival on the occasion of… | 상원 통과 | Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent. (conside… |
+| 12/10(목) | [S.Res. 999](https://www.congress.gov/bill/119th-congress/senate-resolution/999) | A resolution designating the week of October 18 through 24, 2026, as "National… | 상원 통과 | Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent. (conside… |
+
+: {.striped}
+
+단계는 Congress.gov 최근 행동 문구에서 규칙으로 분류한 것이며 원문 문구가 정본이다. 한 주 안에 여러 단계를 거친 법안은 마지막 단계만 보인다.
+
+### 표결로 확인된 최종 처리
+
+| 날짜 | 원 | 롤콜 | 안건 | 내용(원문) | 표결 질문 | 결과 | 찬–반 |
+|---|---|---|---|---|---|---|---|
+| 12/7(월) | 상원 | [294](https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00294.htm) ([Voteview](https://voteview.com/rollcall/RS1190953)) | [S.Res. 979](https://www.congress.gov/bill/119th-congress/senate-resolution/979) ([원문](https://www.govinfo.gov/app/details/BILLS-119sres979ats)) | An executive resolution authorizing the en bloc consideration in Executive Sess… | On the Resolution | Resolution Agreed to | 51–43 |
+| 12/8(화) | 하원 | [340](https://clerk.house.gov/Votes/2026340) | [S. 3897](https://www.congress.gov/bill/119th-congress/senate-bill/3897) ([원문](https://www.govinfo.gov/app/details/BILLS-119s3897es)) | Officer John Barnes and Chief Michael Ansbro Public Safety Officers’ Benefit Pr… | On Motion to Suspend the Rules and Pass | Passed | 392–8 |
+| 12/8(화) | 하원 | [341](https://clerk.house.gov/Votes/2026341) | [S. 4395](https://www.congress.gov/bill/119th-congress/senate-bill/4395) ([원문](https://www.govinfo.gov/app/details/BILLS-119s4395es)) | Terrorism Risk Insurance Program Reauthorization Act | On Motion to Suspend the Rules and Pass | Passed | 379–23 |
+| 12/8(화) | 상원 | [296](https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00296.htm) ([Voteview](https://voteview.com/rollcall/RS1190955)) | PN 127211 | Trevor Scott Pemberton, of Oklahoma, to be United States District Judge for the… | On the Nomination | Nomination Confirmed | 53–43 |
+| 12/9(수) | 하원 | [342](https://clerk.house.gov/Votes/2026342) | [S. 675](https://www.congress.gov/bill/119th-congress/senate-bill/675) ([원문](https://www.govinfo.gov/app/details/BILLS-119s675rh)) | Theodore Roosevelt Presidential Library Act | On Motion to Suspend the Rules and Pass | Passed | 390–31 |
+| 12/9(수) | 하원 | [345](https://clerk.house.gov/Votes/2026345) | [H.R. 11236](https://www.congress.gov/bill/119th-congress/house-bill/11236) ([원문](https://www.govinfo.gov/app/details/BILLS-119hr11236ih)) | Banning Congressional, Presidential and Judicial Stock Trading Act | On Motion to Suspend the Rules and Pass | Failed | 242–177 |
+| 12/9(수) | 하원 | [346](https://clerk.house.gov/Votes/2026346) | [H.R. 11235](https://www.congress.gov/bill/119th-congress/house-bill/11235) ([원문](https://www.govinfo.gov/app/details/BILLS-119hr11235ih)) | Stop Insider Trading Act | On Motion to Suspend the Rules and Pass | Passed | 296–126 |
+| 12/10(목) | 하원 | [354](https://clerk.house.gov/Votes/2026354) | [H.Con.Res. 126](https://www.congress.gov/bill/119th-congress/house-concurrent-resolution/126) ([원문](https://www.govinfo.gov/app/details/BILLS-119hconres126ih)) | Directing the President, pursuant to section 5(c) of the War Powers Resolution,… | On Agreeing to the Resolution | Passed | 213–208 |
+| 12/10(목) | 상원 | [301](https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00301.htm) ([Voteview](https://voteview.com/rollcall/RS1190960)) | PN 127216 | Zachary Paul West, of Oklahoma, to be United States District Judge for the East… | On the Nomination | Nomination Confirmed | 51–46 |
+| 12/11(금) | 하원 | [355](https://clerk.house.gov/Votes/2026355) | [H.R. 11270](https://www.congress.gov/bill/119th-congress/house-bill/11270) ([원문](https://www.govinfo.gov/app/details/BILLS-119hr11270ih)) | Farm, Food, and National Security Act | On Passage | Passed | 376–43 |
+
+: {.striped}
+
+발성 표결(voice vote)과 만장일치 동의로 처리된 안건은 롤콜이 없어 위 단계 표에만 나온다. 인준 표결(Nomination)도 여기에 넣었다.
+
+### 하원 표결
+
+| 날짜 | 롤콜 | 안건 | 표결 질문 | 내용 | 결과 | 전체 찬–반 | 공화 찬–반 | 민주 찬–반 | 이탈표 |
+|---|---|---|---|---|---|---|---|---|---|
+| 12/8(화) | [340](https://clerk.house.gov/Votes/2026340) | S 3897 | On Motion to Suspend the Rules and Pass | Officer John Barnes and Chief Michael Ansbro Public Safety Officers’… | Passed | 392–8 | 192–8 | 199–0 | 8 (R 8) |
+| 12/8(화) | [341](https://clerk.house.gov/Votes/2026341) | S 4395 | On Motion to Suspend the Rules and Pass | Terrorism Risk Insurance Program Reauthorization Act | Passed | 379–23 | 178–23 | 200–0 | 23 (R 23) |
+| 12/9(수) | [342](https://clerk.house.gov/Votes/2026342) | S 675 | On Motion to Suspend the Rules and Pass | Theodore Roosevelt Presidential Library Act | Passed | 390–31 | 181–31 | 208–0 | 31 (R 31) |
+| 12/9(수) | [343](https://clerk.house.gov/Votes/2026343) | H RES 1689 | On Motion to Suspend the Rules and Agree | Providing for the concurrence by the House in the Senate amendment to… | Passed | 344–74 | 183–24 | 160–50 | 74 (D 50, R 24) |
+| 12/9(수) | [344](https://clerk.house.gov/Votes/2026344) | H RES 1690 | On Motion to Table | Impeaching President Donald J. Trump for high crimes and misdemeanors | Passed | 232–149 | 213–0 | 18–149 | 18 (D 18) |
+| 12/9(수) | [345](https://clerk.house.gov/Votes/2026345) | H R 11236 | On Motion to Suspend the Rules and Pass | Banning Congressional, Presidential and Judicial Stock Trading Act | Failed | 242–177 | 155–54 | 86–123 | 140 (D 86, R 54) |
+| 12/9(수) | [346](https://clerk.house.gov/Votes/2026346) | H R 11235 | On Motion to Suspend the Rules and Pass | Stop Insider Trading Act | Passed | 296–126 | 212–1 | 83–125 | 84 (D 83, R 1) |
+| 12/10(목) | [347](https://clerk.house.gov/Votes/2026347) | ADJOURN | On Motion to Adjourn |  | Failed | 12–343 | 12–149 | 0–193 | 12 (R 12) |
+| 12/10(목) | [348](https://clerk.house.gov/Votes/2026348) | H RES 1692 | On Ordering the Previous Question | Providing for consideration of the bill (S. 4668) Protect College Spo… | Passed | 212–211 | 209–3 | 2–208 | 5 (D 2, R 3) |
+| 12/10(목) | [349](https://clerk.house.gov/Votes/2026349) | H RES 1692 | On Agreeing to the Resolution | Providing for consideration of the bill (S. 4668) Protect College Spo… | Failed | 205–220 | 202–12 | 2–208 | 14 (D 2, R 12) |
+| 12/10(목) | [350](https://clerk.house.gov/Votes/2026350) | H RES 1691 | On Ordering the Previous Question | Providing for consideration of the bill (H.R. 11244) Michael D. Roger… | Passed | 212–210 | 211–1 | 0–209 | 1 (Biggs (AZ)(R-AZ)) |
+| 12/10(목) | [351](https://clerk.house.gov/Votes/2026351) | H RES 1691 | On Agreeing to the Resolution | Providing for consideration of the bill (H.R. 11244) Michael D. Roger… | Failed | 197–224 | 196–14 | 0–210 | 14 (R 14) |
+| 12/10(목) | [352](https://clerk.house.gov/Votes/2026352) | H RES 1693 | On Ordering the Previous Question | Providing for consideration of the bill (H.R. 11270) to provide for t… | Passed | 409–8 | 201–8 | 207–0 | 8 (R 8) |
+| 12/10(목) | [353](https://clerk.house.gov/Votes/2026353) | H RES 1693 | On Agreeing to the Resolution | Providing for consideration of the bill (H.R. 11270) to provide for t… | Passed | 404–17 | 195–17 | 208–0 | 17 (R 17) |
+| 12/10(목) | [354](https://clerk.house.gov/Votes/2026354) | H CON RES 126 | On Agreeing to the Resolution | Directing the President, pursuant to section 5(c) of the War Powers R… | Passed | 213–208 | 4–207 | 209–0 | 4 (Davidson(R-OH), Fitzpatrick(R-PA), Mace(R-SC), Massie(R-KY)) |
+| 12/11(금) | [355](https://clerk.house.gov/Votes/2026355) | H R 11270 | On Passage | Farm, Food, and National Security Act | Passed | 376–43 | 168–43 | 207–0 | 43 (R 43) |
+
+: {.striped}
+
+### 상원 표결
+
+| 날짜 | 롤콜 | 안건 | 표결 질문 | 내용 | 결과 | 전체 찬–반 | 공화 찬–반 | 민주 찬–반 | 이탈표 |
+|---|---|---|---|---|---|---|---|---|---|
+| 12/7(월) | [294](https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00294.htm) ([Voteview](https://voteview.com/rollcall/RS1190953)) | SRES979 | On the Resolution | An executive resolution authorizing the en bloc consideration in Exec… | Resolution Agreed to | 51–43 | 51–0 | 0–41 | 0 |
+| 12/8(화) | [295](https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00295.htm) ([Voteview](https://voteview.com/rollcall/RS1190954)) | PN127211 | On the Cloture Motion | Trevor Scott Pemberton, of Oklahoma, to be United States District Jud… | Cloture Motion Agreed to | 53–46 | 53–0 | 0–44 | 0 |
+| 12/8(화) | [296](https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00296.htm) ([Voteview](https://voteview.com/rollcall/RS1190955)) | PN127211 | On the Nomination | Trevor Scott Pemberton, of Oklahoma, to be United States District Jud… | Nomination Confirmed | 53–43 | 53–0 | 0–41 | 0 |
+| 12/8(화) | [297](https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00297.htm) ([Voteview](https://voteview.com/rollcall/RS1190956)) | PN127216 | On the Cloture Motion | Zachary Paul West, of Oklahoma, to be United States District Judge fo… | Cloture Motion Agreed to | 53–44 | 53–0 | 0–42 | 0 |
+| 12/8(화) | [298](https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00298.htm) ([Voteview](https://voteview.com/rollcall/RS1190957)) | SJRES221 | On the Motion to Proceed | A joint resolution providing for congressional disapproval of the agr… | Motion to Proceed Rejected | 49–50 | 3–50 | 44–0 | 3 (COLLINS, Susan Margaret(R-ME), KENNEDY, John Neely(R-LA), PAUL, Rand(R-KY)) |
+| 12/9(수) | [299](https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00299.htm) ([Voteview](https://voteview.com/rollcall/RS1190958)) | SCONRES40 | On the Motion to Proceed | A concurrent resolution setting forth the congressional budget for th… | Motion to Proceed Rejected | 40–58 | 40–13 | 0–43 | 13 (R 13) |
+| 12/9(수) | [300](https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00300.htm) ([Voteview](https://voteview.com/rollcall/RS1190959)) | HR2913 | On Cloture on the Motion to Proceed | A bill to authorize support for Ukraine, and for other purposes. | Cloture on the Motion to Proceed Rejected | 45–50 | 45–6 | 0–42 | 6 (R 6) |
+| 12/10(목) | [301](https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00301.htm) ([Voteview](https://voteview.com/rollcall/RS1190960)) | PN127216 | On the Nomination | Zachary Paul West, of Oklahoma, to be United States District Judge fo… | Nomination Confirmed | 51–46 | 51–0 | 0–44 | 0 |
+| 12/10(목) | [302](https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00302.htm) ([Voteview](https://voteview.com/rollcall/RS1190961)) | SRES932 | On the Motion to Discharge | A resolution requesting information on Venezuela's human rights pract… | Motion to Discharge Rejected | 46–50 | 1–49 | 43–1 | 2 (FETTERMAN, John Karl(D-PA), PAUL, Rand(R-KY)) |
+
+: {.striped}
+
+상원 표결은 senate.gov가 수집 서버에 403을 돌려주어 Voteview(voteview.com) 자료로 대신했다. 수집 시점 Voteview 자료 기준이다(창 안 최신 표결일 2026-12-10). 그 뒤 상원 표결이 있었는지는 이번 호에서 확인하지 못했다. 이탈표는 같은 정당 다수와 반대로 투표한 의원 수이며 무소속은 계산하지 않는다.
+
+## ③ 위원회
+
+하원 위원회 회의는 12/9와 12/10에 몰렸다. 외교위원회 동아시아태평양소위의 해양 안보 청문회가 12/9 일정에, 중국의 의약품 공급망 지배 청문회가 12/10 일정에 올랐다(후자는 일정 변경 표시). 표의 상태는 일정 자료 기준이며 실제 개최 여부는 확인하지 않았다. 위원회 보고서 가운데 발간일이 이번 주인 것은 H. Rept. 119-926, 119-927, 119-928 세 건이며 모두 본회의 심의 규칙 보고서다.
+
+### 청문회와 마크업
+
+| 날짜 | 원 | 위원회 | 제목(원문) | 유형 | 상태 |
+|---|---|---|---|---|---|
+| 12/8(화) | 상원 | Senate Judiciary | [Business meeting to consider the nominations of Gregory Todd Butler, of Mississippi, to be United States Circ…](https://www.congress.gov/event/119th-congress/senate-event/338913) | Open Business Meeting | Scheduled |
+| 12/8(화) | 상원 | Senate Commerce, Science, and Transportation | [Business meeting to consider the nominations of Peter A. Feldman, of the District of Columbia, to be a Commis…](https://www.congress.gov/event/119th-congress/senate-event/338914) | Open Business Meeting | Scheduled |
+| 12/9(수) | 하원 | Subcommittee on Federal Lands (Committee on Natural Resourc… | [Legislative Hearing on 12 bills:  H.R. 1472 (Rep. Hageman), “Wyoming Public Lands Initiative Act of 2025” ; H…](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119591) | Hearing | Scheduled |
+| 12/9(수) | 하원 | East Asia and Pacific Subcommittee (Committee on Foreign Af… | [Turning the Tide: An America First Agenda for Oceans Security and Prosperity](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119625) |  | Scheduled |
+| 12/9(수) | 하원 | Europe Subcommittee (Committee on Foreign Affairs) | [Escalation and Looming Threats: Immediate Security Challenges in the Baltic States](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119626) |  | Scheduled |
+| 12/9(수) | 하원 | South and Central Asia Subcommittee (Committee on Foreign A… | [The Rise of Robotics: The Next Front in the AI Arms Race](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119627) |  | Scheduled |
+| 12/9(수) | 하원 | Committee on Small Business | [“Protecting What You Make: Safeguarding America’s Intellectual Property.”](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119628) |  | Scheduled |
+| 12/9(수) | 하원 | Subcommittee on Health, Employment, Labor, and Pensions (Co… | ["The Perfect Child: Big Bills, Bigger Questions"](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119629) |  | Scheduled |
+| 12/9(수) | 하원 | Committee on Agriculture | ["For the Purpose of Receiving Testimony from Dr. Scott Hutchins, Under Secretary of Research, Education, and…](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119630) |  | Scheduled |
+| 12/9(수) | 하원 | Committee on Rules | [S. 4668 – Protect College Sports Act of 2026; H.R. 11244 – Michael D. Rogers National Defense Authorization A…](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119638) |  | Scheduled |
+| 12/9(수) | 상원 | Senate Veterans' Affairs | [Hearings to examine from blueprint to execution, focusing on examining the management and implementation of V…](https://www.congress.gov/event/119th-congress/senate-event/338915) | Open Hearing | Scheduled |
+| 12/9(수) | 상원 | Senate Aging (Special) | [Hearings to examine fraud and American seniors, focusing on information you need to know.](https://www.congress.gov/event/119th-congress/senate-event/338916) | Open Hearing | Scheduled |
+| 12/9(수) | 상원 | Senate Intelligence (Select) | [Hearings to examine how China-linked transnational criminal organizations affect the American people.](https://www.congress.gov/event/119th-congress/senate-event/338918) | Open Hearing | Scheduled |
+| 12/9(수) | 상원 | Senate Energy and Natural Resources | [Hearings to examine S.157, to authorize certain States to take certain actions on certain Federal land to sec…](https://www.congress.gov/event/119th-congress/senate-event/338919) | Open Hearing | Scheduled |
+| 12/10(목) | 하원 | Committee on Transportation and Infrastructure | [H.R. 11242, the Coast Guard Support and Marine Safety Improvement Act of 2026](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119582) |  | Scheduled |
+| 12/10(목) | 하원 | East Asia and Pacific Subcommittee (Committee on Foreign Af… | [The Hidden Chokepoint: China’s Dominance in Pharmaceuticals](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119606) |  | Rescheduled |
+| 12/10(목) | 하원 | Subcommittee on Cybersecurity and Infrastructure Protection… | [“Not If, But When: Frontier AI, Encryption Risks, and America’s Readiness for a Major Incident”](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119613) |  | Scheduled |
+| 12/10(목) | 하원 | Committee on Veterans' Affairs | [“Beyond Go-Live: VA Electronic Health Record Modernization Status Update”](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119631) |  | Scheduled |
+| 12/10(목) | 하원 | Permanent Select Committee on Intelligence | [Foreign CI Threats to Advanced U.S. Technology Companies (CLOSED)](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119632) |  | Rescheduled |
+| 12/10(목) | 하원 | Committee on Education and Workforce | ["From Red Tape to Results: Reforming College Accreditation"](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119634) |  | Scheduled |
+| 12/10(목) | 하원 | Subcommittee on Courts, Intellectual Property, Artificial I… | [“Agents of Change: The Current State of Artificial Intelligence Policy”](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119635) |  | Scheduled |
+| 12/10(목) | 하원 | Subcommittee on Transportation and Maritime Security (Commi… | [“Emerging Drone Threats and the Security of America’s Critical Infrastructure: Lessons from Ukraine, Iran, an…](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119636) |  | Scheduled |
+| 12/10(목) | 하원 | Committee on Ways and Means | [Tax Policy and the American Film and Television Industries](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119637) |  | Scheduled |
+| 12/10(목) | 상원 | Senate Armed Services | [Hearings to examine the nominations of Lieutenant General Patrick D. Frank, USA, to be general and Commander,…](https://www.congress.gov/event/119th-congress/senate-event/338911) | Open Hearing | Scheduled |
+| 12/10(목) | 상원 | Senate Homeland Security and Governmental Affairs | [Hearings to examine the nomination of Kirsten Davies, of Tennessee, to be National Cyber Director.](https://www.congress.gov/event/119th-congress/senate-event/338920) | Open Hearing | Scheduled |
+| 12/10(목) | 상원 | Senate Health, Education, Labor, and Pensions | [Business meeting to consider the nominations of Matthew Zandi, of California, to be a Member of the Equal Emp…](https://www.congress.gov/event/119th-congress/senate-event/338921) | Open Business Meeting | Scheduled |
+| 12/10(목) | 상원 | Senate Intelligence (Select) | [Closed business meeting to consider certain intelligence matters.](https://www.congress.gov/event/119th-congress/senate-event/338940) | Closed Business Meeting | Scheduled |
+| 12/11(금) | 상원 | Senate Homeland Security and Governmental Affairs | [Business meeting to consider the nominations of Kirsten Davies, of Tennessee, to be National Cyber Director,…](https://www.congress.gov/event/119th-congress/senate-event/338941) | Open Business Meeting | Scheduled |
+
+: {.striped}
+
+하원은 docs.house.gov 일별 일정, 상원은 Congress.gov 위원회 회의 자료다. 하원 회의 유형은 제목에 hearing 또는 markup이 있을 때만 적었다.
+
+### 위원회 보고서
+
+| 발간일 | 보고서 | 제목(원문) | 위원회 | 관련 법안 | 기간 내 발간 |
+|---|---|---|---|---|---|
+| 9/22(화) | [S. Rept. 119-147](https://www.congress.gov/congressional-report/119th-congress/senate-report/147/1) ([원문](https://www.govinfo.gov/app/details/CRPT-119srpt147)) | PIT RIVER LAND TRANSFER ACT OF 2026 | Indian Affairs Committee | H.R. 2400 | 아니오 |
+| 11/24(화) | [H. Rept. 119-889](https://www.congress.gov/congressional-report/119th-congress/house-report/889/1) ([원문](https://www.govinfo.gov/app/details/CRPT-119hrpt889)) | TASKFORCE FOR RECOGNIZING AND AVERTING PAYMENT SCAMS ACT | Financial Services Committee | H.R. 4936 | 아니오 |
+| 11/24(화) | [H. Rept. 119-890](https://www.congress.gov/congressional-report/119th-congress/house-report/890/1) ([원문](https://www.govinfo.gov/app/details/CRPT-119hrpt890)) | CIVIL INVESTIGATIVE DEMAND REFORM ACT OF 2026 | Financial Services Committee | H.R. 1653 | 아니오 |
+| 11/24(화) | [H. Rept. 119-892](https://www.congress.gov/congressional-report/119th-congress/house-report/892/1) ([원문](https://www.govinfo.gov/app/details/CRPT-119hrpt892)) | SECURING FACILITIES FOR MENTAL HEALTH SERVICES ACT | Financial Services Committee | H.R. 7030 | 아니오 |
+| 11/24(화) | [H. Rept. 119-893](https://www.congress.gov/congressional-report/119th-congress/house-report/893/1) ([원문](https://www.govinfo.gov/app/details/CRPT-119hrpt893)) | AMERICAN LENDING FAIRNESS ACT OF 2026 | Financial Services Committee | H.R. 7866 | 아니오 |
+| 11/30(월) | [S. Rept. 119-168](https://www.congress.gov/congressional-report/119th-congress/senate-report/168/1) ([원문](https://www.govinfo.gov/app/details/CRPT-119srpt168)) | SATELLITE AND TELECOMMUNICATIONS STREAMLINING ACT | Commerce, Science, and Transportation Committee | S. 3639 | 아니오 |
+| 11/30(월) | [S. Rept. 119-169](https://www.congress.gov/congressional-report/119th-congress/senate-report/169/1) | REGIONAL GREAT LAKES PARTNERSHIP ACT OF 2026 | Commerce, Science, and Transportation Committee | S. 4573 | 아니오 |
+| 11/30(월) | [S. Rept. 119-170](https://www.congress.gov/congressional-report/119th-congress/senate-report/170/1) ([원문](https://www.govinfo.gov/app/details/CRPT-119srpt170)) | CHILDREN'S ARTIFICIAL INTELLIGENCE TOY SAFETY ACT OF 2026 | Commerce, Science, and Transportation Committee | S. 5171 | 아니오 |
+| 12/1(화) | [S. Rept. 119-171](https://www.congress.gov/congressional-report/119th-congress/senate-report/171/1) ([원문](https://www.govinfo.gov/app/details/CRPT-119srpt171)) | VIRGINIA GRAEME BAKER POOL AND SPA SAFETY REAUTHORIZATION ACT | Commerce, Science, and Transportation Committee | S. 3467 | 아니오 |
+| 12/2(수) | [S. Rept. 119-172](https://www.congress.gov/congressional-report/119th-congress/senate-report/172/1) ([원문](https://www.govinfo.gov/app/details/CRPT-119srpt172)) | EASTERN BAND OF CHEROKEE HISTORIC LANDS REACQUISITION ACT | Indian Affairs Committee | H.R. 226 | 아니오 |
+| 12/2(수) | [S. Rept. 119-173](https://www.congress.gov/congressional-report/119th-congress/senate-report/173/1) ([원문](https://www.govinfo.gov/app/details/CRPT-119srpt173)) | AN ACT TO AUTHORIZE, RATIFY, AND CONFIRM THE AGREEMENT OF SETTLEMENT AND COMPRO… | Indian Affairs Committee | H.R. 2916 | 아니오 |
+| 12/2(수) | [S. Rept. 119-174](https://www.congress.gov/congressional-report/119th-congress/senate-report/174/1) ([원문](https://www.govinfo.gov/app/details/CRPT-119srpt174)) | AN ACT TO AMEND THE CATAWBA INDIAN TRIBE OF SOUTH CAROLINA LAND CLAIMS SETTLEME… | Indian Affairs Committee | H.R. 4463 | 아니오 |
+| 12/2(수) | [S. Rept. 119-175](https://www.congress.gov/congressional-report/119th-congress/senate-report/175/1) ([원문](https://www.govinfo.gov/app/details/CRPT-119srpt175)) | AN ACT TO TAKE CERTAIN LAND IN THE STATE OF CALIFORNIA INTO TRUST FOR THE BENEF… | Indian Affairs Committee | H.R. 5682 | 아니오 |
+| 12/3(목) | [S. Rept. 119-176](https://www.congress.gov/congressional-report/119th-congress/senate-report/176/1) ([원문](https://www.govinfo.gov/app/details/CRPT-119srpt176)) | KIDS ONLINE SAFETY ACT | Commerce, Science, and Transportation Committee | S. 1748 | 아니오 |
+| 12/3(목) | [S. Rept. 119-178](https://www.congress.gov/congressional-report/119th-congress/senate-report/178/1) ([원문](https://www.govinfo.gov/app/details/CRPT-119srpt178)) | YOUTH AI PRIVACY ACT | Commerce, Science, and Transportation Committee | S. 4199 | 아니오 |
+| 12/3(목) | [S. Rept. 119-180](https://www.congress.gov/congressional-report/119th-congress/senate-report/180/1) ([원문](https://www.govinfo.gov/app/details/CRPT-119srpt180)) | RUNWAY SURFACE AWARENESS AND FOCUSED, EFFECTIVE TRAINING AND TECHNOLOGY ACT | Commerce, Science, and Transportation Committee | S. 5224 | 아니오 |
+| 12/9(수) | [H. Rept. 119-926](https://www.congress.gov/congressional-report/119th-congress/house-report/926/1) ([원문](https://www.govinfo.gov/app/details/CRPT-119hrpt926)) | PROVIDING FOR CONSIDERATION OF THE BILL (H.R. 11244) TO AUTHORIZE APPROPRIATION… | Rules Committee | H.Res. 1691 | 예 |
+| 12/9(수) | [H. Rept. 119-927](https://www.congress.gov/congressional-report/119th-congress/house-report/927/1) ([원문](https://www.govinfo.gov/app/details/CRPT-119hrpt927)) | PROVIDING FOR CONSIDERATION OF THE BILL (S. 4668) TO PROTECT THE NAME, IMAGE, A… | Rules Committee | H.Res. 1692 | 예 |
+| 12/9(수) | [H. Rept. 119-928](https://www.congress.gov/congressional-report/119th-congress/house-report/928/1) ([원문](https://www.govinfo.gov/app/details/CRPT-119hrpt928)) | PROVIDING FOR CONSIDERATION OF THE BILL (H.R. 11270) TO PROVIDE FOR THE REFORM… | Rules Committee | H.Res. 1693 | 예 |
+
+: {.striped}
+
+이번 주 최근 행동이 위원회 보고 또는 심사 단계인 법안은 42건이다(Congress.gov 최근 행동 기준).
+
+## ④ 한국 관련
+
+제목에 한국이 명시된 문서는 상무부 국제무역청의 한국산 철강 반덤핑 공고 5건이다. 의회 쪽에서는 제목이나 최근 행동에 한국이 들어간 법안이 없고, 법안 문안 전문 검색에 NDAA(H.R. 11244)와 Connected Vehicle Security Act of 2026(H.R. 8730) 등 4건이 걸렸고 의사록 전문 검색에도 Korea가 나온 대목이 있다. 이 문안과 의사록에서 Korea가 어떤 맥락으로 나오는지는 이번 호에서 확인하지 않았다.
+
+### 한국 키워드가 제목이나 최근 행동에 있는 법안
+
+[이번 주 행동이 있거나 새로 발의된 법안 가운데 제목이나 최근 행동 문구에 한국 키워드가 있는 법안은 없음]{.empty-note}
+
+### 법안 문안 전문 검색 (GovInfo)
+
+| 게재일 | 문안 | 제목(원문) |
+|---|---|---|
+| 12/8(화) | [BILLS-119hr11244ih](https://www.govinfo.gov/app/details/BILLS-119hr11244ih) | Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027 |
+| 12/10(목) | [BILLS-119hr11321ih](https://www.govinfo.gov/app/details/BILLS-119hr11321ih) | Health Care Extenders and Improvement Act |
+| 12/9(수) | [BILLS-119hr8730eh](https://www.govinfo.gov/app/details/BILLS-119hr8730eh) | Connected Vehicle Security Act of 2026 |
+| 12/7(월) | [BILLS-119s12is](https://www.govinfo.gov/app/details/BILLS-119s12is) | Pandemic and All-Hazards Preparedness and Response Act |
+
+: {.striped}
+
+### 의회 의사록에서 Korea가 나온 대목 (GovInfo 전문 검색)
+
+| 의사록 날짜 | 부분 | 항목 제목(원문) |
+|---|---|---|
+| 12/7(월) | 상원 | [DEFENSE SPENDING](https://www.govinfo.gov/app/details/CREC-2026-12-07/CREC-2026-12-07-pt1-PgS6010-2) |
+| 12/8(화) | 기타(확장 발언 등) | [COMMEMORATING THE U.S. AIR FORCE EOD BERET](https://www.govinfo.gov/app/details/CREC-2026-12-08/CREC-2026-12-08-pt1-PgE1347-5) |
+| 12/8(화) | 기타(확장 발언 등) | [TRIBUTE TO COLONEL SAMUEL B. GLOVER, II](https://www.govinfo.gov/app/details/CREC-2026-12-08/CREC-2026-12-08-pt1-PgE1348-2) |
+| 12/8(화) | 하원 | [LIVING THE AMERICAN DREAM](https://www.govinfo.gov/app/details/CREC-2026-12-08/CREC-2026-12-08-pt1-PgH6550-3) |
+| 12/8(화) | 하원 | [CAPTAIN E. ROYCE WILLIAMS POST OFFICE BUILDING](https://www.govinfo.gov/app/details/CREC-2026-12-08/CREC-2026-12-08-pt1-PgH6566) |
+| 12/8(화) | 상원 | [PROVIDING FOR CONGRESSIONAL DISAPPROVAL OF THE AGREEMENT FOR CIVILIAN NUCLEAR COOPERATION…](https://www.govinfo.gov/app/details/CREC-2026-12-08/CREC-2026-12-08-pt1-PgS6041-3) |
+| 12/8(화) | 상원 | [EXECUTIVE AND OTHER COMMUNICATIONS](https://www.govinfo.gov/app/details/CREC-2026-12-08/CREC-2026-12-08-pt1-PgS6061) |
+| 12/9(수) | 하원 | [CONNECTED VEHICLE SECURITY ACT OF 2026](https://www.govinfo.gov/app/details/CREC-2026-12-09/CREC-2026-12-09-pt1-PgH6670) |
+| 12/9(수) | 하원 | [EXPLANATORY STATEMENT SUBMITTED BY MR. COLE, CHAIR OF THE HOUSE OF REPRESENTATIVES COMMIT…](https://www.govinfo.gov/app/details/CREC-2026-12-09/CREC-2026-12-09-pt1-PgH6731) |
+| 12/10(목) | 하원 | [HONORING MELVIN ADDIEGO](https://www.govinfo.gov/app/details/CREC-2026-12-10/CREC-2026-12-10-pt1-PgH6819) |
+| 12/10(목) | 하원 | [PROVIDING FOR CONSIDERATION OF H.R. 11244, MICHAEL D. ROGERS NATIONAL DEFENSE AUTHORIZATI…](https://www.govinfo.gov/app/details/CREC-2026-12-10/CREC-2026-12-10-pt1-PgH6826) |
+| 12/10(목) | 하원 | [DIRECTING THE PRESIDENT, PURSUANT TO SECTION 5(c) OF THE WAR POWERS RESOLUTION, TO REMOVE…](https://www.govinfo.gov/app/details/CREC-2026-12-10/CREC-2026-12-10-pt1-PgH6842-2) |
+| 12/10(목) | 상원 | [UNANIMOUS CONSENT REQUEST--H.R. 8730](https://www.govinfo.gov/app/details/CREC-2026-12-10/CREC-2026-12-10-pt1-PgS6140-3) |
+| 12/10(목) | 상원 | [SENATE RESOLUTION 996--CONDEMNING THE PERSECUTION OF CHRISTIANS WORLDWIDE](https://www.govinfo.gov/app/details/CREC-2026-12-10/CREC-2026-12-10-pt1-PgS6170) |
+| 12/10(목) | 상원 | [TEXT OF AMENDMENTS](https://www.govinfo.gov/app/details/CREC-2026-12-10/CREC-2026-12-10-pt1-PgS6174-2) |
+| 12/10(목) | 상원 | [Text of Senate Amendment 7066](https://www.govinfo.gov/app/details/CREC-2026-12-10/CREC-2026-12-10-pt1-PgS6320) |
+
+: {.striped}
+
+검색 엔진 결과이므로 Korea가 지나가며 언급된 대목도 섞인다. 발언 내용은 각 항목 원문을 열어 확인한다.
+
+### 행정부 문서 가운데 제목이나 요약에 한국이 있는 것
+
+| 게재일 | 기관 | 유형 | 제목(원문) |
+|---|---|---|---|
+| 12/8(화) | Commerce Department; International Trade Administ… | Notice | [Certain Oil Country Tubular Goods From the Republic of Korea: Preliminary Results and Rescission, in Part, of Antidumpi…](https://www.federalregister.gov/documents/2026/12/08/2026-24848/certain-oil-country-tubular-goods-from-the-republic-of-korea-preliminary-results-and-rescission-in) |
+| 12/8(화) | Commerce Department; International Trade Administ… | Notice | [Welded Line Pipe From the Republic of Korea and the Republic of Türkiye: Continuation of Antidumping Duty Orders](https://www.federalregister.gov/documents/2026/12/08/2026-24861/welded-line-pipe-from-the-republic-of-korea-and-the-republic-of-trkiye-continuation-of-antidumping) |
+| 12/10(목) | Commerce Department; International Trade Administ… | Notice | [Carbon and Alloy Steel Cut-to-Length Plate From the Republic of Korea: Final Results of Antidumping Duty Administrative…](https://www.federalregister.gov/documents/2026/12/10/2026-25015/carbon-and-alloy-steel-cut-to-length-plate-from-the-republic-of-korea-final-results-of-antidumping) |
+| 12/10(목) | Commerce Department; International Trade Administ… | Notice | [Certain Cold-Rolled Steel Flat Products From the Republic of Korea: Preliminary Results and Rescission, in Part, of Ant…](https://www.federalregister.gov/documents/2026/12/10/2026-25113/certain-cold-rolled-steel-flat-products-from-the-republic-of-korea-preliminary-results-and) |
+| 12/11(금) | Commerce Department; International Trade Administ… | Notice | [Certain Steel Nails From the Republic of Korea, Malaysia, the Sultanate of Oman, Taiwan, and the Socialist Republic of…](https://www.federalregister.gov/documents/2026/12/11/2026-25147/certain-steel-nails-from-the-republic-of-korea-malaysia-the-sultanate-of-oman-taiwan-and-the) |
+
+: {.striped}
+
+이 밖에 본문에만 Korea가 나오는 관보 문서가 7건 있다(연방관보 전문 검색 기준, 아래 ⑤ 표에 포함).
+
+
+## ⑤ 행정부 연결
+
+USTR은 12/8 관보에 2027년 스페셜 301조 검토 의견 요청과 공청회 공고([2026-24821](https://www.federalregister.gov/documents/2026/12/08/2026-24821/request-for-comments-and-notice-of-a-public-hearing-regarding-the-2027-special-301-review))를 냈다. 이 공고와 직접 이어진 법안이나 청문회는 이번 주 수집 자료에서 확인되지 않았다. BIS는 12/10 시리아의 수출관리규정 국가군 지위를 바꾸는 규칙을 냈다.
+
+### USTR, 상무부 산업안보국(BIS), 재무부 규칙과 조사 문서
+
+| 게재일 | 기관 | 유형 | 제목(원문) | 걸린 질의 |
+|---|---|---|---|---|
+| 12/8(화) | Trade Representative, Office of United States | Notice | [Request for Comments and Notice of a Public Hearing Regarding the 2027 Special 301 Review](https://www.federalregister.gov/documents/2026/12/08/2026-24821/request-for-comments-and-notice-of-a-public-hearing-regarding-the-2027-special-301-review) | USTR |
+| 12/8(화) | Commerce Department; International Trade Adm… | Notice | [Certain Oil Country Tubular Goods From the Republic of Korea: Preliminary Results and Rescission, in Part, of Antidumping Duty Ad…](https://www.federalregister.gov/documents/2026/12/08/2026-24848/certain-oil-country-tubular-goods-from-the-republic-of-korea-preliminary-results-and-rescission-in) | ITA 한국 검색, 한국 검색 |
+| 12/8(화) | Commerce Department; International Trade Adm… | Notice | [Welded Line Pipe From the Republic of Korea and the Republic of Türkiye: Continuation of Antidumping Duty Orders](https://www.federalregister.gov/documents/2026/12/08/2026-24861/welded-line-pipe-from-the-republic-of-korea-and-the-republic-of-trkiye-continuation-of-antidumping) | ITA 한국 검색, 한국 검색 |
+| 12/10(목) | Commerce Department; International Trade Adm… | Notice | [Carbon and Alloy Steel Cut-to-Length Plate From the Republic of Korea: Final Results of Antidumping Duty Administrative Review; 2…](https://www.federalregister.gov/documents/2026/12/10/2026-25015/carbon-and-alloy-steel-cut-to-length-plate-from-the-republic-of-korea-final-results-of-antidumping) | ITA 한국 검색, 한국 검색 |
+| 12/10(목) | Commerce Department; Industry and Security B… | Rule | [Revisions to Syria's Country Group Status Under the Export Administration Regulations](https://www.federalregister.gov/documents/2026/12/10/2026-25027/revisions-to-syrias-country-group-status-under-the-export-administration-regulations) | BIS 규칙, 한국 검색 |
+| 12/10(목) | Commerce Department; International Trade Adm… | Notice | [Certain Cold-Rolled Steel Flat Products From the Republic of Korea: Preliminary Results and Rescission, in Part, of Antidumping A…](https://www.federalregister.gov/documents/2026/12/10/2026-25113/certain-cold-rolled-steel-flat-products-from-the-republic-of-korea-preliminary-results-and) | ITA 한국 검색, 한국 검색 |
+| 12/11(금) | Commerce Department; International Trade Adm… | Notice | [Certain Steel Nails From the Republic of Korea, Malaysia, the Sultanate of Oman, Taiwan, and the Socialist Republic of Vietnam: C…](https://www.federalregister.gov/documents/2026/12/11/2026-25147/certain-steel-nails-from-the-republic-of-korea-malaysia-the-sultanate-of-oman-taiwan-and-the) | ITA 한국 검색, 한국 검색 |
+
+: {.striped}
+
+<details><summary>그 밖에 검색어에 걸린 관보 문서 11건 (반덤핑 행정 검토 등)</summary>
+
+| 게재일 | 기관 | 유형 | 제목(원문) | 걸린 질의 |
+|---|---|---|---|---|
+| 12/7(월) | Commerce Department; Industry and Security B… | Notice | [Notice of Clarifications to the Harmonized Tariff Schedule of the United States for Duties Imposed by Presidential Proclamation 1…](https://www.federalregister.gov/documents/2026/12/07/2026-24712/notice-of-clarifications-to-the-harmonized-tariff-schedule-of-the-united-states-for-duties-imposed) | 232조 검색, 한국 검색 |
+| 12/8(화) | Commerce Department; International Trade Adm… | Notice | [Welded Line Pipe From the Republic of Türkiye: Continuation of Countervailing Duty Order](https://www.federalregister.gov/documents/2026/12/08/2026-24862/welded-line-pipe-from-the-republic-of-trkiye-continuation-of-countervailing-duty-order) | ITA 한국 검색, 한국 검색 |
+| 12/8(화) | Commerce Department; Industry and Security B… | Notice | [Procedures To Apply for Company-Specific Onshoring Agreements To Obtain Tariff Adjustments for Polysilicon and Polysilicon Deriva…](https://www.federalregister.gov/documents/2026/12/08/2026-24863/procedures-to-apply-for-company-specific-onshoring-agreements-to-obtain-tariff-adjustments-for) | 232조 검색 |
+| 12/10(목) | Commerce Department; Foreign-Trade Zones Boa… | Notice | [Foreign-Trade Zone (FTZ) 224, Notification of Proposed Production Activity; Jubilant HollisterStier, LLC; (Drug Products); Spokan…](https://www.federalregister.gov/documents/2026/12/10/2026-25104/foreign-trade-zone-ftz-224-notification-of-proposed-production-activity-jubilant-hollisterstier-llc) | 232조 검색 |
+| 12/10(목) | Commerce Department; Foreign-Trade Zones Boa… | Notice | [Foreign-Trade Zone (FTZ) 84, Notification of Proposed Production Activity; Conestoga Supply, LLC; (Oil-Country Tubular Goods); Ho…](https://www.federalregister.gov/documents/2026/12/10/2026-25105/foreign-trade-zone-ftz-84-notification-of-proposed-production-activity-conestoga-supply-llc) | 232조 검색 |
+| 12/10(목) | Commerce Department; International Trade Adm… | Notice | [Heavy Walled Rectangular Pipes and Tubes From Mexico: Preliminary Results and Rescission, in Part, of Antidumping Duty Administra…](https://www.federalregister.gov/documents/2026/12/10/2026-25118/heavy-walled-rectangular-pipes-and-tubes-from-mexico-preliminary-results-and-rescission-in-part-of) | ITA 한국 검색, 한국 검색 |
+| 12/11(금) | Commerce Department; National Oceanic and At… | Notice | [Takes of Marine Mammals Incidental to Specified Activities; Taking Marine Mammals Incidental to a Marine Geophysical Survey in th…](https://www.federalregister.gov/documents/2026/12/11/2026-25196/takes-of-marine-mammals-incidental-to-specified-activities-taking-marine-mammals-incidental-to-a) | 한국 검색 |
+| 12/11(금) | Commerce Department; International Trade Adm… | Notice | [Certain Hot-Rolled Steel Flat Products From Japan: Preliminary Results and Intent To Rescind, in Part, of Antidumping Duty Admini…](https://www.federalregister.gov/documents/2026/12/11/2026-25234/certain-hot-rolled-steel-flat-products-from-japan-preliminary-results-and-intent-to-rescind-in-part) | ITA 한국 검색, 한국 검색 |
+| 12/11(금) | Commerce Department; Foreign-Trade Zones Boa… | Notice | [Foreign-Trade Zone (FTZ) 148, Notification of Proposed Production Activity; NGK Metals Corporation; (Beryllium Copper and Other H…](https://www.federalregister.gov/documents/2026/12/11/2026-25236/foreign-trade-zone-ftz-148-notification-of-proposed-production-activity-ngk-metals-corporation) | 232조 검색 |
+| 12/11(금) | Commerce Department; Foreign-Trade Zones Boa… | Notice | [Foreign-Trade Zone (FTZ) 143, Notification of Proposed Production Activity; Peak Energy Technologies Inc.; (Energy Storage System…](https://www.federalregister.gov/documents/2026/12/11/2026-25239/foreign-trade-zone-ftz-143-notification-of-proposed-production-activity-peak-energy-technologies-inc) | 232조 검색 |
+| 12/11(금) | Commerce Department; International Trade Adm… | Notice | [Notice of Scope Ruling Applications Filed in Antidumping and Countervailing Duty Proceedings](https://www.federalregister.gov/documents/2026/12/11/2026-25245/notice-of-scope-ruling-applications-filed-in-antidumping-and-countervailing-duty-proceedings) | ITA 한국 검색, 한국 검색 |
+
+: {.striped}
+
+</details>
+
+관보 문서와 의회 사안(법안, 청문회)의 연결은 자동으로 판정하지 않았다. 위 해설에서 연결을 말할 때는 양쪽 원문 링크를 함께 단다.
+
+## ⑥ 다음 주 일정 (12/13(일)~12/21(월))
+
+하원 규칙위원회가 12/14 S. 4668과 H.R. 11244(NDAA)를 다시 다룰 예정이다. 12/16 하원 미중 전략경쟁 특별위원회 청문회와 12/17 상원 은행위원회의 수출통제 감독 청문회도 일정에 있다. 두 일정 자료에는 한국 관련 표시가 없다. 하원 본회의 주간 일정은 수집 시점에 다음 주 자료가 없었다.
+
+### 하원 본회의 (다수당 원내대표 주간 일정)
+
+[다음 주 하원 본회의 일정 자료 없음 (정상)]{.empty-note}
+
+### 상원 본회의
+
+[senate.gov 일정 페이지 접근 차단 (HTTP 403). 상원 본회의 일정은 이번 호에 싣지 않는다]{.empty-note}
+
+### 위원회 일정
+
+| 날짜 | 원 | 시각 | 위원회 | 제목(원문) | 상태 |
+|---|---|---|---|---|---|
+| 12/14(월) | 하원 | 4:00 PM | Committee on Rules | [S. 4668 – Protect College Sports Act of 2026; H.R. 11244 – Michael D. Rogers National Defense Authorization A…](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=118856) | Scheduled |
+| 12/15(화) | 하원 | 10:15 AM | Subcommittee on Health, Employment, Labor, and Pensions (Co… | ["The Power of Employee Ownership"](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119639) | Scheduled |
+| 12/15(화) | 하원 | 10:00 AM | Subcommittee on Delivering on Government Efficiency (Commit… | [“Protecting Taxpayer Dollars: Eliminating Waste, Fraud and Abuse in SBA Programs”](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119641) | Scheduled |
+| 12/15(화) | 상원 | 19:30 | Senate Judiciary Subcommittee on Border Security and Immigr… | [Hearings to examine the "Arsenal of Democracy", focusing on how critical skilled workers can bolster America'…](https://www.congress.gov/event/119th-congress/senate-event/338961) | Scheduled |
+| 12/15(화) | 상원 | 19:30 | Senate Homeland Security and Governmental Affairs Permanent… | [Hearings to examine medical freedom, focusing on how we lost it, and how to reclaim it.](https://www.congress.gov/event/119th-congress/senate-event/338962) | Scheduled |
+| 12/15(화) | 상원 | 15:00 | Senate Banking, Housing, and Urban Affairs | [An oversight hearing to examine the Prudential regulators.](https://www.congress.gov/event/119th-congress/senate-event/338963) | Scheduled |
+| 12/15(화) | 상원 | 15:30 | Senate Judiciary | [Hearings to examine hiding in plain sight, focusing on the deadly rise of kratom and its spin-offs.](https://www.congress.gov/event/119th-congress/senate-event/338965) | Scheduled |
+| 12/15(화) | 상원 | 20:45 | Senate Intelligence (Select) | [To receive a closed briefing on certain intelligence matters.](https://www.congress.gov/event/119th-congress/senate-event/338971) | Scheduled |
+| 12/16(수) | 하원 | 10:00 AM | Select Committee on the Strategic Competition Between the U… | [American Strength and Our Enduring Competition with the CCP](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119640) | Scheduled |
+| 12/16(수) | 하원 | 10:15 AM | Subcommittee on Higher Education and Workforce Development… | [“Short-Term Training, Long-Term Opportunity: The Promise of Workforce Pell”](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119642) | Scheduled |
+| 12/16(수) | 하원 | 10:00 AM | Committee on Agriculture | ["For the Purpose of Receiving Testimony from the Honorable Dudley Hoskins, Under Secretary of Agriculture for…](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119643) | Scheduled |
+| 12/16(수) | 상원 | 15:00 | Senate Budget | [Hearings to examine the U.S. federal budget, focusing on the reality.](https://www.congress.gov/event/119th-congress/senate-event/338966) | Scheduled |
+| 12/16(수) | 상원 | 19:30 | Senate Judiciary Subcommittee on Constitution | [Hearings to examine courting ruin, focusing on court packing and the Constitution.](https://www.congress.gov/event/119th-congress/senate-event/338967) | Scheduled |
+| 12/16(수) | 상원 | 15:00 | Senate Foreign Relations | [To receive a closed briefing on an update on Venezuela.](https://www.congress.gov/event/119th-congress/senate-event/338968) | Scheduled |
+| 12/16(수) | 상원 | 20:00 | Senate Intelligence (Select) | [To receive a closed briefing on certain intelligence matters.](https://www.congress.gov/event/119th-congress/senate-event/338972) | Scheduled |
+| 12/17(목) | 상원 | 14:00 | Senate Banking, Housing, and Urban Affairs | [An oversight hearing to examine U.S. export controls.](https://www.congress.gov/event/119th-congress/senate-event/338964) | Scheduled |
+| 12/17(목) | 상원 | 16:00 | Senate Foreign Relations | [To receive a closed briefing on an update on Greenland and the Arctic.](https://www.congress.gov/event/119th-congress/senate-event/338970) | Scheduled |
+| 12/17(목) | 상원 | 16:00 | Senate Appropriations Subcommittee on Commerce, Justice, Sc… | [Hearings to examine a review of the Center for Advancing Innovation and Standards for Super Intelligence.](https://www.congress.gov/event/119th-congress/senate-event/338973) | Scheduled |
+
+: {.striped}
+
+하원 시각은 docs.house.gov 표기(동부시간), 상원 시각은 Congress.gov 표기(UTC)를 그대로 옮겼다.
+
+## ⑦ 기준일과 출처
+
+대상 기간은 2026-12-07부터 2026-12-12까지(미국 동부시간)다. 자료는 2026-12-12T00:02:39Z부터 2026-12-12T00:10:05Z(UTC)까지 수집했다. 이 호의 근거 자료 전체는 저장소 `data/2026-12-12/`에 있고 형식은 congress_feed `SCHEMA.md`(버전 0.1)를 따른다.
+
+| 출처 | 상태 | 건수 | 비고 |
+|---|---|---|---|
+| congress_gov_api:bills | 정상 | 1211 |  |
+| congress_gov_api:senate_committee_meetings | 정상 | 23 |  |
+| congress_gov_api:daily_congressional_record | 정상 | 4 |  |
+| govinfo_api:crec_korea_search | 정상 | 16 |  |
+| govinfo_api:bills_korea_search | 정상 | 4 |  |
+| congress_gov_api:committee_reports | 정상 | 19 |  |
+| clerk_house:rollcall_xml | 정상 | 16 |  |
+| senate_gov:rollcall_xml | 차단 | 0 | HTTP 403 (Voteview로 대체) |
+| voteview:senate | 정상 | 9 | 창 안 최신 표결일 2026-12-10 |
+| majorityleader:weekly_schedule | 정상 | 62 | WEEK OF DECEMBER 7 |
+| senate_gov:floor_schedule | 차단 | 0 | HTTP 403 |
+| docs_house:committee_calendar | 정상 | 25 |  |
+| federal_register:ustr_all | 정상 | 1 |  |
+| federal_register:commerce_232 | 정상 | 6 |  |
+| federal_register:bis_rules | 정상 | 1 |  |
+| federal_register:ita_korea | 정상 | 9 |  |
+| federal_register:treasury_cfius | 정상 | 0 |  |
+| federal_register:treasury_ofac_rules | 정상 | 0 |  |
+| federal_register:korea_any | 정상 | 12 |  |
+
+: {.striped}
+
+상태가 차단이나 실패인 출처는 "사안 없음"이 아니라 "자료 없음"이다.

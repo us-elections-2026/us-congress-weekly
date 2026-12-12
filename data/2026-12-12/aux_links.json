@@ -1,0 +1,919 @@
+{
+ "https://www.congress.gov/bill/119th-congress/house-bill/1008": [
+  {
+   "label": "GovInfo 원문",
+   "url": "https://www.govinfo.gov/app/details/BILLS-119hr1008rs",
+   "basis": "Congress.gov API bill/119/hr/1008/text 최신 문안 BILLS-119hr1008rs, GovInfo API 확인"
+  }
+ ],
+ "https://www.congress.gov/bill/119th-congress/house-bill/1009": [
+  {
+   "label": "GovInfo 원문",
+   "url": "https://www.govinfo.gov/app/details/BILLS-119hr1009rs",
+   "basis": "Congress.gov API bill/119/hr/1009/text 최신 문안 BILLS-119hr1009rs, GovInfo API 확인"
+  }
+ ],
+ "https://www.congress.gov/bill/119th-congress/house-bill/10443": [
+  {
+   "label": "GovInfo 원문",
+   "url": "https://www.govinfo.gov/app/details/BILLS-119hr10443eh",
+   "basis": "Congress.gov API bill/119/hr/10443/text 최신 문안 BILLS-119hr10443eh, GovInfo API 확인"
+  }
+ ],
+ "https://www.congress.gov/bill/119th-congress/house-bill/11235": [
+  {
+   "label": "GovInfo 원문",
+   "url": "https://www.govinfo.gov/app/details/BILLS-119hr11235ih",
+   "basis": "Congress.gov API bill/119/hr/11235/text 최신 문안 BILLS-119hr11235ih, GovInfo API 확인"
+  }
+ ],
+ "https://www.congress.gov/bill/119th-congress/house-bill/11236": [
+  {
+   "label": "GovInfo 원문",
+   "url": "https://www.govinfo.gov/app/details/BILLS-119hr11236ih",
+   "basis": "Congress.gov API bill/119/hr/11236/text 최신 문안 BILLS-119hr11236ih, GovInfo API 확인"
+  }
+ ],
+ "https://www.congress.gov/bill/119th-congress/house-bill/11245": [
+  {
+   "label": "GovInfo 원문",
+   "url": "https://www.govinfo.gov/app/details/BILLS-119hr11245ih",
+   "basis": "Congress.gov API bill/119/hr/11245/text 최신 문안 BILLS-119hr11245ih, GovInfo API 확인"
+  }
+ ],
+ "https://www.congress.gov/bill/119th-congress/house-bill/11270": [
+  {
+   "label": "GovInfo 원문",
+   "url": "https://www.govinfo.gov/app/details/BILLS-119hr11270ih",
+   "basis": "Congress.gov API bill/119/hr/11270/text 최신 문안 BILLS-119hr11270ih, GovInfo API 확인"
+  }
+ ],
+ "https://www.congress.gov/bill/119th-congress/house-bill/1155": [
+  {
+   "label": "GovInfo 원문",
+   "url": "https://www.govinfo.gov/app/details/BILLS-119hr1155rfs",
+   "basis": "Congress.gov API bill/119/hr/1155/text 최신 문안 BILLS-119hr1155rfs, GovInfo API 확인"
+  }
+ ],
+ "https://www.congress.gov/bill/119th-congress/house-bill/1190": [
+  {
+   "label": "GovInfo 원문",
+   "url": "https://www.govinfo.gov/app/details/BILLS-119hr1190rfs",
+   "basis": "Congress.gov API bill/119/hr/1190/text 최신 문안 BILLS-119hr1190rfs, GovInfo API 확인"
+  }
+ ],
+ "https://www.congress.gov/bill/119th-congress/house-bill/1372": [
+  {
+   "label": "GovInfo 원문",
+   "url": "https://www.govinfo.gov/app/details/BILLS-119hr1372rs",
+   "basis": "Congress.gov API bill/119/hr/1372/text 최신 문안 BILLS-119hr1372rs, GovInfo API 확인"
+  }
+ ],
+ "https://www.congress.gov/bill/119th-congress/house-bill/1431": [
+  {
+   "label": "GovInfo 원문",
+   "url": "https://www.govinfo.gov/app/details/BILLS-119hr1431rs",
+   "basis": "Congress.gov API bill/119/hr/1431/text 최신 문안 BILLS-119hr1431rs, GovInfo API 확인"
+  }
+ ],
+ "https://www.congress.gov/bill/119th-congress/house-bill/1706": [
+  {
+   "label": "GovInfo 원문",
+   "url": "https://www.govinfo.gov/app/details/BILLS-119hr1706rs",
+   "basis": "Congress.gov API bill/119/hr/1706/text 최신 문안 BILLS-119hr1706rs, GovInfo API 확인"
+  }
+ ],
+ "https://www.congress.gov/bill/119th-congress/house-bill/1830": [
+  {
+   "label": "GovInfo 원문",
+   "url": "https://www.govinfo.gov/app/details/BILLS-119hr1830rs",
+   "basis": "Congress.gov API bill/119/hr/1830/text 최신 문안 BILLS-119hr1830rs, GovInfo API 확인"
+  }
+ ],
+ "https://www.congress.gov/bill/119th-congress/house-bill/1964": [
+  {
+   "label": "GovInfo 원문",
+   "url": "https://www.govinfo.gov/app/details/BILLS-119hr1964eh",
+   "basis": "Congress.gov API bill/119/hr/1964/text 최신 문안 BILLS-119hr1964eh, GovInfo API 확인"
+  }
+ ],
+ "https://www.congress.gov/bill/119th-congress/house-bill/1993": [
+  {
+   "label": "GovInfo 원문",
+   "url": "https://www.govinfo.gov/app/details/BILLS-119hr1993rds",
+   "basis": "Congress.gov API bill/119/hr/1993/text 최신 문안 BILLS-119hr1993rds, GovInfo API 확인"
+  }
+ ],
+ "https://www.congress.gov/bill/119th-congress/house-bill/2175": [
+  {
+   "label": "GovInfo 원문",
+   "url": "https://www.govinfo.gov/app/details/BILLS-119hr2175rs",
+   "basis": "Congress.gov API bill/119/hr/2175/text 최신 문안 BILLS-119hr2175rs, GovInfo API 확인"
+  }
+ ],
+ "https://www.congress.gov/bill/119th-congress/house-bill/2290": [
+  {
+   "label": "GovInfo 원문",
+   "url": "https://www.govinfo.gov/app/details/BILLS-119hr2290eas",
+   "basis": "Congress.gov API bill/119/hr/2290/text 최신 문안 BILLS-119hr2290eas, GovInfo API 확인"
+  }
+ ],
+ "https://www.congress.gov/bill/119th-congress/house-bill/2306": [
+  {
+   "label": "GovInfo 원문",
+   "url": "https://www.govinfo.gov/app/details/BILLS-119hr2306eas",
+   "basis": "Congress.gov API bill/119/hr/2306/text 최신 문안 BILLS-119hr2306eas, GovInfo API 확인"
+  }
+ ],
+ "https://www.congress.gov/bill/119th-congress/house-bill/2317": [
+  {
+   "label": "GovInfo 원문",
+   "url": "https://www.govinfo.gov/app/details/BILLS-119hr2317eas",
+   "basis": "Congress.gov API bill/119/hr/2317/text 최신 문안 BILLS-119hr2317eas, GovInfo API 확인"
+  }
+ ],
+ "https://www.congress.gov/bill/119th-congress/house-bill/2466": [
+  {
+   "label": "GovInfo 원문",
+   "url": "https://www.govinfo.gov/app/details/BILLS-119hr2466rs",
+   "basis": "Congress.gov API bill/119/hr/2466/text 최신 문안 BILLS-119hr2466rs, GovInfo API 확인"
+  }
+ ],
+ "https://www.congress.gov/bill/119th-congress/house-bill/2478": [
+  {
+   "label": "GovInfo 원문",
+   "url": "https://www.govinfo.gov/app/details/BILLS-119hr2478rfs",
+   "basis": "Congress.gov API bill/119/hr/2478/text 최신 문안 BILLS-119hr2478rfs, GovInfo API 확인"
+  }
+ ],
+ "https://www.congress.gov/bill/119th-congress/house-bill/2488": [
+  {
+   "label": "GovInfo 원문",
+   "url": "https://www.govinfo.gov/app/details/BILLS-119hr2488eh",
+   "basis": "Congress.gov API bill/119/hr/2488/text 최신 문안 BILLS-119hr2488eh, GovInfo API 확인"
+  }
+ ],
+ "https://www.congress.gov/bill/119th-congress/house-bill/2785": [
+  {
+   "label": "GovInfo 원문",
+   "url": "https://www.govinfo.gov/app/details/BILLS-119hr2785eh",
+   "basis": "Congress.gov API bill/119/hr/2785/text 최신 문안 BILLS-119hr2785eh, GovInfo API 확인"
+  }
+ ],
+ "https://www.congress.gov/bill/119th-congress/house-bill/2846": [
+  {
+   "label": "GovInfo 원문",
+   "url": "https://www.govinfo.gov/app/details/BILLS-119hr2846pcs",
+   "basis": "Congress.gov API bill/119/hr/2846/text 최신 문안 BILLS-119hr2846pcs, GovInfo API 확인"
+  }
+ ],
+ "https://www.congress.gov/bill/119th-congress/house-bill/2913": [
+  {
+   "label": "GovInfo 원문",
+   "url": "https://www.govinfo.gov/app/details/BILLS-119hr2913pcs",
+   "basis": "Congress.gov API bill/119/hr/2913/text 최신 문안 BILLS-119hr2913pcs, GovInfo API 확인"
+  }
+ ],
+ "https://www.congress.gov/bill/119th-congress/house-bill/323": [
+  {
+   "label": "GovInfo 원문",
+   "url": "https://www.govinfo.gov/app/details/BILLS-119hr323rs",
+   "basis": "Congress.gov API bill/119/hr/323/text 최신 문안 BILLS-119hr323rs, GovInfo API 확인"
+  }
+ ],
+ "https://www.congress.gov/bill/119th-congress/house-bill/3286": [
+  {
+   "label": "GovInfo 원문",
+   "url": "https://www.govinfo.gov/app/details/BILLS-119hr3286eh",
+   "basis": "Congress.gov API bill/119/hr/3286/text 최신 문안 BILLS-119hr3286eh, GovInfo API 확인"
+  }
+ ],
+ "https://www.congress.gov/bill/119th-congress/house-bill/3350": [
+  {
+   "label": "GovInfo 원문",
+   "url": "https://www.govinfo.gov/app/details/BILLS-119hr3350rs",
+   "basis": "Congress.gov API bill/119/hr/3350/text 최신 문안 BILLS-119hr3350rs, GovInfo API 확인"
+  }
+ ],
+ "https://www.congress.gov/bill/119th-congress/house-bill/3393": [
+  {
+   "label": "GovInfo 원문",
+   "url": "https://www.govinfo.gov/app/details/BILLS-119hr3393rs",
+   "basis": "Congress.gov API bill/119/hr/3393/text 최신 문안 BILLS-119hr3393rs, GovInfo API 확인"
+  }
+ ],
+ "https://www.congress.gov/bill/119th-congress/house-bill/3491": [
+  {
+   "label": "GovInfo 원문",
+   "url": "https://www.govinfo.gov/app/details/BILLS-119hr3491rfs",
+   "basis": "Congress.gov API bill/119/hr/3491/text 최신 문안 BILLS-119hr3491rfs, GovInfo API 확인"
+  }
+ ],
+ "https://www.congress.gov/bill/119th-congress/house-bill/4283": [
+  {
+   "label": "GovInfo 원문",
+   "url": "https://www.govinfo.gov/app/details/BILLS-119hr4283eh",
+   "basis": "Congress.gov API bill/119/hr/4283/text 최신 문안 BILLS-119hr4283eh, GovInfo API 확인"
+  }
+ ],
+ "https://www.congress.gov/bill/119th-congress/house-bill/4624": [
+  {
+   "label": "GovInfo 원문",
+   "url": "https://www.govinfo.gov/app/details/BILLS-119hr4624eas",
+   "basis": "Congress.gov API bill/119/hr/4624/text 최신 문안 BILLS-119hr4624eas, GovInfo API 확인"
+  }
+ ],
+ "https://www.congress.gov/bill/119th-congress/house-bill/4635": [
+  {
+   "label": "GovInfo 원문",
+   "url": "https://www.govinfo.gov/app/details/BILLS-119hr4635rs",
+   "basis": "Congress.gov API bill/119/hr/4635/text 최신 문안 BILLS-119hr4635rs, GovInfo API 확인"
+  }
+ ],
+ "https://www.congress.gov/bill/119th-congress/house-bill/4662": [
+  {
+   "label": "GovInfo 원문",
+   "url": "https://www.govinfo.gov/app/details/BILLS-119hr4662rs",
+   "basis": "Congress.gov API bill/119/hr/4662/text 최신 문안 BILLS-119hr4662rs, GovInfo API 확인"
+  }
+ ],
+ "https://www.congress.gov/bill/119th-congress/house-bill/4707": [
+  {
+   "label": "GovInfo 원문",
+   "url": "https://www.govinfo.gov/app/details/BILLS-119hr4707rs",
+   "basis": "Congress.gov API bill/119/hr/4707/text 최신 문안 BILLS-119hr4707rs, GovInfo API 확인"
+  }
+ ],
+ "https://www.congress.gov/bill/119th-congress/house-bill/4931": [
+  {
+   "label": "GovInfo 원문",
+   "url": "https://www.govinfo.gov/app/details/BILLS-119hr4931eas",
+   "basis": "Congress.gov API bill/119/hr/4931/text 최신 문안 BILLS-119hr4931eas, GovInfo API 확인"
+  }
+ ],
+ "https://www.congress.gov/bill/119th-congress/house-bill/5058": [
+  {
+   "label": "GovInfo 원문",
+   "url": "https://www.govinfo.gov/app/details/BILLS-119hr5058rs",
+   "basis": "Congress.gov API bill/119/hr/5058/text 최신 문안 BILLS-119hr5058rs, GovInfo API 확인"
+  }
+ ],
+ "https://www.congress.gov/bill/119th-congress/house-bill/5235": [
+  {
+   "label": "GovInfo 원문",
+   "url": "https://www.govinfo.gov/app/details/BILLS-119hr5235rs",
+   "basis": "Congress.gov API bill/119/hr/5235/text 최신 문안 BILLS-119hr5235rs, GovInfo API 확인"
+  }
+ ],
+ "https://www.congress.gov/bill/119th-congress/house-bill/5349": [
+  {
+   "label": "GovInfo 원문",
+   "url": "https://www.govinfo.gov/app/details/BILLS-119hr5349eas",
+   "basis": "Congress.gov API bill/119/hr/5349/text 최신 문안 BILLS-119hr5349eas, GovInfo API 확인"
+  }
+ ],
+ "https://www.congress.gov/bill/119th-congress/house-bill/5362": [
+  {
+   "label": "GovInfo 원문",
+   "url": "https://www.govinfo.gov/app/details/BILLS-119hr5362rfs",
+   "basis": "Congress.gov API bill/119/hr/5362/text 최신 문안 BILLS-119hr5362rfs, GovInfo API 확인"
+  }
+ ],
+ "https://www.congress.gov/bill/119th-congress/house-bill/5517": [
+  {
+   "label": "GovInfo 원문",
+   "url": "https://www.govinfo.gov/app/details/BILLS-119hr5517eh",
+   "basis": "Congress.gov API bill/119/hr/5517/text 최신 문안 BILLS-119hr5517eh, GovInfo API 확인"
+  }
+ ],
+ "https://www.congress.gov/bill/119th-congress/house-bill/5645": [
+  {
+   "label": "GovInfo 원문",
+   "url": "https://www.govinfo.gov/app/details/BILLS-119hr5645eh",
+   "basis": "Congress.gov API bill/119/hr/5645/text 최신 문안 BILLS-119hr5645eh, GovInfo API 확인"
+  }
+ ],
+ "https://www.congress.gov/bill/119th-congress/house-bill/5773": [
+  {
+   "label": "GovInfo 원문",
+   "url": "https://www.govinfo.gov/app/details/BILLS-119hr5773rs",
+   "basis": "Congress.gov API bill/119/hr/5773/text 최신 문안 BILLS-119hr5773rs, GovInfo API 확인"
+  }
+ ],
+ "https://www.congress.gov/bill/119th-congress/house-bill/5831": [
+  {
+   "label": "GovInfo 원문",
+   "url": "https://www.govinfo.gov/app/details/BILLS-119hr5831rs",
+   "basis": "Congress.gov API bill/119/hr/5831/text 최신 문안 BILLS-119hr5831rs, GovInfo API 확인"
+  }
+ ],
+ "https://www.congress.gov/bill/119th-congress/house-bill/6007": [
+  {
+   "label": "GovInfo 원문",
+   "url": "https://www.govinfo.gov/app/details/BILLS-119hr6007rfs",
+   "basis": "Congress.gov API bill/119/hr/6007/text 최신 문안 BILLS-119hr6007rfs, GovInfo API 확인"
+  }
+ ],
+ "https://www.congress.gov/bill/119th-congress/house-bill/6020": [
+  {
+   "label": "GovInfo 원문",
+   "url": "https://www.govinfo.gov/app/details/BILLS-119hr6020rs",
+   "basis": "Congress.gov API bill/119/hr/6020/text 최신 문안 BILLS-119hr6020rs, GovInfo API 확인"
+  }
+ ],
+ "https://www.congress.gov/bill/119th-congress/house-bill/6099": [
+  {
+   "label": "GovInfo 원문",
+   "url": "https://www.govinfo.gov/app/details/BILLS-119hr6099eh",
+   "basis": "Congress.gov API bill/119/hr/6099/text 최신 문안 BILLS-119hr6099eh, GovInfo API 확인"
+  }
+ ],
+ "https://www.congress.gov/bill/119th-congress/house-bill/6247": [
+  {
+   "label": "GovInfo 원문",
+   "url": "https://www.govinfo.gov/app/details/BILLS-119hr6247rs",
+   "basis": "Congress.gov API bill/119/hr/6247/text 최신 문안 BILLS-119hr6247rs, GovInfo API 확인"
+  }
+ ],
+ "https://www.congress.gov/bill/119th-congress/house-bill/6310": [
+  {
+   "label": "GovInfo 원문",
+   "url": "https://www.govinfo.gov/app/details/BILLS-119hr6310rs",
+   "basis": "Congress.gov API bill/119/hr/6310/text 최신 문안 BILLS-119hr6310rs, GovInfo API 확인"
+  }
+ ],
+ "https://www.congress.gov/bill/119th-congress/house-bill/6317": [
+  {
+   "label": "GovInfo 원문",
+   "url": "https://www.govinfo.gov/app/details/BILLS-119hr6317rs",
+   "basis": "Congress.gov API bill/119/hr/6317/text 최신 문안 BILLS-119hr6317rs, GovInfo API 확인"
+  }
+ ],
+ "https://www.congress.gov/bill/119th-congress/house-bill/6332": [
+  {
+   "label": "GovInfo 원문",
+   "url": "https://www.govinfo.gov/app/details/BILLS-119hr6332rs",
+   "basis": "Congress.gov API bill/119/hr/6332/text 최신 문안 BILLS-119hr6332rs, GovInfo API 확인"
+  }
+ ],
+ "https://www.congress.gov/bill/119th-congress/house-bill/6392": [
+  {
+   "label": "GovInfo 원문",
+   "url": "https://www.govinfo.gov/app/details/BILLS-119hr6392pcs",
+   "basis": "Congress.gov API bill/119/hr/6392/text 최신 문안 BILLS-119hr6392pcs, GovInfo API 확인"
+  }
+ ],
+ "https://www.congress.gov/bill/119th-congress/house-bill/6685": [
+  {
+   "label": "GovInfo 원문",
+   "url": "https://www.govinfo.gov/app/details/BILLS-119hr6685eh",
+   "basis": "Congress.gov API bill/119/hr/6685/text 최신 문안 BILLS-119hr6685eh, GovInfo API 확인"
+  }
+ ],
+ "https://www.congress.gov/bill/119th-congress/house-bill/6808": [
+  {
+   "label": "GovInfo 원문",
+   "url": "https://www.govinfo.gov/app/details/BILLS-119hr6808rs",
+   "basis": "Congress.gov API bill/119/hr/6808/text 최신 문안 BILLS-119hr6808rs, GovInfo API 확인"
+  }
+ ],
+ "https://www.congress.gov/bill/119th-congress/house-bill/6869": [
+  {
+   "label": "GovInfo 원문",
+   "url": "https://www.govinfo.gov/app/details/BILLS-119hr6869rh",
+   "basis": "Congress.gov API bill/119/hr/6869/text 최신 문안 BILLS-119hr6869rh, GovInfo API 확인"
+  }
+ ],
+ "https://www.congress.gov/bill/119th-congress/house-bill/6995": [
+  {
+   "label": "GovInfo 원문",
+   "url": "https://www.govinfo.gov/app/details/BILLS-119hr6995rs",
+   "basis": "Congress.gov API bill/119/hr/6995/text 최신 문안 BILLS-119hr6995rs, GovInfo API 확인"
+  }
+ ],
+ "https://www.congress.gov/bill/119th-congress/house-bill/7031": [
+  {
+   "label": "GovInfo 원문",
+   "url": "https://www.govinfo.gov/app/details/BILLS-119hr7031eh",
+   "basis": "Congress.gov API bill/119/hr/7031/text 최신 문안 BILLS-119hr7031eh, GovInfo API 확인"
+  }
+ ],
+ "https://www.congress.gov/bill/119th-congress/house-bill/7254": [
+  {
+   "label": "GovInfo 원문",
+   "url": "https://www.govinfo.gov/app/details/BILLS-119hr7254eh",
+   "basis": "Congress.gov API bill/119/hr/7254/text 최신 문안 BILLS-119hr7254eh, GovInfo API 확인"
+  }
+ ],
+ "https://www.congress.gov/bill/119th-congress/house-bill/7495": [
+  {
+   "label": "GovInfo 원문",
+   "url": "https://www.govinfo.gov/app/details/BILLS-119hr7495eh",
+   "basis": "Congress.gov API bill/119/hr/7495/text 최신 문안 BILLS-119hr7495eh, GovInfo API 확인"
+  }
+ ],
+ "https://www.congress.gov/bill/119th-congress/house-bill/7613": [
+  {
+   "label": "GovInfo 원문",
+   "url": "https://www.govinfo.gov/app/details/BILLS-119hr7613eas",
+   "basis": "Congress.gov API bill/119/hr/7613/text 최신 문안 BILLS-119hr7613eas, GovInfo API 확인"
+  }
+ ],
+ "https://www.congress.gov/bill/119th-congress/house-bill/7809": [
+  {
+   "label": "GovInfo 원문",
+   "url": "https://www.govinfo.gov/app/details/BILLS-119hr7809rs",
+   "basis": "Congress.gov API bill/119/hr/7809/text 최신 문안 BILLS-119hr7809rs, GovInfo API 확인"
+  }
+ ],
+ "https://www.congress.gov/bill/119th-congress/house-bill/7882": [
+  {
+   "label": "GovInfo 원문",
+   "url": "https://www.govinfo.gov/app/details/BILLS-119hr7882eh",
+   "basis": "Congress.gov API bill/119/hr/7882/text 최신 문안 BILLS-119hr7882eh, GovInfo API 확인"
+  }
+ ],
+ "https://www.congress.gov/bill/119th-congress/house-bill/8225": [
+  {
+   "label": "GovInfo 원문",
+   "url": "https://www.govinfo.gov/app/details/BILLS-119hr8225eh",
+   "basis": "Congress.gov API bill/119/hr/8225/text 최신 문안 BILLS-119hr8225eh, GovInfo API 확인"
+  }
+ ],
+ "https://www.congress.gov/bill/119th-congress/house-bill/8276": [
+  {
+   "label": "GovInfo 원문",
+   "url": "https://www.govinfo.gov/app/details/BILLS-119hr8276eh",
+   "basis": "Congress.gov API bill/119/hr/8276/text 최신 문안 BILLS-119hr8276eh, GovInfo API 확인"
+  }
+ ],
+ "https://www.congress.gov/bill/119th-congress/house-bill/8326": [
+  {
+   "label": "GovInfo 원문",
+   "url": "https://www.govinfo.gov/app/details/BILLS-119hr8326eh",
+   "basis": "Congress.gov API bill/119/hr/8326/text 최신 문안 BILLS-119hr8326eh, GovInfo API 확인"
+  }
+ ],
+ "https://www.congress.gov/bill/119th-congress/house-bill/8359": [
+  {
+   "label": "GovInfo 원문",
+   "url": "https://www.govinfo.gov/app/details/BILLS-119hr8359eh",
+   "basis": "Congress.gov API bill/119/hr/8359/text 최신 문안 BILLS-119hr8359eh, GovInfo API 확인"
+  }
+ ],
+ "https://www.congress.gov/bill/119th-congress/house-bill/8409": [
+  {
+   "label": "GovInfo 원문",
+   "url": "https://www.govinfo.gov/app/details/BILLS-119hr8409eh",
+   "basis": "Congress.gov API bill/119/hr/8409/text 최신 문안 BILLS-119hr8409eh, GovInfo API 확인"
+  }
+ ],
+ "https://www.congress.gov/bill/119th-congress/house-bill/8419": [
+  {
+   "label": "GovInfo 원문",
+   "url": "https://www.govinfo.gov/app/details/BILLS-119hr8419eh",
+   "basis": "Congress.gov API bill/119/hr/8419/text 최신 문안 BILLS-119hr8419eh, GovInfo API 확인"
+  }
+ ],
+ "https://www.congress.gov/bill/119th-congress/house-bill/8546": [
+  {
+   "label": "GovInfo 원문",
+   "url": "https://www.govinfo.gov/app/details/BILLS-119hr8546eh",
+   "basis": "Congress.gov API bill/119/hr/8546/text 최신 문안 BILLS-119hr8546eh, GovInfo API 확인"
+  }
+ ],
+ "https://www.congress.gov/bill/119th-congress/house-bill/8597": [
+  {
+   "label": "GovInfo 원문",
+   "url": "https://www.govinfo.gov/app/details/BILLS-119hr8597eh",
+   "basis": "Congress.gov API bill/119/hr/8597/text 최신 문안 BILLS-119hr8597eh, GovInfo API 확인"
+  }
+ ],
+ "https://www.congress.gov/bill/119th-congress/house-bill/8674": [
+  {
+   "label": "GovInfo 원문",
+   "url": "https://www.govinfo.gov/app/details/BILLS-119hr8674eh",
+   "basis": "Congress.gov API bill/119/hr/8674/text 최신 문안 BILLS-119hr8674eh, GovInfo API 확인"
+  }
+ ],
+ "https://www.congress.gov/bill/119th-congress/house-bill/8735": [
+  {
+   "label": "GovInfo 원문",
+   "url": "https://www.govinfo.gov/app/details/BILLS-119hr8735eh",
+   "basis": "Congress.gov API bill/119/hr/8735/text 최신 문안 BILLS-119hr8735eh, GovInfo API 확인"
+  }
+ ],
+ "https://www.congress.gov/bill/119th-congress/house-bill/8945": [
+  {
+   "label": "GovInfo 원문",
+   "url": "https://www.govinfo.gov/app/details/BILLS-119hr8945eh",
+   "basis": "Congress.gov API bill/119/hr/8945/text 최신 문안 BILLS-119hr8945eh, GovInfo API 확인"
+  }
+ ],
+ "https://www.congress.gov/bill/119th-congress/house-bill/8999": [
+  {
+   "label": "GovInfo 원문",
+   "url": "https://www.govinfo.gov/app/details/BILLS-119hr8999eh",
+   "basis": "Congress.gov API bill/119/hr/8999/text 최신 문안 BILLS-119hr8999eh, GovInfo API 확인"
+  }
+ ],
+ "https://www.congress.gov/bill/119th-congress/house-bill/9026": [
+  {
+   "label": "GovInfo 원문",
+   "url": "https://www.govinfo.gov/app/details/BILLS-119hr9026eh",
+   "basis": "Congress.gov API bill/119/hr/9026/text 최신 문안 BILLS-119hr9026eh, GovInfo API 확인"
+  }
+ ],
+ "https://www.congress.gov/bill/119th-congress/house-bill/9148": [
+  {
+   "label": "GovInfo 원문",
+   "url": "https://www.govinfo.gov/app/details/BILLS-119hr9148eh",
+   "basis": "Congress.gov API bill/119/hr/9148/text 최신 문안 BILLS-119hr9148eh, GovInfo API 확인"
+  }
+ ],
+ "https://www.congress.gov/bill/119th-congress/house-bill/9416": [
+  {
+   "label": "GovInfo 원문",
+   "url": "https://www.govinfo.gov/app/details/BILLS-119hr9416eh",
+   "basis": "Congress.gov API bill/119/hr/9416/text 최신 문안 BILLS-119hr9416eh, GovInfo API 확인"
+  }
+ ],
+ "https://www.congress.gov/bill/119th-congress/house-bill/9489": [
+  {
+   "label": "GovInfo 원문",
+   "url": "https://www.govinfo.gov/app/details/BILLS-119hr9489eh",
+   "basis": "Congress.gov API bill/119/hr/9489/text 최신 문안 BILLS-119hr9489eh, GovInfo API 확인"
+  }
+ ],
+ "https://www.congress.gov/bill/119th-congress/house-bill/9496": [
+  {
+   "label": "GovInfo 원문",
+   "url": "https://www.govinfo.gov/app/details/BILLS-119hr9496rfs",
+   "basis": "Congress.gov API bill/119/hr/9496/text 최신 문안 BILLS-119hr9496rfs, GovInfo API 확인"
+  }
+ ],
+ "https://www.congress.gov/bill/119th-congress/house-bill/973": [
+  {
+   "label": "GovInfo 원문",
+   "url": "https://www.govinfo.gov/app/details/BILLS-119hr973rds",
+   "basis": "Congress.gov API bill/119/hr/973/text 최신 문안 BILLS-119hr973rds, GovInfo API 확인"
+  }
+ ],
+ "https://www.congress.gov/bill/119th-congress/house-concurrent-resolution/126": [
+  {
+   "label": "GovInfo 원문",
+   "url": "https://www.govinfo.gov/app/details/BILLS-119hconres126ih",
+   "basis": "Congress.gov API bill/119/hconres/126/text 최신 문안 BILLS-119hconres126ih, GovInfo API 확인"
+  }
+ ],
+ "https://www.congress.gov/bill/119th-congress/house-joint-resolution/210": [
+  {
+   "label": "GovInfo 원문",
+   "url": "https://www.govinfo.gov/app/details/BILLS-119hjres210rds",
+   "basis": "Congress.gov API bill/119/hjres/210/text 최신 문안 BILLS-119hjres210rds, GovInfo API 확인"
+  }
+ ],
+ "https://www.congress.gov/bill/119th-congress/house-joint-resolution/213": [
+  {
+   "label": "GovInfo 원문",
+   "url": "https://www.govinfo.gov/app/details/BILLS-119hjres213rds",
+   "basis": "Congress.gov API bill/119/hjres/213/text 최신 문안 BILLS-119hjres213rds, GovInfo API 확인"
+  }
+ ],
+ "https://www.congress.gov/bill/119th-congress/senate-bill/1051": [
+  {
+   "label": "GovInfo 원문",
+   "url": "https://www.govinfo.gov/app/details/BILLS-119s1051rh",
+   "basis": "Congress.gov API bill/119/s/1051/text 최신 문안 BILLS-119s1051rh, GovInfo API 확인"
+  }
+ ],
+ "https://www.congress.gov/bill/119th-congress/senate-bill/1759": [
+  {
+   "label": "GovInfo 원문",
+   "url": "https://www.govinfo.gov/app/details/BILLS-119s1759es",
+   "basis": "Congress.gov API bill/119/s/1759/text 최신 문안 BILLS-119s1759es, GovInfo API 확인"
+  }
+ ],
+ "https://www.congress.gov/bill/119th-congress/senate-bill/3897": [
+  {
+   "label": "GovInfo 원문",
+   "url": "https://www.govinfo.gov/app/details/BILLS-119s3897es",
+   "basis": "Congress.gov API bill/119/s/3897/text 최신 문안 BILLS-119s3897es, GovInfo API 확인"
+  }
+ ],
+ "https://www.congress.gov/bill/119th-congress/senate-bill/4167": [
+  {
+   "label": "GovInfo 원문",
+   "url": "https://www.govinfo.gov/app/details/BILLS-119s4167es",
+   "basis": "Congress.gov API bill/119/s/4167/text 최신 문안 BILLS-119s4167es, GovInfo API 확인"
+  }
+ ],
+ "https://www.congress.gov/bill/119th-congress/senate-bill/432": [
+  {
+   "label": "GovInfo 원문",
+   "url": "https://www.govinfo.gov/app/details/BILLS-119s432eah",
+   "basis": "Congress.gov API bill/119/s/432/text 최신 문안 BILLS-119s432eah, GovInfo API 확인"
+  }
+ ],
+ "https://www.congress.gov/bill/119th-congress/senate-bill/4395": [
+  {
+   "label": "GovInfo 원문",
+   "url": "https://www.govinfo.gov/app/details/BILLS-119s4395es",
+   "basis": "Congress.gov API bill/119/s/4395/text 최신 문안 BILLS-119s4395es, GovInfo API 확인"
+  }
+ ],
+ "https://www.congress.gov/bill/119th-congress/senate-bill/4573": [
+  {
+   "label": "GovInfo 원문",
+   "url": "https://www.govinfo.gov/app/details/BILLS-119s4573es",
+   "basis": "Congress.gov API bill/119/s/4573/text 최신 문안 BILLS-119s4573es, GovInfo API 확인"
+  }
+ ],
+ "https://www.congress.gov/bill/119th-congress/senate-bill/4631": [
+  {
+   "label": "GovInfo 원문",
+   "url": "https://www.govinfo.gov/app/details/BILLS-119s4631eah",
+   "basis": "Congress.gov API bill/119/s/4631/text 최신 문안 BILLS-119s4631eah, GovInfo API 확인"
+  }
+ ],
+ "https://www.congress.gov/bill/119th-congress/senate-bill/4668": [
+  {
+   "label": "GovInfo 원문",
+   "url": "https://www.govinfo.gov/app/details/BILLS-119s4668es",
+   "basis": "Congress.gov API bill/119/s/4668/text 최신 문안 BILLS-119s4668es, GovInfo API 확인"
+  }
+ ],
+ "https://www.congress.gov/bill/119th-congress/senate-bill/4691": [
+  {
+   "label": "GovInfo 원문",
+   "url": "https://www.govinfo.gov/app/details/BILLS-119s4691es",
+   "basis": "Congress.gov API bill/119/s/4691/text 최신 문안 BILLS-119s4691es, GovInfo API 확인"
+  }
+ ],
+ "https://www.congress.gov/bill/119th-congress/senate-bill/5171": [
+  {
+   "label": "GovInfo 원문",
+   "url": "https://www.govinfo.gov/app/details/BILLS-119s5171es",
+   "basis": "Congress.gov API bill/119/s/5171/text 최신 문안 BILLS-119s5171es, GovInfo API 확인"
+  }
+ ],
+ "https://www.congress.gov/bill/119th-congress/senate-bill/546": [
+  {
+   "label": "GovInfo 원문",
+   "url": "https://www.govinfo.gov/app/details/BILLS-119s546eah",
+   "basis": "Congress.gov API bill/119/s/546/text 최신 문안 BILLS-119s546eah, GovInfo API 확인"
+  }
+ ],
+ "https://www.congress.gov/bill/119th-congress/senate-bill/675": [
+  {
+   "label": "GovInfo 원문",
+   "url": "https://www.govinfo.gov/app/details/BILLS-119s675rh",
+   "basis": "Congress.gov API bill/119/s/675/text 최신 문안 BILLS-119s675rh, GovInfo API 확인"
+  }
+ ],
+ "https://www.congress.gov/bill/119th-congress/senate-bill/921": [
+  {
+   "label": "GovInfo 원문",
+   "url": "https://www.govinfo.gov/app/details/BILLS-119s921eah",
+   "basis": "Congress.gov API bill/119/s/921/text 최신 문안 BILLS-119s921eah, GovInfo API 확인"
+  }
+ ],
+ "https://www.congress.gov/bill/119th-congress/senate-concurrent-resolution/40": [
+  {
+   "label": "GovInfo 원문",
+   "url": "https://www.govinfo.gov/app/details/BILLS-119sconres40pcs",
+   "basis": "Congress.gov API bill/119/sconres/40/text 최신 문안 BILLS-119sconres40pcs, GovInfo API 확인"
+  }
+ ],
+ "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/221": [
+  {
+   "label": "GovInfo 원문",
+   "url": "https://www.govinfo.gov/app/details/BILLS-119sjres221pcs",
+   "basis": "Congress.gov API bill/119/sjres/221/text 최신 문안 BILLS-119sjres221pcs, GovInfo API 확인"
+  }
+ ],
+ "https://www.congress.gov/bill/119th-congress/senate-resolution/932": [
+  {
+   "label": "GovInfo 원문",
+   "url": "https://www.govinfo.gov/app/details/BILLS-119sres932is",
+   "basis": "Congress.gov API bill/119/sres/932/text 최신 문안 BILLS-119sres932is, GovInfo API 확인"
+  }
+ ],
+ "https://www.congress.gov/bill/119th-congress/senate-resolution/979": [
+  {
+   "label": "GovInfo 원문",
+   "url": "https://www.govinfo.gov/app/details/BILLS-119sres979ats",
+   "basis": "Congress.gov API bill/119/sres/979/text 최신 문안 BILLS-119sres979ats, GovInfo API 확인"
+  }
+ ],
+ "https://www.congress.gov/bill/119th-congress/senate-resolution/986": [
+  {
+   "label": "GovInfo 원문",
+   "url": "https://www.govinfo.gov/app/details/BILLS-119sres986ats",
+   "basis": "Congress.gov API bill/119/sres/986/text 최신 문안 BILLS-119sres986ats, GovInfo API 확인"
+  }
+ ],
+ "https://www.congress.gov/bill/119th-congress/senate-resolution/987": [
+  {
+   "label": "GovInfo 원문",
+   "url": "https://www.govinfo.gov/app/details/BILLS-119sres987ats",
+   "basis": "Congress.gov API bill/119/sres/987/text 최신 문안 BILLS-119sres987ats, GovInfo API 확인"
+  }
+ ],
+ "https://www.congress.gov/bill/119th-congress/senate-resolution/988": [
+  {
+   "label": "GovInfo 원문",
+   "url": "https://www.govinfo.gov/app/details/BILLS-119sres988ats",
+   "basis": "Congress.gov API bill/119/sres/988/text 최신 문안 BILLS-119sres988ats, GovInfo API 확인"
+  }
+ ],
+ "https://www.congress.gov/congressional-report/119th-congress/house-report/889/1": [
+  {
+   "label": "GovInfo 원문",
+   "url": "https://www.govinfo.gov/app/details/CRPT-119hrpt889",
+   "basis": "Congress.gov API committee-report/119/hrpt/889/text CRPT-119hrpt889, GovInfo API 확인"
+  }
+ ],
+ "https://www.congress.gov/congressional-report/119th-congress/house-report/890/1": [
+  {
+   "label": "GovInfo 원문",
+   "url": "https://www.govinfo.gov/app/details/CRPT-119hrpt890",
+   "basis": "Congress.gov API committee-report/119/hrpt/890/text CRPT-119hrpt890, GovInfo API 확인"
+  }
+ ],
+ "https://www.congress.gov/congressional-report/119th-congress/house-report/892/1": [
+  {
+   "label": "GovInfo 원문",
+   "url": "https://www.govinfo.gov/app/details/CRPT-119hrpt892",
+   "basis": "Congress.gov API committee-report/119/hrpt/892/text CRPT-119hrpt892, GovInfo API 확인"
+  }
+ ],
+ "https://www.congress.gov/congressional-report/119th-congress/house-report/893/1": [
+  {
+   "label": "GovInfo 원문",
+   "url": "https://www.govinfo.gov/app/details/CRPT-119hrpt893",
+   "basis": "Congress.gov API committee-report/119/hrpt/893/text CRPT-119hrpt893, GovInfo API 확인"
+  }
+ ],
+ "https://www.congress.gov/congressional-report/119th-congress/house-report/926/1": [
+  {
+   "label": "GovInfo 원문",
+   "url": "https://www.govinfo.gov/app/details/CRPT-119hrpt926",
+   "basis": "Congress.gov API committee-report/119/hrpt/926/text CRPT-119hrpt926, GovInfo API 확인"
+  }
+ ],
+ "https://www.congress.gov/congressional-report/119th-congress/house-report/927/1": [
+  {
+   "label": "GovInfo 원문",
+   "url": "https://www.govinfo.gov/app/details/CRPT-119hrpt927",
+   "basis": "Congress.gov API committee-report/119/hrpt/927/text CRPT-119hrpt927, GovInfo API 확인"
+  }
+ ],
+ "https://www.congress.gov/congressional-report/119th-congress/house-report/928/1": [
+  {
+   "label": "GovInfo 원문",
+   "url": "https://www.govinfo.gov/app/details/CRPT-119hrpt928",
+   "basis": "Congress.gov API committee-report/119/hrpt/928/text CRPT-119hrpt928, GovInfo API 확인"
+  }
+ ],
+ "https://www.congress.gov/congressional-report/119th-congress/senate-report/147/1": [
+  {
+   "label": "GovInfo 원문",
+   "url": "https://www.govinfo.gov/app/details/CRPT-119srpt147",
+   "basis": "Congress.gov API committee-report/119/srpt/147/text CRPT-119srpt147, GovInfo API 확인"
+  }
+ ],
+ "https://www.congress.gov/congressional-report/119th-congress/senate-report/168/1": [
+  {
+   "label": "GovInfo 원문",
+   "url": "https://www.govinfo.gov/app/details/CRPT-119srpt168",
+   "basis": "Congress.gov API committee-report/119/srpt/168/text CRPT-119srpt168, GovInfo API 확인"
+  }
+ ],
+ "https://www.congress.gov/congressional-report/119th-congress/senate-report/170/1": [
+  {
+   "label": "GovInfo 원문",
+   "url": "https://www.govinfo.gov/app/details/CRPT-119srpt170",
+   "basis": "Congress.gov API committee-report/119/srpt/170/text CRPT-119srpt170, GovInfo API 확인"
+  }
+ ],
+ "https://www.congress.gov/congressional-report/119th-congress/senate-report/171/1": [
+  {
+   "label": "GovInfo 원문",
+   "url": "https://www.govinfo.gov/app/details/CRPT-119srpt171",
+   "basis": "Congress.gov API committee-report/119/srpt/171/text CRPT-119srpt171, GovInfo API 확인"
+  }
+ ],
+ "https://www.congress.gov/congressional-report/119th-congress/senate-report/172/1": [
+  {
+   "label": "GovInfo 원문",
+   "url": "https://www.govinfo.gov/app/details/CRPT-119srpt172",
+   "basis": "Congress.gov API committee-report/119/srpt/172/text CRPT-119srpt172, GovInfo API 확인"
+  }
+ ],
+ "https://www.congress.gov/congressional-report/119th-congress/senate-report/173/1": [
+  {
+   "label": "GovInfo 원문",
+   "url": "https://www.govinfo.gov/app/details/CRPT-119srpt173",
+   "basis": "Congress.gov API committee-report/119/srpt/173/text CRPT-119srpt173, GovInfo API 확인"
+  }
+ ],
+ "https://www.congress.gov/congressional-report/119th-congress/senate-report/174/1": [
+  {
+   "label": "GovInfo 원문",
+   "url": "https://www.govinfo.gov/app/details/CRPT-119srpt174",
+   "basis": "Congress.gov API committee-report/119/srpt/174/text CRPT-119srpt174, GovInfo API 확인"
+  }
+ ],
+ "https://www.congress.gov/congressional-report/119th-congress/senate-report/175/1": [
+  {
+   "label": "GovInfo 원문",
+   "url": "https://www.govinfo.gov/app/details/CRPT-119srpt175",
+   "basis": "Congress.gov API committee-report/119/srpt/175/text CRPT-119srpt175, GovInfo API 확인"
+  }
+ ],
+ "https://www.congress.gov/congressional-report/119th-congress/senate-report/176/1": [
+  {
+   "label": "GovInfo 원문",
+   "url": "https://www.govinfo.gov/app/details/CRPT-119srpt176",
+   "basis": "Congress.gov API committee-report/119/srpt/176/text CRPT-119srpt176, GovInfo API 확인"
+  }
+ ],
+ "https://www.congress.gov/congressional-report/119th-congress/senate-report/178/1": [
+  {
+   "label": "GovInfo 원문",
+   "url": "https://www.govinfo.gov/app/details/CRPT-119srpt178",
+   "basis": "Congress.gov API committee-report/119/srpt/178/text CRPT-119srpt178, GovInfo API 확인"
+  }
+ ],
+ "https://www.congress.gov/congressional-report/119th-congress/senate-report/180/1": [
+  {
+   "label": "GovInfo 원문",
+   "url": "https://www.govinfo.gov/app/details/CRPT-119srpt180",
+   "basis": "Congress.gov API committee-report/119/srpt/180/text CRPT-119srpt180, GovInfo API 확인"
+  }
+ ],
+ "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00294.htm": [
+  {
+   "label": "Voteview",
+   "url": "https://voteview.com/rollcall/RS1190953",
+   "basis": "Voteview S119_rollcalls.csv 회기 2 상원 롤콜 294 = Voteview 953, 주소 200 확인"
+  }
+ ],
+ "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00295.htm": [
+  {
+   "label": "Voteview",
+   "url": "https://voteview.com/rollcall/RS1190954",
+   "basis": "Voteview S119_rollcalls.csv 회기 2 상원 롤콜 295 = Voteview 954, 주소 200 확인"
+  }
+ ],
+ "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00296.htm": [
+  {
+   "label": "Voteview",
+   "url": "https://voteview.com/rollcall/RS1190955",
+   "basis": "Voteview S119_rollcalls.csv 회기 2 상원 롤콜 296 = Voteview 955, 주소 200 확인"
+  }
+ ],
+ "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00297.htm": [
+  {
+   "label": "Voteview",
+   "url": "https://voteview.com/rollcall/RS1190956",
+   "basis": "Voteview S119_rollcalls.csv 회기 2 상원 롤콜 297 = Voteview 956, 주소 200 확인"
+  }
+ ],
+ "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00298.htm": [
+  {
+   "label": "Voteview",
+   "url": "https://voteview.com/rollcall/RS1190957",
+   "basis": "Voteview S119_rollcalls.csv 회기 2 상원 롤콜 298 = Voteview 957, 주소 200 확인"
+  }
+ ],
+ "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00299.htm": [
+  {
+   "label": "Voteview",
+   "url": "https://voteview.com/rollcall/RS1190958",
+   "basis": "Voteview S119_rollcalls.csv 회기 2 상원 롤콜 299 = Voteview 958, 주소 200 확인"
+  }
+ ],
+ "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00300.htm": [
+  {
+   "label": "Voteview",
+   "url": "https://voteview.com/rollcall/RS1190959",
+   "basis": "Voteview S119_rollcalls.csv 회기 2 상원 롤콜 300 = Voteview 959, 주소 200 확인"
+  }
+ ],
+ "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00301.htm": [
+  {
+   "label": "Voteview",
+   "url": "https://voteview.com/rollcall/RS1190960",
+   "basis": "Voteview S119_rollcalls.csv 회기 2 상원 롤콜 301 = Voteview 960, 주소 200 확인"
+  }
+ ],
+ "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00302.htm": [
+  {
+   "label": "Voteview",
+   "url": "https://voteview.com/rollcall/RS1190961",
+   "basis": "Voteview S119_rollcalls.csv 회기 2 상원 롤콜 302 = Voteview 961, 주소 200 확인"
+  }
+ ]
+}
